@@ -3335,13 +3335,6 @@ aCx
 ;
 options
 .
-setNoScriptRval
-(
-true
-)
-;
-options
-.
 setFileAndLine
 (
 location

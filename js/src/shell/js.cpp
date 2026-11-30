@@ -35648,15 +35648,9 @@ Module
 {
 options
 .
-setForceStrictMode
+setModule
 (
 )
-;
-options
-.
-allowHTMLComments
-=
-false
 ;
 }
 if

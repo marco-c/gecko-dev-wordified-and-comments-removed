@@ -1512,6 +1512,10 @@ setIsRunOnce
 true
 )
 ;
+noScriptRval
+=
+true
+;
 allowHTMLComments
 =
 false
@@ -2144,6 +2148,10 @@ setIsRunOnce
 (
 true
 )
+;
+noScriptRval
+=
+true
 ;
 allowHTMLComments
 =
