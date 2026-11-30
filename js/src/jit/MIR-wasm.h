@@ -11338,7 +11338,7 @@ const
 override
 {
 return
-binaryCongruentTo
+congruentIfOperandsEqual
 (
 ins
 )
@@ -18030,7 +18030,15 @@ const
 override
 {
 return
-binaryCongruentTo
+ins
+-
+>
+isWasmMulI64WideHI64
+(
+)
+&
+&
+congruentIfOperandsEqual
 (
 ins
 )
