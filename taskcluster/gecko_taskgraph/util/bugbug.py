@@ -98,6 +98,13 @@ autoland
 "
 try
 "
+"
+try
+-
+comm
+-
+central
+"
 }
 )
 CT_VERY_LOW
