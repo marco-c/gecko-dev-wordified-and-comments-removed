@@ -1728,7 +1728,7 @@ std
 array
 <
 char
-17
+16
 >
 HexString
 (
@@ -1742,7 +1742,7 @@ std
 array
 <
 char
-17
+16
 >
 buf
 =
@@ -1799,15 +1799,6 @@ i
 ]
 ;
 }
-buf
-[
-16
-]
-=
-'
-0
-'
-;
 return
 buf
 ;
