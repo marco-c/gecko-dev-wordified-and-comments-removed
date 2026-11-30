@@ -409,9 +409,7 @@ PROCESSING_DATAGRAM
 )
 {
 return
-OnProcessDatagram
-(
-)
+NS_OK
 ;
 }
 if
