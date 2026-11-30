@@ -1735,6 +1735,16 @@ GreenJPGTestCase
 )
 ;
 ImageTestCase
+LosslessNonInterleavedJPGTestCase
+(
+)
+;
+ImageTestCase
+TruncatedLosslessNonInterleavedJPGTestCase
+(
+)
+;
+ImageTestCase
 GreenBMPTestCase
 (
 )
