@@ -28051,6 +28051,16 @@ cx
 if
 (
 !
+IsPromiseWithDefaultProperties
+(
+promise
+cx
+)
+)
+{
+if
+(
+!
 PromiseThenNewPromiseCapability
 (
 cx
@@ -28067,6 +28077,7 @@ resultCapability
 return
 false
 ;
+}
 }
 return
 PerformPromiseThenWithoutSettleHandlers
