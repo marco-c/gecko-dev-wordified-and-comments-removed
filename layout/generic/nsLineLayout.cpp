@@ -315,6 +315,10 @@ mUsedOverflowWrap
 (
 false
 )
+mNeedsRedoForNegativeMargin
+(
+false
+)
 {
 NS_ASSERTION
 (
