@@ -579,10 +579,7 @@ SSLTokensCacheData
 =
 default
 ;
-nsTArray
-<
-SSLTokensCacheRecordInfo
->
+SSLTokensCacheSnapshot
 mData
 ;
 nsMainThreadPtrHandle
@@ -8085,6 +8082,8 @@ data
 >
 mData
 .
+records
+.
 Length
 (
 )
@@ -8112,6 +8111,8 @@ data
 -
 >
 mData
+.
+records
 )
 {
 mozilla
@@ -8235,8 +8236,12 @@ SSLTokensCache
 DecodeCompressedPayload
 (
 rec
+data
+-
+>
+mData
 .
-compressedPayload
+certs
 token
 info
 &
