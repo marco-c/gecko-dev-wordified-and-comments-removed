@@ -109,6 +109,7 @@ true
 }
 )
 ;
+await
 assert_promise_rejects_with_message
 (
 device

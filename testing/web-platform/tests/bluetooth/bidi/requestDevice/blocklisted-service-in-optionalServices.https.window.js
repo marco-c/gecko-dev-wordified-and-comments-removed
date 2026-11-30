@@ -140,6 +140,7 @@ connect
 (
 )
 ;
+await
 Promise
 .
 all
