@@ -3600,6 +3600,27 @@ self
             
 return
 0
+        
+def
+get_tracked_files_finder
+(
+self
+path
+)
+:
+            
+from
+mozpack
+.
+files
+import
+FileFinder
+            
+return
+FileFinder
+(
+path
+)
     
 mock
 .
