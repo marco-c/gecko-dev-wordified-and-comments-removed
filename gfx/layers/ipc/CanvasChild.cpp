@@ -2704,6 +2704,8 @@ gfx
 :
 SurfaceFormat
 aFormat
+bool
+aPreferAcceleration
 )
 {
 NS_ASSERT_OWNINGTHREAD
@@ -2794,6 +2796,7 @@ mRecorder
 aTextureOwnerId
 dummyDt
 aSize
+aPreferAcceleration
 )
 ;
 dt
