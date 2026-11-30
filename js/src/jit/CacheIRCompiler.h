@@ -5725,6 +5725,9 @@ stubDataOffset_
 bool
 makesGCCalls_
 ;
+bool
+recordsProfilerCallSites_
+;
 CacheIRStubInfo
 (
 CacheKind
@@ -5737,6 +5740,8 @@ uint32_t
 stubDataOffset
 uint32_t
 codeLength
+bool
+recordsProfilerCallSites
 )
 :
 codeLength_
@@ -5758,6 +5763,10 @@ stubDataOffset
 makesGCCalls_
 (
 makesGCCalls
+)
+recordsProfilerCallSites_
+(
+recordsProfilerCallSites
 )
 {
 MOZ_ASSERT
@@ -5836,6 +5845,16 @@ const
 {
 return
 makesGCCalls_
+;
+}
+bool
+recordsProfilerCallSites
+(
+)
+const
+{
+return
+recordsProfilerCallSites_
 ;
 }
 CacheIRStubInfo
@@ -5982,6 +6001,8 @@ const
 CacheIRWriter
 &
 writer
+bool
+recordsProfilerCallSites
 )
 ;
 template

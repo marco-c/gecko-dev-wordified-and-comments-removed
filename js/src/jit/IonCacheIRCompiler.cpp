@@ -11566,6 +11566,7 @@ writer
 codeLength
 (
 )
+false
 )
 ;
 CacheIRStubInfo
@@ -11605,6 +11606,7 @@ IonIC
 makesGCCalls
 stubDataOffset
 writer
+false
 )
 ;
 if
