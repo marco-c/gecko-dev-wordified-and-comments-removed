@@ -3001,7 +3001,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 )
 {
 return
@@ -3437,7 +3437,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 SRIMetadata
 (
 )
@@ -5043,7 +5043,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 ;
 bool
 requiresStrictMimeCheck

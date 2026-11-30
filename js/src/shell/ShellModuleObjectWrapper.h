@@ -106,7 +106,7 @@ JS
 ModuleType
 :
 :
-JavaScript
+JavaScriptOrWasm
 )
 ;
 ModuleObject
