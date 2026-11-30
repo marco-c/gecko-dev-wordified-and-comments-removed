@@ -227,7 +227,7 @@ if
 mDT
 &
 &
-mInited
+mDrawTargetCreationAttempted
 )
 {
 return
@@ -249,6 +249,7 @@ mUsedRemoteTexture
 false
 ;
 }
+const
 bool
 wasInvalidContents
 =
@@ -262,13 +263,9 @@ if
 (
 !
 mDT
-&
-&
-!
-mInited
 )
 {
-mInited
+mDrawTargetCreationAttempted
 =
 true
 ;
@@ -303,14 +300,9 @@ AttachTextureData
 this
 )
 ;
-mLockedMode
-=
-aMode
-;
-return
-true
-;
 }
+else
+{
 mCanvasChild
 -
 >
@@ -324,6 +316,7 @@ wasInvalidContents
 )
 )
 ;
+}
 mLockedMode
 =
 aMode
