@@ -1873,8 +1873,6 @@ gfx
 SurfaceFormat
 aFormat
 GLenum
-aTarget
-GLenum
 aWrapMode
 gfx
 :
@@ -1965,7 +1963,7 @@ const
 override
 {
 return
-mTextureTarget
+LOCAL_GL_TEXTURE_2D
 ;
 }
 GLenum
@@ -2043,10 +2041,6 @@ gfx
 :
 SurfaceFormat
 mFormat
-;
-const
-GLenum
-mTextureTarget
 ;
 const
 GLenum
