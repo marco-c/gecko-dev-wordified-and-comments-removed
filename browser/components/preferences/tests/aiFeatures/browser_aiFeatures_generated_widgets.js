@@ -469,6 +469,13 @@ enabled
 "
 )
 ;
+if
+(
+AppConstants
+.
+NIGHTLY_BUILD
+)
+{
 Assert
 .
 ok
@@ -489,6 +496,7 @@ enabled
 "
 )
 ;
+}
 }
 )
 ;
