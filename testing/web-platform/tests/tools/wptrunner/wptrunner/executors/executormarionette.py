@@ -596,6 +596,21 @@ url
 )
     
 def
+refresh
+(
+self
+)
+:
+        
+self
+.
+marionette
+.
+refresh
+(
+)
+    
+def
 wait
 (
 self
