@@ -1291,6 +1291,17 @@ then
 =
 >
 {
+if
+(
+!
+this
+.
+eyedropperOpen
+)
+{
+return
+;
+}
 this
 .
 hide
