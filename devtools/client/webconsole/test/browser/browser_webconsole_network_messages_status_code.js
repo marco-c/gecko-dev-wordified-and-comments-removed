@@ -337,7 +337,11 @@ l10n
 getStr
 (
 "
-webConsoleMoreInfoLabel
+webconsole
+-
+learn
+-
+more
 "
 )
 "

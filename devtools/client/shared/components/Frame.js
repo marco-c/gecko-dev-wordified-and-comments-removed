@@ -1534,9 +1534,13 @@ webl10n
 getStr
 (
 "
+webconsole
+-
 stacktrace
-.
-anonymousFunction
+-
+anonymous
+-
+function
 "
 )
 )

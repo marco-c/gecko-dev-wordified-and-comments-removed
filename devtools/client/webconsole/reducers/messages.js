@@ -5905,9 +5905,13 @@ l10n
 getStr
 (
 "
+webconsole
+-
 stacktrace
-.
-anonymousFunction
+-
+anonymous
+-
+function
 "
 )
 source

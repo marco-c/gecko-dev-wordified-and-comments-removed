@@ -622,7 +622,11 @@ l10n
 getStr
 (
 "
-groupToggle
+webconsole
+-
+group
+-
+toggle
 "
 )
 ;

@@ -313,7 +313,11 @@ l10n
 getStr
 (
 "
-webConsoleMoreInfoLabel
+webconsole
+-
+learn
+-
+more
 "
 )
 ;
@@ -677,7 +681,11 @@ l10n
 getStr
 (
 "
-webConsoleXhrIndicator
+webconsole
+-
+xhr
+-
+indicator
 "
 )
 )

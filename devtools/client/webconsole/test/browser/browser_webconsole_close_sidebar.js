@@ -286,10 +286,12 @@ getStr
 (
 "
 webconsole
-.
+-
 clear
-.
-keyOSX
+-
+key
+-
+macos
 "
 )
 ;
@@ -304,9 +306,9 @@ getStr
 (
 "
 webconsole
-.
+-
 clear
-.
+-
 key
 "
 )

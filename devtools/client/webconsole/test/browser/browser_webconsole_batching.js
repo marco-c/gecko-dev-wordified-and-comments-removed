@@ -289,7 +289,11 @@ l10n
 getStr
 (
 "
-consoleCleared
+webconsole
+-
+console
+-
+cleared
 "
 )
 )
