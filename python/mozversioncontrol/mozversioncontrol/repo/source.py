@@ -606,6 +606,8 @@ get_tracked_files_finder
 (
 self
 path
+=
+None
 )
 :
         
@@ -659,6 +661,18 @@ improved
         
 import
 fnmatch
+        
+if
+path
+is
+None
+:
+            
+path
+=
+self
+.
+path
         
 files
 =
