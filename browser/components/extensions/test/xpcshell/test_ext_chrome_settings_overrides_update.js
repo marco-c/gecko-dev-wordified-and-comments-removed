@@ -2871,6 +2871,13 @@ json
 "
 )
 ;
+await
+ExtensionSettingsStore
+.
+_reloadFile
+(
+)
+;
 info
 (
 writing
