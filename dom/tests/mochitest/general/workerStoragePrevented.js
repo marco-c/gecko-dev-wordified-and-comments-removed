@@ -457,16 +457,8 @@ e
 {
 ok
 (
-location
-.
-protocol
 !
-=
-=
-"
-https
-:
-"
+isSecureContext
 "
 WORKER
 getting
