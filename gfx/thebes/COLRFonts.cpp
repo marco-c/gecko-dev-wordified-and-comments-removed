@@ -733,6 +733,12 @@ Rect
 *
 mBoundsCache
 ;
+bool
+*
+mUsedCurrentColor
+=
+nullptr
+;
 const
 uint8_t
 *
@@ -868,6 +874,17 @@ color
 =
 mCurrentColor
 ;
+if
+(
+mUsedCurrentColor
+)
+{
+*
+mUsedCurrentColor
+=
+true
+;
+}
 }
 else
 {
@@ -14471,6 +14488,9 @@ hb_color_t
 >
 *
 aColors
+bool
+*
+aUsedCurrentColor
 )
 {
 const
@@ -14611,6 +14631,7 @@ Length
 0
 nullptr
 nullptr
+aUsedCurrentColor
 }
 ;
 return
@@ -14815,6 +14836,9 @@ uint32_t
 aGlyphId
 float
 aFontUnitsToPixels
+bool
+*
+aUsedCurrentColor
 )
 {
 if
@@ -14902,6 +14926,7 @@ coordCount
 visitedOffsets
 &
 boundsCache
+aUsedCurrentColor
 }
 ;
 state

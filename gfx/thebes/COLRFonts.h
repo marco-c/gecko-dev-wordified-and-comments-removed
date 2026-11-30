@@ -488,6 +488,11 @@ hb_color_t
 >
 *
 aColors
+bool
+*
+aUsedCurrentColor
+=
+nullptr
 )
 ;
 struct
@@ -553,6 +558,11 @@ uint32_t
 aGlyphId
 float
 aFontUnitsToPixels
+bool
+*
+aUsedCurrentColor
+=
+nullptr
 )
 ;
 static
