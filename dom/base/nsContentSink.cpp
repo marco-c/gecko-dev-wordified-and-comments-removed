@@ -2871,19 +2871,6 @@ GetAsciiHost
 hostname
 )
 ;
-bool
-isHttps
-=
-uri
--
->
-SchemeIs
-(
-"
-https
-"
-)
-;
 if
 (
 !
@@ -2912,7 +2899,6 @@ HTMLDNSPrefetch
 Prefetch
 (
 hostname
-isHttps
 oa
 mDocument
 -

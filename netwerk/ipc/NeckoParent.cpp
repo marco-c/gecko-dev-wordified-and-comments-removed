@@ -2990,10 +2990,6 @@ nsACString
 &
 hostname
 const
-bool
-&
-isHttps
-const
 OriginAttributes
 &
 aOriginAttributes
@@ -3015,7 +3011,6 @@ HTMLDNSPrefetch
 Prefetch
 (
 hostname
-isHttps
 aOriginAttributes
 flags
 )
@@ -3072,11 +3067,6 @@ hostname
 )
 entry
 .
-isHttps
-(
-)
-entry
-.
 originAttributes
 (
 )
@@ -3111,10 +3101,6 @@ nsACString
 &
 hostname
 const
-bool
-&
-isHttps
-const
 OriginAttributes
 &
 aOriginAttributes
@@ -3140,7 +3126,6 @@ HTMLDNSPrefetch
 CancelPrefetch
 (
 hostname
-isHttps
 aOriginAttributes
 flags
 reason
