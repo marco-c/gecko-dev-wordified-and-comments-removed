@@ -800,8 +800,21 @@ environ
 get
 (
 "
+MOZ_SOURCE_REPO
+"
+)
+or
+os
+.
+environ
+.
+get
+(
+        
+"
 GECKO_HEAD_REPOSITORY
 "
+    
 )
     
 geckoRev
@@ -813,8 +826,21 @@ environ
 get
 (
 "
+MOZ_SOURCE_CHANGESET
+"
+)
+or
+os
+.
+environ
+.
+get
+(
+        
+"
 GECKO_HEAD_REV
 "
+    
 )
     
 if
