@@ -2430,6 +2430,17 @@ true
 }
 )
 ;
+channel
+.
+loadFlags
+|
+=
+Ci
+.
+nsIChannel
+.
+LOAD_DOCUMENT_URI
+;
 let
 getChannelBrowserStub
 =
