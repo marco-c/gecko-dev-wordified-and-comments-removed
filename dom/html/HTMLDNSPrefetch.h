@@ -139,7 +139,7 @@ nsresult
 Prefetch
 (
 const
-nsAString
+nsACString
 &
 host
 bool
@@ -161,7 +161,7 @@ nsresult
 CancelPrefetch
 (
 const
-nsAString
+nsACString
 &
 host
 bool
@@ -220,7 +220,7 @@ nsresult
 Prefetch
 (
 const
-nsAString
+nsACString
 &
 host
 bool
@@ -241,7 +241,7 @@ nsresult
 CancelPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 bool

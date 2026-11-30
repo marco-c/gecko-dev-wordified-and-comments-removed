@@ -708,7 +708,7 @@ IPCResult
 RecvHTMLDNSPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 const
@@ -756,7 +756,7 @@ IPCResult
 RecvCancelHTMLDNSPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 const

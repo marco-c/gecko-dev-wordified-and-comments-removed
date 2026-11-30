@@ -2986,7 +2986,7 @@ NeckoParent
 RecvHTMLDNSPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 const
@@ -3107,7 +3107,7 @@ NeckoParent
 RecvCancelHTMLDNSPrefetch
 (
 const
-nsAString
+nsACString
 &
 hostname
 const
