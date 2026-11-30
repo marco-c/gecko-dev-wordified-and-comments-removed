@@ -302,6 +302,14 @@ lostNativeWakeups
 :
 u32
 ;
+getMainMenuItemTitles
+(
+)
+:
+string
+[
+]
+;
 }
 interface
 nsIAppBundleLaunchOptions
