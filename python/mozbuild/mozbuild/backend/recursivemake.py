@@ -5941,6 +5941,16 @@ producer_tier
 dep
             
 if
+not
+relobjdir
+and
+not
+producer_dir
+:
+                
+continue
+            
+if
 producer_dir
 :
                 
