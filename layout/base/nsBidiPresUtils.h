@@ -191,6 +191,12 @@ mUseTable
 =
 false
 ;
+mozilla
+:
+:
+WritingMode
+mVisitOrderWM
+;
 AutoTArray
 <
 nsFrameContinuationState
@@ -1210,7 +1216,7 @@ nsContinuationStates
 *
 aContinuationStates
 bool
-aSpanInLineOrder
+aSpanDirMatchesVisitDir
 bool
 &
 aIsFirst
