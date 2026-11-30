@@ -147,7 +147,7 @@ promise_rejects_dom
 (
 t
 "
-NotAllowedError
+InvalidStateError
 "
 frameDOMException1
 wakeLock1
@@ -164,7 +164,7 @@ document
 so
 must
 throw
-NotAllowedError
+InvalidStateError
 "
 )
 ;
@@ -265,7 +265,7 @@ promise_rejects_dom
 (
 t
 "
-NotAllowedError
+InvalidStateError
 "
 frameDOMException
 wakeLock
@@ -282,7 +282,7 @@ document
 so
 must
 throw
-NotAllowedError
+InvalidStateError
 "
 )
 ;
@@ -457,7 +457,7 @@ promise_rejects_dom
 (
 t
 "
-NotAllowedError
+InvalidStateError
 "
 innerIframeDOMException
 wakeLock
@@ -477,7 +477,7 @@ active
 so
 must
 throw
-NotAllowedError
+InvalidStateError
 "
 )
 ;
