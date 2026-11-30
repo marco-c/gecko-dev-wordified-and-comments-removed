@@ -9812,9 +9812,11 @@ PRTime
 aSince
 )
 :
-mSince
+mSinceMs
 (
 aSince
+/
+PR_USEC_PER_MSEC
 )
 {
 }
@@ -9826,8 +9828,8 @@ nsIFile
 aPath
 )
 {
-PRTime
-lastModified
+int64_t
+lastModifiedMs
 ;
 nsresult
 rv
@@ -9838,7 +9840,7 @@ aPath
 GetLastModifiedTime
 (
 &
-lastModified
+lastModifiedMs
 )
 ;
 if
@@ -9849,10 +9851,10 @@ rv
 )
 &
 &
-lastModified
+lastModifiedMs
 >
 =
-mSince
+mSinceMs
 )
 {
 return
@@ -10061,8 +10063,8 @@ temp
 private
 :
 const
-PRTime
-mSince
+int64_t
+mSinceMs
 ;
 }
 filter
