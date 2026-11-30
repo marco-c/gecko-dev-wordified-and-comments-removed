@@ -42301,6 +42301,10 @@ open_tabmenu
 "
 |
 "
+open_toolbar_list
+"
+|
+"
 rename
 "
 |
