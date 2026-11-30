@@ -75,6 +75,7 @@ GlyphInstanceAu
 GradientStopKey
 NinePatchDescriptor
 NormalBorderAu
+PointKey
 PolygonKey
 PrimKeyCommonData
 RadialGradientParams
@@ -93,7 +94,6 @@ units
 :
 {
 AuHelpers
-LayoutPointAu
 LayoutSideOffsets
 LayoutSideOffsetsAu
 TileOffset
@@ -1256,7 +1256,7 @@ Handle
 Path
 >
 FillRule
-LayoutPointAu
+PointKey
 )
 Border
 (
