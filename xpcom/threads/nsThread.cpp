@@ -5670,7 +5670,6 @@ ChaosFeature
 :
 :
 TaskRunning
-1000
 )
 ;
 mozilla
