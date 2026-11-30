@@ -623,7 +623,7 @@ p
 )
 mix
 .
-flags
+kind
 )
 }
 Self

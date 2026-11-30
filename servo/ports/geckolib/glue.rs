@@ -1272,7 +1272,7 @@ generics
 color
 :
 :
-ColorMixFlags
+ColorMixKind
 ;
 use
 style
@@ -56538,12 +56538,10 @@ end_color
 progress
 )
 ]
-ColorMixFlags
+ColorMixKind
 :
 :
-empty
-(
-)
+Weighted
 )
 }
 #

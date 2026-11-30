@@ -2171,7 +2171,7 @@ generics
 color
 :
 :
-ColorMixFlags
+ColorMixKind
 )
 ;
 trivial_to_animated_value

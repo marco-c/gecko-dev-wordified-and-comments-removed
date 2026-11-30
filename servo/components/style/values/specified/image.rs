@@ -85,10 +85,7 @@ generics
 color
 :
 :
-{
-ColorMixFlags
 GenericLightDark
-}
 ;
 use
 crate
@@ -599,14 +596,10 @@ mix
 if
 mix
 .
-flags
+kind
 .
-contains
+result_is_in_modern_syntax
 (
-ColorMixFlags
-:
-:
-RESULT_IN_MODERN_SYNTAX
 )
 {
 true
