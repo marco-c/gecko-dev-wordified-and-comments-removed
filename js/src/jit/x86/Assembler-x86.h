@@ -3500,6 +3500,17 @@ RelocationKind
 reloc
 )
 {
+MOZ_ASSERT
+(
+!
+label
+-
+>
+isNear
+(
+)
+)
+;
 if
 (
 label

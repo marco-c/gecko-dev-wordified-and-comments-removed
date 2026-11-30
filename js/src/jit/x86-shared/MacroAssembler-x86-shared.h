@@ -6289,6 +6289,17 @@ Label
 label
 )
 {
+MOZ_ASSERT
+(
+!
+label
+-
+>
+isNear
+(
+)
+)
+;
 CodeOffset
 offset
 (
