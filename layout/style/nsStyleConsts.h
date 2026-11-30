@@ -32,15 +32,6 @@ mozilla
 {
 enum
 class
-StyleBoxShadowType
-:
-uint8_t
-{
-Inset
-}
-;
-enum
-class
 StyleGeometryBox
 :
 uint8_t
@@ -55,6 +46,7 @@ ViewBox
 NoClip
 Text
 BorderArea
+BorderAreaText
 NoBox
 MozAlmostPadding
 =
