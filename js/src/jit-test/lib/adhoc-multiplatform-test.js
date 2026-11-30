@@ -174,6 +174,11 @@ mov
 x20
 sp
 (
+bti
+j
+)
+?
+(
 str
 x23
 \
