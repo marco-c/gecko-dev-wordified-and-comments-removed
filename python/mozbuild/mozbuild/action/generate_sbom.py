@@ -1193,6 +1193,7 @@ len
 crates
 )
 }
+build
 test
 and
 tooling
@@ -1717,24 +1718,16 @@ c
 in
 crates
 if
-{
 "
 normal
 "
-"
-build
-"
-}
-&
-set
-(
+in
 c
 [
 "
 kinds
 "
 ]
-)
 )
         
 log
@@ -1785,6 +1778,7 @@ len
 tooling
 )
 }
+build
 test
 and
 tooling
@@ -1796,10 +1790,10 @@ left
 to
 the
 build
-tooling
 "
             
 "
+tooling
 document
 .
 "
