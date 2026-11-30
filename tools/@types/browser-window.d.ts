@@ -370,6 +370,17 @@ ctrlTab
 ;
 declare
 var
+FullZoom
+:
+BrowserWindow
+[
+"
+FullZoom
+"
+]
+;
+declare
+var
 ZoomManager
 :
 BrowserWindow
