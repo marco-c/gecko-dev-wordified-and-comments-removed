@@ -32,6 +32,12 @@ defined
 (
 XP_WIN
 )
+|
+|
+defined
+(
+XP_LINUX
+)
 #
 include
 "
@@ -217,6 +223,12 @@ if
 defined
 (
 XP_WIN
+)
+|
+|
+defined
+(
+XP_LINUX
 )
 SmallFutex
 mFutex
