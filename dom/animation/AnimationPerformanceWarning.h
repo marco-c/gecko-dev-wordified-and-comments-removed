@@ -54,7 +54,6 @@ TransformIsBlockedByImportantRules
 OpacityFrameInactive
 HasRenderingObserver
 HasCurrentColor
-MaybeAnchorOrAncestorOf
 }
 ;
 explicit
