@@ -103,6 +103,8 @@ equal
 (
 details
 .
+displayed
+.
 title
 expected
 .
