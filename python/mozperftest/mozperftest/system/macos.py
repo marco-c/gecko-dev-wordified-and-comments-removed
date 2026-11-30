@@ -428,13 +428,14 @@ self
 .
 warning
 (
+f
 "
 Detach
 failed
 {
 e
 .
-stdout
+stderr
 }
 "
 )
