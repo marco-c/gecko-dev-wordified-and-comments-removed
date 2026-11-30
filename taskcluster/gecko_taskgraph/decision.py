@@ -1679,6 +1679,28 @@ parameters
         
 write_artifact
 (
+"
+files
+-
+changed
+.
+json
+"
+list
+(
+tgg
+.
+parameters
+[
+"
+files_changed
+"
+]
+)
+)
+        
+write_artifact
+(
             
 "
 actions
