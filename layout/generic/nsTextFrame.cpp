@@ -3534,7 +3534,7 @@ nullptr
 ;
 }
 }
-NS_ASSERTION
+MOZ_DIAGNOSTIC_ASSERT
 (
 destroyFromIndex
 >
@@ -16638,8 +16638,9 @@ mDOMOffsetToBeforeTransformOffset
 }
 else
 {
-NS_ERROR
+MOZ_DIAGNOSTIC_ASSERT
 (
+false
 "
 Can
 '
