@@ -298,6 +298,8 @@ gfx
 :
 SurfaceFormat
 aFormat
+bool
+aPreferAcceleration
 )
 ;
 void
