@@ -11,6 +11,9 @@ nsHTMLTags
 .
 h
 "
+class
+nsINode
+;
 #
 ifdef
 DEBUG
@@ -38,6 +41,16 @@ IsBlock
 (
 nsHTMLTag
 aTag
+)
+;
+static
+bool
+IsNonContainer
+(
+const
+nsINode
+&
+aNode
 )
 ;
 }
