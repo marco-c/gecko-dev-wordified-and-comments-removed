@@ -5508,7 +5508,7 @@ _MACOS
 in
 selected
 def
-test_only_the_car_cron_selects_ab_profiles_tasks
+test_perf_crons_skip_ab_profiles_tasks
 (
 )
 :
@@ -5648,15 +5648,9 @@ graph
 =
 =
 {
-        
 car
 .
 label
-        
-ab
-.
-label
-    
 }
     
 assert
