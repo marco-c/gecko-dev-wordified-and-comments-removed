@@ -833,6 +833,11 @@ contextMenuId
 .
 )
 ;
+await
+promiseAnimationFrame
+(
+)
+;
 let
 buttonOrWidget
 ;
