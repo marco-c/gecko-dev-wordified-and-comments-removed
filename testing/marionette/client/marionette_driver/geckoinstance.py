@@ -9,6 +9,8 @@ os
 import
 shutil
 import
+signal
+import
 sys
 import
 tempfile
@@ -57,6 +59,17 @@ ProcessHandler
 class
 GeckoInstance
 :
+    
+kill_signal
+=
+getattr
+(
+signal
+"
+SIGKILL
+"
+None
+)
     
 required_prefs
 =
@@ -2962,7 +2975,7 @@ False
 "
 "
         
-Close
+Kill
 the
 managed
 Gecko
@@ -3021,6 +3034,11 @@ runner
 .
 stop
 (
+sig
+=
+self
+.
+kill_signal
 )
             
 if
@@ -3303,6 +3321,10 @@ FennecInstance
 GeckoInstance
 )
 :
+    
+kill_signal
+=
+None
     
 fennec_prefs
 =
@@ -3925,7 +3947,7 @@ False
 "
 "
         
-Close
+Kill
 the
 managed
 Gecko
