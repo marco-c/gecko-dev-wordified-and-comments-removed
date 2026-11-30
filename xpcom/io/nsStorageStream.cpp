@@ -46,15 +46,6 @@ include
 "
 mozilla
 /
-ResultExtensions
-.
-h
-"
-#
-include
-"
-mozilla
-/
 ipc
 /
 InputStreamUtils
