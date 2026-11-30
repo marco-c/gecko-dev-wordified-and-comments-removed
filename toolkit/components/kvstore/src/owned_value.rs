@@ -498,7 +498,6 @@ str
 from_utf8
 (
 &
-*
 val
 )
 ?

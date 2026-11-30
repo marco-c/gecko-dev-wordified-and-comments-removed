@@ -1557,7 +1557,6 @@ _
 (
 )
 }
-;
 break
 ;
 }
@@ -2053,7 +2052,6 @@ err
 )
 )
 }
-;
 }
 }
 }
@@ -2119,7 +2117,6 @@ _
 (
 )
 }
-;
 break
 ;
 }
@@ -2431,31 +2428,13 @@ value
 None
 =
 >
-match
 self
 .
 default_value
-{
-Some
-(
-ref
-val
-)
-=
->
-Some
-(
-val
 .
 clone
 (
 )
-)
-None
-=
->
-None
-}
 }
 )
 }
@@ -2949,7 +2928,6 @@ err
 )
 )
 }
-;
 match
 writer
 .
@@ -3012,7 +2990,6 @@ _
 (
 )
 }
-;
 Ok
 (
 (
@@ -3266,7 +3243,6 @@ _
 (
 )
 }
-;
 Ok
 (
 (
@@ -3599,7 +3575,6 @@ str
 :
 from_utf8
 (
-&
 key
 )
 val

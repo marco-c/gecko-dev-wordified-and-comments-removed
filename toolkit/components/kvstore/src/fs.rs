@@ -150,7 +150,6 @@ OsString
 from_wide
 (
 &
-*
 self
 .
 0
@@ -204,7 +203,6 @@ String
 from_utf16
 (
 &
-*
 self
 .
 0
