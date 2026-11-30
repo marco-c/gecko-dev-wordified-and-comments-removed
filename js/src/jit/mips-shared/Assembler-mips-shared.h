@@ -6905,6 +6905,16 @@ false
 }
 static
 bool
+SupportsAndNot
+(
+)
+{
+return
+false
+;
+}
+static
+bool
 HasRoundInstruction
 (
 RoundingMode
