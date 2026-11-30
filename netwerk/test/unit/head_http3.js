@@ -254,10 +254,6 @@ async
 function
 create_masque_proxy_server
 (
-env
-=
-{
-}
 )
 {
 const
@@ -314,7 +310,6 @@ start
 (
 SERVER_PATH
 CERT_DB_PATH
-env
 )
 (
 )
