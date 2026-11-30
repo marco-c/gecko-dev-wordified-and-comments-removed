@@ -2002,6 +2002,9 @@ if
 (
 !
 mPrettyPrinting
+|
+|
+aWasDeferred
 )
 {
 return
