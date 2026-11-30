@@ -1813,6 +1813,7 @@ GetLineHeight
 )
 -
 1
+nullptr
 )
 ;
 reflowInput
