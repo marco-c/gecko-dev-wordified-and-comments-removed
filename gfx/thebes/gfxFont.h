@@ -3893,6 +3893,10 @@ uint32_t
 aIndex
 uint32_t
 aCh
+uint32_t
+aGlyphID
+float
+aAdvance
 )
 ;
 bool
@@ -3902,6 +3906,10 @@ uint32_t
 aIndex
 uint8_t
 aCh
+uint32_t
+aGlyphID
+float
+aAdvance
 )
 {
 return
@@ -3918,6 +3926,8 @@ uint32_t
 (
 aCh
 )
+aGlyphID
+aAdvance
 )
 ;
 }
