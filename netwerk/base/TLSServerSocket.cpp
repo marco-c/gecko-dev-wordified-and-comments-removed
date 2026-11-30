@@ -198,7 +198,7 @@ SSL_RENEGOTIATE_NEVER
 ;
 SetSessionTickets
 (
-true
+false
 )
 ;
 SetRequestClientCertificate
