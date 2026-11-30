@@ -5838,13 +5838,6 @@ live
 "
 in
 try_name
-and
-"
-sheriffed
-"
-not
-in
-try_name
 :
             
 return
@@ -5869,23 +5862,6 @@ accept_raptor_desktop_build
 platform
 )
 :
-            
-if
-"
-responsiveness
-"
-in
-try_name
-and
-"
-chrome
-"
-in
-try_name
-:
-                
-return
-False
             
 if
 "
