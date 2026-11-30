@@ -1511,6 +1511,7 @@ forget
 )
 0
 requestContentLength
+true
 )
 ;
 requestBody
@@ -4128,6 +4129,19 @@ mReader
 =
 nullptr
 ;
+if
+(
+rv
+=
+=
+NS_BASE_STREAM_INCOMPLETE
+)
+{
+rv
+=
+NS_ERROR_NET_PARTIAL_TRANSFER
+;
+}
 if
 (
 m0RTTInProgress
