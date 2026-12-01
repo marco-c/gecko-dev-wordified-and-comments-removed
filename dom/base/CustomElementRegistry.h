@@ -1582,6 +1582,9 @@ JSObject
 *
 >
 constructor
+ErrorResult
+&
+aRv
 )
 ;
 public
