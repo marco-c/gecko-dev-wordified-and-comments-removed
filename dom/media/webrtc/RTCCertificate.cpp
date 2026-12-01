@@ -1238,11 +1238,11 @@ override
 nsresult
 rv
 =
-GenerateAsymmetricKeyTask
-:
-:
-DoCrypto
+GenerateKeyPair
 (
+PK11_IsFIPS
+(
+)
 )
 ;
 NS_ENSURE_SUCCESS

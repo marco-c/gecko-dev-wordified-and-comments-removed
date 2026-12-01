@@ -909,6 +909,13 @@ mMLKEMParameterSet
 nsString
 mNamedCurve
 ;
+nsresult
+GenerateKeyPair
+(
+bool
+aSensitive
+)
+;
 virtual
 nsresult
 DoCrypto
