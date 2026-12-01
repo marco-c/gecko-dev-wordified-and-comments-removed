@@ -59,9 +59,6 @@ modelRevision
 "
 main
 "
-numContext
-:
-256
 }
 ;
 const
@@ -2051,9 +2048,6 @@ llama
 .
 cpp
 "
-numContext
-:
-128
 }
 )
 ;
@@ -2230,9 +2224,6 @@ llama
 .
 cpp
 "
-numContext
-:
-128
 }
 )
 ;
@@ -2275,7 +2266,10 @@ was
 ]
 nPredict
 :
-128
+512
+stopOnEndOfGenerationTokens
+:
+false
 }
 ;
 const
@@ -2485,9 +2479,6 @@ llama
 .
 cpp
 "
-numContext
-:
-256
 }
 )
 ;
@@ -2720,9 +2711,6 @@ llama
 .
 cpp
 "
-numContext
-:
-256
 }
 )
 ;
