@@ -146,12 +146,6 @@ imm
 elif
 defined
 (
-JS_CODEGEN_WASM32
-)
-|
-|
-defined
-(
 JS_CODEGEN_NONE
 )
 return

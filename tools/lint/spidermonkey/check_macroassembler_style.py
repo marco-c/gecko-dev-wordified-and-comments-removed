@@ -58,10 +58,6 @@ loong64
 "
 riscv64
 "
-    
-"
-wasm32
-"
 ]
 )
 all_shared_architecture_names
@@ -88,10 +84,6 @@ loong64
     
 "
 riscv64
-"
-    
-"
-wasm32
 "
 ]
 )

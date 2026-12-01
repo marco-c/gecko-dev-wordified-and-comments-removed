@@ -3050,12 +3050,6 @@ defined
 (
 JS_CODEGEN_NONE
 )
-|
-|
-defined
-(
-JS_CODEGEN_WASM32
-)
 static
 const
 unsigned

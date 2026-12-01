@@ -12555,13 +12555,6 @@ defined
 (
 JS_CODEGEN_NONE
 )
-&
-&
-!
-defined
-(
-JS_CODEGEN_WASM32
-)
 masm
 .
 quotient64
@@ -12692,13 +12685,6 @@ elif
 defined
 (
 JS_CODEGEN_NONE
-)
-&
-&
-!
-defined
-(
-JS_CODEGEN_WASM32
 )
 masm
 .
