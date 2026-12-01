@@ -377,7 +377,7 @@ NO_VALUE
 |
 info
 .
-isAudioSampleRateSupportedV21
+isAudioSampleRateSupported
 (
 format
 .
@@ -399,7 +399,7 @@ NO_VALUE
 |
 info
 .
-isAudioChannelCountSupportedV21
+isAudioChannelCountSupported
 (
 format
 .
