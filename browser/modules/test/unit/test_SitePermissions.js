@@ -155,6 +155,11 @@ media
 camera
 "
 "
+clipboard
+-
+read
+"
+"
 cookie
 "
 "
@@ -1866,6 +1871,11 @@ prompt
 "
 "
 camera
+"
+"
+clipboard
+-
+read
 "
 "
 loopback

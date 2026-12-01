@@ -37,6 +37,11 @@ protocol
 -
 handler
 "
+"
+clipboard
+-
+read
+"
 ]
 ;
 let
