@@ -1043,6 +1043,13 @@ bool
 false
 )
 \
+_
+(
+AllowVulkanANGLE
+bool
+false
+)
+\
 GFX_VARS_LIST_ANDROID
 (
 _

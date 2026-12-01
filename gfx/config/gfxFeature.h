@@ -599,6 +599,17 @@ OpenGL
 "
 )
 \
+_
+(
+WEBRENDER_ANGLE_VULKAN
+Feature
+"
+WebRender
+ANGLE
+Vulkan
+"
+)
+\
 /
 *
 Add

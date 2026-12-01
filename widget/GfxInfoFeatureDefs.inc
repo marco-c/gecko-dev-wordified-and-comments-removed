@@ -689,3 +689,14 @@ direct
 composition
 "
 )
+GFXINFO_FEATURE
+(
+WEBRENDER_ANGLE_VULKAN
+"
+webrender
+.
+angle
+-
+vulkan
+"
+)
