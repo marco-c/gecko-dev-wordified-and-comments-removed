@@ -22724,6 +22724,7 @@ netMonitorAPI
 async
 getHARFromNetMonitor
 (
+extensionPolicy
 )
 {
 const
@@ -22744,6 +22745,7 @@ netMonitor
 .
 getHar
 (
+extensionPolicy
 )
 ;
 har
@@ -22768,6 +22770,7 @@ async
 addRequestFinishedListener
 (
 listener
+extensionPolicy
 )
 {
 const
@@ -22785,6 +22788,7 @@ netMonitor
 addRequestFinishedListener
 (
 listener
+extensionPolicy
 )
 ;
 }
@@ -22870,6 +22874,7 @@ async
 fetchResponseContent
 (
 requestId
+extensionPolicy
 )
 {
 const
@@ -22888,6 +22893,7 @@ netMonitor
 fetchResponseContent
 (
 requestId
+extensionPolicy
 )
 ;
 }
