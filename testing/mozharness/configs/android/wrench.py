@@ -27,6 +27,12 @@ x86_64
 "
     
 "
+emulator_memory
+"
+:
+3072
+    
+"
 emulator_extra_args
 "
 :
@@ -74,15 +80,6 @@ selinux
         
 "
 permissive
-"
-        
-"
--
-memory
-"
-        
-"
-3072
 "
         
 "
