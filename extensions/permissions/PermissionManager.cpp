@@ -688,6 +688,12 @@ wake
 lock
 "
 _ns
+"
+clipboard
+-
+read
+"
+_ns
 }
 ;
 if
