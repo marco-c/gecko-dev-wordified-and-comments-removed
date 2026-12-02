@@ -244,6 +244,13 @@ h
 #
 include
 "
+nsAppRunner
+.
+h
+"
+#
+include
+"
 nsAppShell
 .
 h
@@ -2998,6 +3005,10 @@ GetDocument
 ;
 if
 (
+!
+gKioskMode
+&
+&
 StaticPrefs
 :
 :
@@ -15984,6 +15995,12 @@ NSEventModifierFlagDeviceIndependentFlagsMask
 NSEventModifierFlagFunction
 )
 {
+if
+(
+!
+gKioskMode
+)
+{
 [
 [
 self
@@ -15994,6 +16011,7 @@ toggleFullScreen
 nil
 ]
 ;
+}
 return
 ;
 }
