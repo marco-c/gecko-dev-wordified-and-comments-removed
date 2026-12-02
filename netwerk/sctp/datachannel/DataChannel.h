@@ -2158,6 +2158,12 @@ UnsetMessagesSentPromiseWhenSettled
 (
 )
 ;
+nsISerialEventTarget
+*
+GetIOThread
+(
+)
+;
 const
 nsCString
 mLabel
