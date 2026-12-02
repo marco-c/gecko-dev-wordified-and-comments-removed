@@ -1628,6 +1628,9 @@ mPort
 nsString
 mPath
 ;
+nsString
+mDecodedPath
+;
 mutable
 bool
 mGeneratedFromSelfKeyword
