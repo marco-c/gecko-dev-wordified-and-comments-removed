@@ -742,9 +742,6 @@ installGeneratedWidget
 (
 {
 name
-prompt
-=
-name
 }
 )
 {
@@ -918,6 +915,8 @@ stringify
 {
 name
 prompt
+:
+name
 }
 )
 }
