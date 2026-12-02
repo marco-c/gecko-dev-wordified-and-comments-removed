@@ -1743,6 +1743,14 @@ TemporaryStorageInitialized
 (
 )
 ;
+RefPtr
+<
+BoolPromise
+>
+FlushDirtyOriginInfosForTesting
+(
+)
+;
 using
 WriteLeasePromise
 =
