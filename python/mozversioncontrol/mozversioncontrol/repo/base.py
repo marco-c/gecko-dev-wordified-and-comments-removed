@@ -1368,6 +1368,22 @@ will
 be
 included
 .
+A
+renamed
+file
+counts
+as
+its
+        
+old
+path
+deleted
+and
+its
+new
+path
+added
+.
         
 mode
 can
