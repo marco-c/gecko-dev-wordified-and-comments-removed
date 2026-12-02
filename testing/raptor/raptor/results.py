@@ -4933,10 +4933,6 @@ conversion
 last_result
 =
 last_result
-                    
-raw_results
-=
-raw_btresults
                 
 )
             
@@ -5288,20 +5284,6 @@ parsing
                 
 )
             
-if
-"
-powerUsage
-"
-not
-in
-bt_result
-[
-"
-measurements
-"
-]
-:
-                
 _extract_android_power_vals
 (
 )
