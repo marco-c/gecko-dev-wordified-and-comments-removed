@@ -69,7 +69,7 @@ aTimeout
 nullptr
 )
 ;
-bool
+void
 wake
 (
 )

@@ -445,7 +445,7 @@ true
 template
 <
 >
-bool
+void
 Futex
 :
 :
@@ -453,7 +453,6 @@ wake
 (
 )
 {
-return
 syscall
 (
 SYS_futex
@@ -464,8 +463,6 @@ FUTEX_WAKE
 FUTEX_PRIVATE_FLAG
 1
 )
->
-0
 ;
 }
 template
