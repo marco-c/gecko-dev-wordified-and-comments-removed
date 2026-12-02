@@ -212,6 +212,10 @@ nsIFile
 >
 &
 aFile
+bool
+aCreate
+=
+true
 )
 const
 override
