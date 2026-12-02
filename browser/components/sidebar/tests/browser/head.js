@@ -1286,6 +1286,9 @@ async
 function
 showHistorySidebar
 (
+win
+=
+window
 {
 waitForPendingHistory
 =
@@ -1296,8 +1299,17 @@ true
 }
 )
 {
+await
+win
+.
+SidebarController
+.
+promiseInitialized
+;
 if
 (
+win
+.
 SidebarController
 .
 currentID
@@ -1314,7 +1326,7 @@ SidebarTestUtils
 .
 showPanel
 (
-window
+win
 "
 viewHistorySidebar
 "
@@ -1327,6 +1339,8 @@ contentDocument
 contentWindow
 }
 =
+win
+.
 SidebarController
 .
 browser
