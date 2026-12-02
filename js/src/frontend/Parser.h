@@ -4322,6 +4322,8 @@ Node
 name
 TaggedParserAtomIndex
 atom
+TaggedParserAtomIndex
+className
 ClassInitializedMembers
 &
 classInitializedMembers

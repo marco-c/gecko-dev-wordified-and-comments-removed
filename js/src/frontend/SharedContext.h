@@ -1283,6 +1283,7 @@ Null
 Undefined
 EmptyArray
 EmptyObject
+StaticRead
 }
 ;
 struct
@@ -1299,6 +1300,12 @@ valueKind
 ;
 double
 initialValue
+;
+TaggedParserAtomIndex
+staticMember
+;
+bool
+staticMemberIsPrivate
 ;
 }
 ;
