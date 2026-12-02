@@ -77,7 +77,7 @@ constexpr
 Register
 ICStubReg
 =
-t0
+t3
 ;
 static
 constexpr

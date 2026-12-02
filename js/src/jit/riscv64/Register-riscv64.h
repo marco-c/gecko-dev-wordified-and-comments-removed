@@ -943,7 +943,7 @@ InterpreterPCReg
 Registers
 :
 :
-t0
+t3
 }
 ;
 static
@@ -954,7 +954,7 @@ CallTempReg0
 Registers
 :
 :
-t0
+t3
 }
 ;
 static
@@ -987,7 +987,7 @@ CallTempReg3
 Registers
 :
 :
-t3
+t0
 }
 ;
 static
@@ -1020,10 +1020,10 @@ CallTempNonArgRegs
 ]
 =
 {
-t0
+t3
 t1
 t2
-t3
+t0
 }
 ;
 static
@@ -1241,7 +1241,7 @@ ABINonArgReg0
 Registers
 :
 :
-t0
+t3
 }
 ;
 static
@@ -1274,7 +1274,7 @@ ABINonArgReg3
 Registers
 :
 :
-t3
+t0
 }
 ;
 static
@@ -1285,7 +1285,7 @@ ABINonArgReturnReg0
 Registers
 :
 :
-t0
+t3
 }
 ;
 static
@@ -1318,7 +1318,7 @@ ABINonArgReturnVolatileReg
 Registers
 :
 :
-t0
+t3
 }
 ;
 static
