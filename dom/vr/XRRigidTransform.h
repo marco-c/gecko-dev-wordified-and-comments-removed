@@ -147,6 +147,15 @@ RawPosition
 )
 const
 ;
+gfx
+:
+:
+Matrix4x4Double
+RawTransform
+(
+)
+const
+;
 void
 Update
 (
