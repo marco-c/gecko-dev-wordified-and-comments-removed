@@ -48,8 +48,6 @@ import
     
 apply_partner_priority
     
-get_partner_treeherder
-    
 get_repack_ids_by_platform
 )
 transforms
@@ -411,47 +409,6 @@ repack_id
 ]
 =
 repack_id
-                    
-if
-config
-.
-kind
-=
-=
-"
-release
--
-partner
--
-repack
--
-chunking
--
-dummy
-"
-:
-                        
-partner_job
-[
-"
-treeherder
-"
-]
-=
-get_partner_treeherder
-(
-                            
-config
-partner_job
-dep_job
-"
-Rel
-"
-"
-c
-"
-                        
-)
                     
 yield
 partner_job
