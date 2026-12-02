@@ -761,6 +761,8 @@ controlling
 proxy
 -
 config
+-
+noicon
 "
 allowControl
 :
