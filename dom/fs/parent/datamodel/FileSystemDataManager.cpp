@@ -2489,7 +2489,7 @@ return
 fileId
 ;
 }
-void
+bool
 FileSystemDataManager
 :
 :
@@ -2654,6 +2654,7 @@ entry
 )
 {
 return
+false
 ;
 }
 MOZ_ASSERT
@@ -2772,7 +2773,7 @@ UpdateUsage
 aFileId
 )
 )
-QM_VOID
+false
 )
 ;
 QM_TRY
@@ -2787,7 +2788,7 @@ EndUsageTracking
 aFileId
 )
 )
-QM_VOID
+false
 )
 ;
 QM_TRY
@@ -2804,8 +2805,11 @@ aFileId
 aAbort
 )
 )
-QM_VOID
+false
 )
+;
+return
+aAbort
 ;
 }
 void

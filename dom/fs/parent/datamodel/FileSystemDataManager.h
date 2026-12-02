@@ -680,7 +680,7 @@ EntryId
 aEntryId
 )
 ;
-void
+bool
 UnlockShared
 (
 const
