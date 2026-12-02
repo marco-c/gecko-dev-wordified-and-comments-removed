@@ -24,7 +24,7 @@ endian
 LittleEndian
 as
 LE
-U16Bytes
+U16
 }
 ;
 use
@@ -871,7 +871,7 @@ Result
 '
 data
 [
-U16Bytes
+U16
 <
 LE
 >
@@ -903,7 +903,7 @@ read
 :
 :
 <
-U16Bytes
+U16
 <
 LE
 >
@@ -933,7 +933,7 @@ read_slice
 :
 :
 <
-U16Bytes
+U16
 <
 LE
 >

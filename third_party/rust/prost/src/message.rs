@@ -45,15 +45,6 @@ vec
 Vec
 ;
 use
-core
-:
-:
-fmt
-:
-:
-Debug
-;
-use
 bytes
 :
 :
@@ -118,8 +109,6 @@ pub
 trait
 Message
 :
-Debug
-+
 Send
 +
 Sync

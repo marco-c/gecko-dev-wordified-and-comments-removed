@@ -143,6 +143,10 @@ error
 ;
 pub
 mod
+options
+;
+pub
+mod
 strtab
 ;
 pub
@@ -1345,6 +1349,10 @@ error
 Result
 <
 Object
+<
+'
+_
+>
 >
 {
 if

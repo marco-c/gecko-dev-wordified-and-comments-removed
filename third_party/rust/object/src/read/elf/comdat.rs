@@ -32,7 +32,7 @@ endian
 :
 {
 Endianness
-U32Bytes
+U32
 }
 ;
 use
@@ -541,7 +541,7 @@ sections
 '
 data
 [
-U32Bytes
+U32
 <
 Elf
 :
@@ -636,6 +636,8 @@ endian
 file
 .
 data
+.
+0
 )
 .
 ok
@@ -645,13 +647,16 @@ ok
 ?
 ;
 if
-flag
 !
-=
+flag
+.
+contains
+(
 elf
 :
 :
 GRP_COMDAT
+)
 {
 return
 None
@@ -1135,7 +1140,7 @@ Iter
 <
 '
 data
-U32Bytes
+U32
 <
 Elf
 :

@@ -20,6 +20,7 @@ HashMap
 [
 derive
 (
+Clone
 Debug
 Eq
 PartialEq
@@ -814,6 +815,7 @@ u64
 [
 derive
 (
+Clone
 Debug
 PartialEq
 Eq

@@ -1440,6 +1440,14 @@ u16
 ;
 pub
 const
+EM_LOONGARCH
+:
+u16
+=
+258
+;
+pub
+const
 EM_NUM
 :
 u16
@@ -2525,6 +2533,12 @@ EM_BPF
 >
 "
 BPF
+"
+EM_LOONGARCH
+=
+>
+"
+LOONGARCH
 "
 _val
 =

@@ -18,11 +18,11 @@ crate
 :
 :
 {
-endian
 CompressedFileRange
 CompressionFormat
 ReadRef
-U32Bytes
+U32
+endian
 }
 ;
 pub
@@ -137,7 +137,7 @@ read
 :
 :
 <
-U32Bytes
+U32
 <
 _
 >

@@ -1,6 +1,6 @@
 pub
 use
-procfs_core
+num_derive
 :
 :
 *

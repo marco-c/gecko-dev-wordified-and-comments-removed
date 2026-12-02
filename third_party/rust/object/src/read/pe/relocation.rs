@@ -550,10 +550,16 @@ u32
 )
 typ
 :
+pe
+:
+:
+BaseRelocationType
+(
 reloc
 >
 >
 12
+)
 }
 )
 ;
@@ -582,5 +588,8 @@ u32
 pub
 typ
 :
-u16
+pe
+:
+:
+BaseRelocationType
 }

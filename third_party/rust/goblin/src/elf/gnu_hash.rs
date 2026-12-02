@@ -676,6 +676,8 @@ static
 str
 >
 {
+unsafe
+{
 if
 hashtab
 .
@@ -1103,6 +1105,7 @@ chains
 dynsyms
 }
 )
+}
 }
 /
 /

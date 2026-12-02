@@ -156,6 +156,14 @@ u32
 ;
 pub
 const
+ELFCOMPRESS_ZSTD
+:
+u32
+=
+2
+;
+pub
+const
 ELFCOMPRESS_LOOS
 :
 u32

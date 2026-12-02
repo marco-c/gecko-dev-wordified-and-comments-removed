@@ -2300,6 +2300,8 @@ a
 ProgramHeader
 ]
 {
+unsafe
+{
 slice
 :
 :
@@ -2308,6 +2310,7 @@ from_raw_parts
 phdrp
 phnum
 )
+}
 }
 #
 [

@@ -97,9 +97,9 @@ format
 varint
 /
 {
+name
 }
 "
-name
 )
 ;
 let
@@ -236,7 +236,10 @@ buf
 )
 ;
 }
-criterion
+std
+:
+:
+hint
 :
 :
 black_box
@@ -370,7 +373,10 @@ is_ok
 )
 )
 ;
-criterion
+std
+:
+:
+hint
 :
 :
 black_box
@@ -444,7 +450,10 @@ value
 )
 ;
 }
-criterion
+std
+:
+:
+hint
 :
 :
 black_box

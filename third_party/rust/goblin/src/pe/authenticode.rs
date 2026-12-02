@@ -27,11 +27,11 @@ super
 :
 :
 {
+PE
 section_table
 :
 :
 SectionTable
-PE
 }
 ;
 static
@@ -672,8 +672,9 @@ IterState
 :
 Sections
 {
-mut
 tail
+:
+_
 mut
 sum_of_bytes_hashed
 }
@@ -714,10 +715,6 @@ section
 size_of_raw_data
 as
 usize
-;
-tail
-=
-end
 ;
 sum_of_bytes_hashed
 +
@@ -772,6 +769,8 @@ IterState
 Sections
 {
 tail
+:
+end
 sum_of_bytes_hashed
 }
 ;

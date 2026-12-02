@@ -155,7 +155,6 @@ section
 .
 sh_flags
 =
-(
 elf
 :
 :
@@ -165,9 +164,6 @@ elf
 :
 :
 SHF_WRITE
-)
-as
-u64
 ;
 section
 .
@@ -487,8 +483,6 @@ elf
 :
 :
 SHF_ALLOC
-as
-u64
 ;
 section
 .
@@ -568,8 +562,6 @@ elf
 :
 :
 SHF_ALLOC
-as
-u64
 ;
 section
 .
@@ -1036,7 +1028,7 @@ elf
 :
 AttributesSubsubsection
 {
-tag
+scope
 :
 build
 :
@@ -1044,7 +1036,7 @@ build
 elf
 :
 :
-AttributeTag
+AttributeScope
 :
 :
 File
@@ -1289,14 +1281,14 @@ subsubsections
 0
 ]
 .
-tag
+scope
 build
 :
 :
 elf
 :
 :
-AttributeTag
+AttributeScope
 :
 :
 File
@@ -1490,7 +1482,6 @@ section
 .
 sh_flags
 =
-(
 elf
 :
 :
@@ -1500,9 +1491,6 @@ elf
 :
 :
 SHF_EXECINSTR
-)
-as
-u64
 ;
 section
 .
@@ -1593,8 +1581,6 @@ elf
 :
 :
 SHF_ALLOC
-as
-u64
 ;
 section
 .
@@ -1672,8 +1658,6 @@ elf
 :
 :
 SHF_ALLOC
-as
-u64
 ;
 section
 .
@@ -1753,8 +1737,6 @@ elf
 :
 :
 SHF_ALLOC
-as
-u64
 ;
 section
 .

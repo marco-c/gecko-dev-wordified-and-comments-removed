@@ -59,6 +59,12 @@ use
 syn
 :
 :
+Path
+;
+use
+syn
+:
+:
 {
 Attribute
 Expr
@@ -616,6 +622,10 @@ encode
 (
 &
 self
+prost_path
+:
+&
+Path
 ident
 :
 TokenStream
@@ -642,6 +652,7 @@ scalar
 .
 encode
 (
+prost_path
 ident
 )
 Field
@@ -658,6 +669,7 @@ message
 .
 encode
 (
+prost_path
 ident
 )
 Field
@@ -674,6 +686,7 @@ map
 .
 encode
 (
+prost_path
 ident
 )
 Field
@@ -706,6 +719,7 @@ group
 .
 encode
 (
+prost_path
 ident
 )
 }
@@ -716,6 +730,10 @@ merge
 (
 &
 self
+prost_path
+:
+&
+Path
 ident
 :
 TokenStream
@@ -742,6 +760,7 @@ scalar
 .
 merge
 (
+prost_path
 ident
 )
 Field
@@ -758,6 +777,7 @@ message
 .
 merge
 (
+prost_path
 ident
 )
 Field
@@ -774,6 +794,7 @@ map
 .
 merge
 (
+prost_path
 ident
 )
 Field
@@ -806,6 +827,7 @@ group
 .
 merge
 (
+prost_path
 ident
 )
 }
@@ -816,6 +838,10 @@ encoded_len
 (
 &
 self
+prost_path
+:
+&
+Path
 ident
 :
 TokenStream
@@ -842,6 +868,7 @@ scalar
 .
 encoded_len
 (
+prost_path
 ident
 )
 Field
@@ -858,6 +885,7 @@ map
 .
 encoded_len
 (
+prost_path
 ident
 )
 Field
@@ -874,6 +902,7 @@ msg
 .
 encoded_len
 (
+prost_path
 ident
 )
 Field
@@ -906,6 +935,7 @@ group
 .
 encoded_len
 (
+prost_path
 ident
 )
 }
@@ -1016,6 +1046,10 @@ default
 (
 &
 self
+prost_path
+:
+&
+Path
 )
 -
 >
@@ -1039,6 +1073,7 @@ scalar
 .
 default
 (
+prost_path
 )
 _
 =
@@ -1069,6 +1104,10 @@ debug
 (
 &
 self
+prost_path
+:
+&
+Path
 ident
 :
 TokenStream
@@ -1099,6 +1138,7 @@ scalar
 .
 debug
 (
+prost_path
 quote
 !
 (
@@ -1139,6 +1179,7 @@ map
 .
 debug
 (
+prost_path
 quote
 !
 (
@@ -1179,6 +1220,10 @@ methods
 (
 &
 self
+prost_path
+:
+&
+Path
 ident
 :
 &
@@ -1225,6 +1270,7 @@ map
 .
 methods
 (
+prost_path
 ident
 )
 _
@@ -1590,10 +1636,6 @@ Token
 parse_terminated
 )
 ?
-.
-into_iter
-(
-)
 )
 }
 }
@@ -1658,21 +1700,21 @@ bail
 (
 "
 {
+message
 }
 :
 {
+existing
 :
 ?
 }
 and
 {
+value
 :
 ?
 }
 "
-message
-existing
-value
 )
 ;
 }
@@ -1722,9 +1764,9 @@ bail
 (
 "
 {
+message
 }
 "
-message
 )
 ;
 }
@@ -1959,10 +2001,10 @@ bail
 "
 invalid
 {
+key
 }
 attribute
 "
-key
 )
 }
 }
@@ -2191,11 +2233,11 @@ tag
 attribute
 :
 {
+attr
 :
 ?
 }
 "
-attr
 )
 }
 _
@@ -2210,11 +2252,11 @@ tag
 attribute
 :
 {
+attr
 :
 ?
 }
 "
-attr
 )
 }
 }
@@ -2439,11 +2481,11 @@ tag
 attribute
 :
 {
+attr
 :
 ?
 }
 "
-attr
 )
 }
 }

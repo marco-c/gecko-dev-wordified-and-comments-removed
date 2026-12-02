@@ -27,7 +27,6 @@ read
 :
 :
 {
-parse_debug_info_offset
 Error
 Reader
 ReaderOffset
@@ -356,8 +355,8 @@ header
 self
 .
 current_set
-{
-if
+&
+&
 !
 input
 .
@@ -427,7 +426,6 @@ Err
 e
 )
 ;
-}
 }
 }
 }
@@ -755,12 +753,16 @@ version
 let
 unit_offset
 =
-parse_debug_info_offset
-(
-&
-mut
 rest
+.
+read_offset
+(
 format
+)
+.
+map
+(
+DebugInfoOffset
 )
 ?
 ;
