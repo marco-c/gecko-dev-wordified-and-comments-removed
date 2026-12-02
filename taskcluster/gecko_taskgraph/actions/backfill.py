@@ -5,6 +5,12 @@ re
 import
 sys
 from
+concurrent
+.
+futures
+import
+ThreadPoolExecutor
+from
 functools
 import
 partial
@@ -103,6 +109,9 @@ bk
 MIN_SLICE_GAP
 =
 7
+MAX_BACKFILL_WORKERS
+=
+8
 _PRIORITIES
 =
 [
@@ -1308,16 +1317,17 @@ planned_pushes
     
 )
     
-for
-i
-push_id
-in
-enumerate
+def
+trigger_for_push
 (
-planned_pushes
-1
+item
 )
 :
+        
+i
+push_id
+=
+item
         
 try
 :
@@ -1358,7 +1368,8 @@ push_id
 "
 )
             
-continue
+return
+False
         
 logger
 .
@@ -1482,9 +1493,43 @@ push_id
 "
 )
             
+return
+True
+        
+return
+False
+    
+if
+planned_pushes
+:
+        
+with
+ThreadPoolExecutor
+(
+max_workers
+=
+MAX_BACKFILL_WORKERS
+)
+as
+executor
+:
+            
 failed
 =
-True
+any
+(
+executor
+.
+map
+(
+trigger_for_push
+enumerate
+(
+planned_pushes
+1
+)
+)
+)
     
 if
 failed
