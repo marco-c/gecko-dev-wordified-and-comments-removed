@@ -112,11 +112,8 @@ GenericPromise
 struct
 InitParams
 {
-nsCString
-mNodeId
-;
-MFCDMStoreType
-mStoreType
+nsString
+mOrigin
 ;
 CopyableTArray
 <

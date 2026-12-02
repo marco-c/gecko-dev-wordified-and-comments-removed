@@ -117,10 +117,7 @@ Init
 (
 aParams
 .
-mNodeId
-aParams
-.
-mStoreType
+mOrigin
 aParams
 .
 mInitDataTypes

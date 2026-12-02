@@ -138,11 +138,9 @@ InitPromise
 Init
 (
 const
-nsACString
+nsAString
 &
-aNodeId
-MFCDMStoreType
-aStoreType
+aOrigin
 const
 CopyableTArray
 <
