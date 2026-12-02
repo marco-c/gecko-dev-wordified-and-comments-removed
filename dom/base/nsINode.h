@@ -5180,6 +5180,16 @@ return
 sMutationObserverCallbackBitsGeneration
 ;
 }
+static
+uint64_t
+ChildListGeneration
+(
+)
+{
+return
+sChildListGeneration
+;
+}
 void
 AddAnimationObserver
 (
@@ -11302,6 +11312,10 @@ private
 static
 uint32_t
 sMutationObserverCallbackBitsGeneration
+;
+static
+uint64_t
+sChildListGeneration
 ;
 }
 ;

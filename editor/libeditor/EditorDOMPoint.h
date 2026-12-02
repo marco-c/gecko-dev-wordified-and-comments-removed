@@ -1198,7 +1198,9 @@ mParent
 ?
 aOther
 .
-mOffset
+ValidCachedOffset
+(
+)
 :
 Nothing
 (
@@ -6403,7 +6405,9 @@ mOffset
 =
 aOther
 .
-mOffset
+ValidCachedOffset
+(
+)
 ;
 mIsChildInitialized
 =
@@ -6431,8 +6435,6 @@ IsContainerNode
 |
 |
 (
-aOther
-.
 mOffset
 .
 isSome
@@ -6441,8 +6443,6 @@ isSome
 &
 &
 !
-aOther
-.
 mOffset
 .
 value
