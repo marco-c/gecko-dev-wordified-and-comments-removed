@@ -161,6 +161,17 @@ UnconnectedUDPConnsLength
 )
 const
 ;
+virtual
+bool
+IsDone
+(
+)
+const
+{
+return
+false
+;
+}
 bool
 IsSpeculative
 (
