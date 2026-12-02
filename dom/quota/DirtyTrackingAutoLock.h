@@ -374,6 +374,12 @@ DirtyTrackingAutoLock
 =
 default
 ;
+void
+AssertDirtyOnDisk
+(
+)
+const
+;
 static
 void
 *
