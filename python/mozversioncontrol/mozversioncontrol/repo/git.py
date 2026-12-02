@@ -1463,19 +1463,6 @@ append
 "
 -
 -
-no
--
-renames
-"
-)
-        
-cmd
-.
-append
-(
-"
--
--
 diff
 -
 filter
@@ -1564,14 +1551,6 @@ log
 name
 -
 only
-"
-            
-"
--
--
-no
--
-renames
 "
             
 f
