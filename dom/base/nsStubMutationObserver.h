@@ -66,6 +66,13 @@ aNode
 )
 const
 ;
+void
+SetEnabledCallbacks
+(
+uint32_t
+aCallbacks
+)
+;
 private
 :
 friend
