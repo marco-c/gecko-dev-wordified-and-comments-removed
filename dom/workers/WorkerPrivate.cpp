@@ -11094,6 +11094,15 @@ GlobalScope
 (
 )
 ;
+if
+(
+!
+globalScope
+)
+{
+return
+;
+}
 RefPtr
 <
 WorkerNavigator
