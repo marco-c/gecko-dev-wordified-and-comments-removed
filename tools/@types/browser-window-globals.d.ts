@@ -595,14 +595,6 @@ string
 string
 >
 ;
-cache
-:
-Map
-<
-string
-string
->
-;
 getText
 (
 nodeId
