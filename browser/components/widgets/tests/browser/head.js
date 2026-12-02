@@ -672,7 +672,7 @@ files
 {
 return
 {
-finalOutput
+text
 :
 "
 "
