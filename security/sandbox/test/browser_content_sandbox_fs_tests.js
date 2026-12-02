@@ -1015,7 +1015,7 @@ GetFileBrowser
 let
 level
 =
-GetSandboxLevel
+GetEffectiveContentSandboxLevel
 (
 )
 ;
