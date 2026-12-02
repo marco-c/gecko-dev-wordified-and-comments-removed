@@ -149,6 +149,15 @@ aDir
 )
 ;
 static
+bool
+GetMFCDMAppContainerTempDir
+(
+nsAString
+&
+aPath
+)
+;
+static
 void
 CacheGeckoDirs
 (

@@ -382,6 +382,16 @@ EnsureMFCDMThrowawayStorage
 (
 )
 ;
+void
+RemoveUnreferencedMFCDMStorage
+(
+)
+;
+void
+RemoveMFCDMTempStores
+(
+)
+;
 #
 endif
 #
