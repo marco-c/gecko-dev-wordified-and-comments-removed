@@ -709,6 +709,7 @@ nsContainerFrame
 GetRootElementFrame
 (
 )
+const
 {
 return
 mRootElementFrame
@@ -719,6 +720,7 @@ nsIFrame
 GetRootElementStyleFrame
 (
 )
+const
 {
 return
 mRootElementStyleFrame
@@ -729,6 +731,7 @@ nsPageSequenceFrame
 GetPageSequenceFrame
 (
 )
+const
 {
 return
 mPageSequenceFrame
@@ -739,6 +742,7 @@ nsCanvasFrame
 GetCanvasFrame
 (
 )
+const
 {
 return
 mCanvasFrame
@@ -749,11 +753,19 @@ nsCanvasFrame
 GetDocElementContainingBlock
 (
 )
+const
 {
 return
 mDocElementContainingBlock
 ;
 }
+nsContainerFrame
+*
+GetDocElementFixedPosContainingBlock
+(
+)
+const
+;
 void
 AddSizeOfIncludingThis
 (
@@ -5229,7 +5241,7 @@ ConstructAnonymousContentForRoot
 nsFrameConstructorState
 &
 aState
-nsContainerFrame
+nsCanvasFrame
 *
 aCanvasFrame
 nsIContent
