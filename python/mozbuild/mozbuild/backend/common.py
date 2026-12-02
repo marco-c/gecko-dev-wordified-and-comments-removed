@@ -4811,6 +4811,25 @@ if
 rust_libs
             
 and
+self
+.
+environment
+.
+substs
+.
+get
+(
+"
+OS_ARCH
+"
+)
+!
+=
+"
+Darwin
+"
+            
+and
 isinstance
 (
 input_bin
