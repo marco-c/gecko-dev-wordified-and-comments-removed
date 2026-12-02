@@ -6871,6 +6871,7 @@ None
 let
 sr
 =
+(
 self
 .
 as_node
@@ -6879,7 +6880,18 @@ as_node
 .
 0
 .
-mSubtreeRoot
+mSubtreeRootAndObserverBits
+&
+!
+(
+structs
+:
+:
+NODE_OBSERVER_BITS_MASK
+as
+usize
+)
+)
 as
 *
 const
