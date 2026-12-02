@@ -13827,6 +13827,17 @@ mArenaIdKey
 mArenaIdRotation
 )
 ;
+MOZ_ASSERT
+(
+ret
+-
+>
+mId
+!
+=
+0
+)
+;
 mPrivateArenas
 .
 Insert
