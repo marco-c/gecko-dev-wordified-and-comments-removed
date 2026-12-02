@@ -65,7 +65,7 @@ void
 usable_ptr_t
 ;
 typedef
-size_t
+uintptr_t
 arena_id_t
 ;
 typedef
