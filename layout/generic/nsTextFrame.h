@@ -3147,6 +3147,19 @@ GetSelectionDetails
 (
 )
 ;
+mozilla
+:
+:
+UniquePtr
+<
+SelectionDetails
+>
+GetSelectionDetails
+(
+int32_t
+aContentLength
+)
+;
 already_AddRefed
 <
 ComputedStyle
@@ -3188,6 +3201,8 @@ aBlock
 PropertyProvider
 &
 aProvider
+int32_t
+aContentLength
 nsRect
 *
 aInkOverflowRect
@@ -3611,6 +3626,8 @@ CombineSelectionUnderlineRect
 nsPresContext
 *
 aPresContext
+int32_t
+aContentLength
 nsRect
 &
 aRect
