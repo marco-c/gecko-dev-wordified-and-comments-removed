@@ -394,7 +394,7 @@ Telemetry
 HistogramID
 :
 :
-A11Y_CONSUMERS
+SHUTDOWN_OK
 mozilla
 :
 :
@@ -437,7 +437,7 @@ Telemetry
 HistogramID
 :
 :
-A11Y_CONSUMERS
+SHUTDOWN_OK
 )
 =
 =
