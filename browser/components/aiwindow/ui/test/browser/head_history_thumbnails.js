@@ -369,7 +369,7 @@ const
 aiChatBrowser
 =
 await
-getAIChatBrowser
+getAichatBrowser
 (
 browser
 )
@@ -601,7 +601,7 @@ const
 aiChatBrowser
 =
 await
-getAIChatBrowser
+getAichatBrowser
 (
 browser
 )
@@ -798,7 +798,7 @@ const
 aiChatBrowser
 =
 await
-getAIChatBrowser
+getAichatBrowser
 (
 browser
 )

@@ -1264,7 +1264,7 @@ const
 aichatBrowser
 =
 await
-getAIChatBrowser
+getAichatBrowser
 (
 sidebarBrowser
 )

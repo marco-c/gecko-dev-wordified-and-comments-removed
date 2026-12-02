@@ -932,7 +932,7 @@ const
 aichatBrowser
 =
 await
-getAIChatBrowser
+getAichatBrowser
 (
 browser
 )
@@ -3624,7 +3624,7 @@ Tabs
 )
 ;
 return
-getAIChatBrowser
+getAichatBrowser
 (
 browser
 )
