@@ -1,0 +1,15 @@
+assert
+.
+sameValue
+(
+Symbol
+.
+keyFor
+(
+Symbol
+.
+dispose
+)
+undefined
+)
+;
