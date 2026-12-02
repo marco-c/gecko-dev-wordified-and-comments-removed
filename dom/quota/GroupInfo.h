@@ -227,6 +227,15 @@ aOriginInfo
 )
 ;
 void
+LockedAdjustReservedUsageForRemovedOriginInfo
+(
+const
+OriginInfo
+&
+aOriginInfo
+)
+;
+void
 LockedRemoveOriginInfo
 (
 const
@@ -279,6 +288,11 @@ mPersistenceType
 ;
 int64_t
 mUsage
+;
+int64_t
+mReservedUsage
+=
+0
 ;
 }
 ;

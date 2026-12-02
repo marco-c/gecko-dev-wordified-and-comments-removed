@@ -4801,6 +4801,11 @@ mTemporaryStorageUsageUnderflowCount
 0
 ;
 int64_t
+mTemporaryStorageReservedUsage
+=
+0
+;
+int64_t
 mNextDirectoryLockId
 ;
 bool

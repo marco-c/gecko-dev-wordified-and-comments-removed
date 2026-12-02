@@ -61,6 +61,16 @@ TestLocalStorage
 .
 cpp
 "
+"
+TestLSQuotaAccounting
+.
+cpp
+"
+"
+TestLSWriteOptimizer
+.
+cpp
+"
 ]
 include
 (
