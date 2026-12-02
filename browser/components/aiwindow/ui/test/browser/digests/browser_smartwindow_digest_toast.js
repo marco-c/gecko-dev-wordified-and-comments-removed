@@ -29,6 +29,8 @@ test
 /
 browser
 /
+digests
+/
 test_smartwindow_digest_toast_page
 .
 html
