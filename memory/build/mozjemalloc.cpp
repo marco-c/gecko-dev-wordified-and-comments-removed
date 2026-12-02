@@ -799,10 +799,6 @@ GetPrivateArena
 arena_id_t
 aArenaId
 )
-MOZ_EXCLUDES
-(
-mLock
-)
 ;
 arena_t
 *
