@@ -3493,6 +3493,9 @@ Decimal
 Hexadecimal
 Flow
 TerminatingFlow
+CausalFlow
+CausalFlowTerminating
+CausalFlowNonterminating
 }
 ;
 template

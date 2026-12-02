@@ -62,7 +62,7 @@ const
 int
 GECKO_PROFILER_FORMAT_VERSION
 =
-36
+38
 ;
 namespace
 baseprofiler
