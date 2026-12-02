@@ -1048,8 +1048,8 @@ volPath
 MAX_PATH
 ]
 ;
-if
-(
+mAllowRemoteImageLoads
+=
 :
 :
 GetVolumePathNameW
@@ -1073,6 +1073,10 @@ volPath
 =
 =
 DRIVE_REMOTE
+;
+if
+(
+mAllowRemoteImageLoads
 &
 &
 wGMPPath

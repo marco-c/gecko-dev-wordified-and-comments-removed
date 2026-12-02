@@ -818,6 +818,11 @@ wstring
 mAllowedFilesRead
 ;
 bool
+mAllowRemoteImageLoads
+=
+false
+;
+bool
 mEnableSandboxLogging
 ;
 int32_t

@@ -140,7 +140,7 @@ aDir
 ;
 static
 void
-GeckoDependentInitialize
+CacheGeckoDirs
 (
 )
 ;
@@ -242,6 +242,16 @@ file
 )
 ;
 void
+AllowRemoteImageLoads
+(
+)
+{
+mAllowRemoteImageLoads
+=
+true
+;
+}
+void
 AddHandleToShare
 (
 HANDLE
@@ -275,6 +285,11 @@ sandbox
 TargetPolicy
 >
 mPolicy
+;
+bool
+mAllowRemoteImageLoads
+=
+false
 ;
 }
 ;
