@@ -1002,12 +1002,8 @@ Http2StreamBase
 (
 )
 ;
-friend
-class
-DeleteHttp2StreamBase
-;
-void
-DeleteSelfOnSocketThread
+bool
+DispatchRelease
 (
 )
 ;
