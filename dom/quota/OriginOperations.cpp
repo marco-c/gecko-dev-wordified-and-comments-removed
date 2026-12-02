@@ -16716,6 +16716,14 @@ aQuotaManager
 IsTemporaryStorageInitializedInternal
 (
 )
+&
+&
+aQuotaManager
+.
+IsTemporaryOriginInitializedInternal
+(
+originMetadata
+)
 )
 {
 aQuotaManager
