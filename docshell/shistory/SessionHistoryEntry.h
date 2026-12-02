@@ -1930,14 +1930,6 @@ GetParent
 )
 ;
 void
-SetInfo
-(
-SessionHistoryInfo
-*
-aInfo
-)
-;
-void
 ReplaceInfo
 (
 SessionHistoryInfo
