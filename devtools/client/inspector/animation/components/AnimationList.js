@@ -263,6 +263,11 @@ index
 AnimationItem
 (
 {
+key
+:
+animation
+.
+actorID
 animation
 dispatch
 getAnimatedPropertyMap
