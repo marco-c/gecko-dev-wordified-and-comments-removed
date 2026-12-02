@@ -1327,6 +1327,9 @@ OrientationType
 :
 uint8_t
 ;
+struct
+ParseHTMLUnsafeOptions
+;
 enum
 class
 PopoverAttributeState
@@ -17036,7 +17039,7 @@ TrustedHTMLOrString
 &
 aHTML
 const
-SetHTMLUnsafeOptions
+ParseHTMLUnsafeOptions
 &
 aOptions
 nsIPrincipal
