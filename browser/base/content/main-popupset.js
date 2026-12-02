@@ -3580,9 +3580,6 @@ shortcut
 tooltip
 "
 :
-if
-(
-!
 DynamicShortcutTooltip
 .
 updateText
@@ -3591,15 +3588,7 @@ event
 .
 target
 )
-)
-{
-event
-.
-preventDefault
-(
-)
 ;
-}
 break
 ;
 case
