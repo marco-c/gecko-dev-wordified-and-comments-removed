@@ -353,11 +353,6 @@ Lock
 ;
 }
 }
-void
-EagerMarkAsDirty
-(
-)
-;
 DirtyTrackingAutoLock
 (
 DirtyTrackingAutoLock
