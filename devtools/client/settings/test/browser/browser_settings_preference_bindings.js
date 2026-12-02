@@ -526,9 +526,9 @@ append
 checkbox
 )
 ;
-doc
+root
 .
-body
+shadowRoot
 .
 append
 (
