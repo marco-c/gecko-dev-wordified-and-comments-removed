@@ -181,6 +181,7 @@ ChosenMenuItemsShouldBlink
 WindowsAccentColorInTitlebar
 WindowsMica
 WindowsMicaPopups
+Windows11
 MacBigSurTheme
 MacTahoeTheme
 AlertNotificationOrigin
