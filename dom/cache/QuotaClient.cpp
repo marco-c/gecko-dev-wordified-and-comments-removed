@@ -538,6 +538,11 @@ OpenDBConnection
 directoryMetadata
 aDBFile
 aMaybeCipherKey
+true
+CheckpointOnClose
+:
+:
+Enabled
 )
 )
 ;
@@ -745,6 +750,11 @@ OpenDBConnection
 directoryMetadata
 aDBFile
 aMaybeCipherKey
+true
+CheckpointOnClose
+:
+:
+Enabled
 )
 )
 ;

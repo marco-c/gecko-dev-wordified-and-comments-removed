@@ -46,6 +46,14 @@ dom
 :
 cache
 {
+enum
+class
+CheckpointOnClose
+{
+Enabled
+Disabled
+}
+;
 Result
 <
 nsCOMPtr
@@ -70,6 +78,10 @@ CipherKey
 >
 &
 aMaybeCipherKey
+bool
+aAllowWipe
+CheckpointOnClose
+aCheckpointOnClose
 )
 ;
 class
