@@ -426,6 +426,11 @@ records
 SSLTokensCacheCertDERByFingerprint
 certs
 ;
+uint32_t
+cacheSize
+=
+0
+;
 }
 ;
 }
