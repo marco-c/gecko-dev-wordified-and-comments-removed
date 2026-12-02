@@ -836,7 +836,7 @@ MOCK_RS_RECORDS
 "
 chat
 "
-12
+13
 ]
 [
 "
@@ -1167,7 +1167,7 @@ prompt
 version
 :
 "
-v12
+v13
 .
 0
 "
@@ -1252,7 +1252,7 @@ parameters
 version
 :
 "
-v12
+v13
 .
 0
 "
@@ -1353,7 +1353,7 @@ prompt
 version
 :
 "
-v12
+v13
 .
 0
 "
@@ -1447,7 +1447,7 @@ parameters
 version
 :
 "
-v12
+v13
 .
 0
 "
