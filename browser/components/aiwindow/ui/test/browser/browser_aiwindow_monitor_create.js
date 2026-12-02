@@ -4914,6 +4914,7 @@ popPrefEnv
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

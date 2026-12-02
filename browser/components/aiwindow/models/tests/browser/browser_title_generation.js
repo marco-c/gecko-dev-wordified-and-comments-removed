@@ -138,12 +138,6 @@ finally
 await
 mockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-mockEngineManager
-.
 cleanupMocks
 (
 )

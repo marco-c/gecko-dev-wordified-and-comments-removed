@@ -916,6 +916,7 @@ restore
 (
 )
 ;
+await
 mockEngineMan
 .
 cleanupMocks
@@ -2096,6 +2097,7 @@ restore
 (
 )
 ;
+await
 mockEngineMan
 .
 cleanupMocks

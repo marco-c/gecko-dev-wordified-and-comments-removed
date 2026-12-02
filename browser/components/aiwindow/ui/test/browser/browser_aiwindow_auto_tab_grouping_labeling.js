@@ -531,6 +531,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -734,6 +735,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -905,6 +907,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks
@@ -994,6 +997,11 @@ buildProposals
 ]
 )
 ;
+const
+{
+reject
+}
+=
 await
 mockEngine
 .
@@ -1006,11 +1014,16 @@ NAMING_PURPOSE
 }
 )
 ;
-await
-mockEngine
-.
-rejectAllRequests
+reject
 (
+new
+Error
+(
+"
+Rate
+limited
+"
+)
 )
 ;
 const
@@ -1060,6 +1073,7 @@ restore
 (
 )
 ;
+await
 mockEngine
 .
 cleanupMocks

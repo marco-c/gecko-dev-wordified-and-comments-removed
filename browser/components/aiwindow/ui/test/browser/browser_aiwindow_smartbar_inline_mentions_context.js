@@ -894,12 +894,6 @@ finally
 await
 mockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-mockEngineManager
-.
 cleanupMocks
 (
 )
@@ -1162,12 +1156,6 @@ urlToken
 finally
 {
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 mockEngineManager
 .
 cleanupMocks

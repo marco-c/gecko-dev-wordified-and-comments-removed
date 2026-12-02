@@ -966,13 +966,6 @@ win
 mockEngineManager
 )
 {
-await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 if
 (
 win
@@ -1000,6 +993,7 @@ popPrefEnv
 (
 )
 ;
+await
 mockEngineManager
 .
 cleanupMocks

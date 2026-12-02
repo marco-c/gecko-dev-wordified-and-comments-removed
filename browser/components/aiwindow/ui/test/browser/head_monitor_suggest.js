@@ -443,9 +443,9 @@ SUGGEST_REGION
 false
 )
 ;
-AIWindow
+AIWindowToolbarButtons
 .
-_updateMonitorWidgetRegistration
+updateMonitorRegistration
 (
 )
 ;
@@ -967,12 +967,6 @@ win
 )
 ;
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 mockEngineManager
 .
 cleanupMocks

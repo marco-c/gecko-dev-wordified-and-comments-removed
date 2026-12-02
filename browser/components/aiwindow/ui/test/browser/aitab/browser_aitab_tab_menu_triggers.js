@@ -233,12 +233,6 @@ async
 await
 gMockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-gMockEngineManager
-.
 cleanupMocks
 (
 )

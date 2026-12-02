@@ -942,12 +942,6 @@ finally
 await
 mockEngineManager
 .
-rejectAllRequests
-(
-)
-;
-mockEngineManager
-.
 cleanupMocks
 (
 )
@@ -1419,12 +1413,6 @@ header
 finally
 {
 await
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 mockEngineManager
 .
 cleanupMocks

@@ -176,12 +176,6 @@ mockEngineMan
 await
 mockEngineMan
 .
-rejectAllRequests
-(
-)
-;
-mockEngineMan
-.
 cleanupMocks
 (
 )

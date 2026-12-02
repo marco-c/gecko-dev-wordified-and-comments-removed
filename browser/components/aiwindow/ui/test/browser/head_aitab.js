@@ -386,16 +386,6 @@ context
 {
 try
 {
-await
-context
-.
-mockEngine
-?
-.
-rejectAllRequests
-(
-)
-;
 if
 (
 context
@@ -425,6 +415,7 @@ win
 }
 finally
 {
+await
 context
 .
 mockEngine

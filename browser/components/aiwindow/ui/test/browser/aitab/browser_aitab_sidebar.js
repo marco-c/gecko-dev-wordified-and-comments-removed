@@ -421,14 +421,6 @@ cleanupSidebarTest
 context
 )
 {
-context
-.
-mockEngineManager
-.
-rejectAllRequests
-(
-)
-;
 try
 {
 if
@@ -460,6 +452,7 @@ win
 }
 finally
 {
+await
 context
 .
 mockEngineManager
