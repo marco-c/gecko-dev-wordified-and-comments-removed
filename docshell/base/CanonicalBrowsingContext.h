@@ -842,7 +842,6 @@ SessionHistoryInfo
 *
 aInfo
 )
-const
 ;
 void
 InheritDocumentPrincipalIfNeeded
