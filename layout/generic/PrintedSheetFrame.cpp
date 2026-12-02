@@ -1468,6 +1468,14 @@ mGridNumCols
 =
 1
 ;
+mGridCellWidth
+=
+1
+;
+mGridCellHeight
+=
+1
+;
 return
 ;
 }
