@@ -112,9 +112,6 @@ GenericPromise
 struct
 InitParams
 {
-nsString
-mOrigin
-;
 nsCString
 mNodeId
 ;

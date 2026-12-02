@@ -138,10 +138,6 @@ InitPromise
 Init
 (
 const
-nsAString
-&
-aOrigin
-const
 nsACString
 &
 aNodeId
