@@ -1217,7 +1217,7 @@ WINNT
 :
 fileIOSandboxMinLevel
 =
-1
+6
 ;
 break
 ;
@@ -1284,7 +1284,7 @@ WINNT
 "
 :
 return
-3
+6
 ;
 case
 "
@@ -1340,7 +1340,7 @@ WINNT
 "
 :
 return
-3
+6
 ;
 case
 "
