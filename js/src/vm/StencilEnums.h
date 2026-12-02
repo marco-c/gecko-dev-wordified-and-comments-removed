@@ -318,12 +318,6 @@ HadLICMInvalidation
 <
 <
 22
-HadReorderingBailout
-=
-1
-<
-<
-23
 HadEagerTruncationBailout
 =
 1

@@ -407,12 +407,6 @@ false
 ;
 SET_DEFAULT
 (
-disableInstructionReordering
-false
-)
-;
-SET_DEFAULT
-(
 disableMarkLoadsUsedAsPropertyKeys
 false
 )

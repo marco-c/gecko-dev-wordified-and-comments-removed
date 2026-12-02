@@ -1489,13 +1489,6 @@ HadLICMInvalidation
 _
 (
 MutableFlags
-hadReorderingBailout
-HadReorderingBailout
-)
-\
-_
-(
-MutableFlags
 hadEagerTruncationBailout
 HadEagerTruncationBailout
 )
