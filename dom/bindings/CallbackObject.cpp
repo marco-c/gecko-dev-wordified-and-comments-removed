@@ -515,7 +515,7 @@ mIncumbentJSGlobal
 mIncumbentGlobal
 -
 >
-GetGlobalJSObjectPreserveColor
+GetGlobalJSObject
 (
 )
 ;
