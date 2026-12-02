@@ -280,8 +280,6 @@ rule
 ]
 !
 =
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 )
 {
@@ -300,8 +298,6 @@ if
 rule
 =
 =
-PublicSuffixListData
-.
 PREVAILING_RULE
 )
 {
@@ -328,8 +324,6 @@ rule
 ]
 =
 =
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 )
 {
@@ -553,8 +547,6 @@ return
 (
 "
 {
-PublicSuffixListData
-.
 EXCEPTION_MARKER
 }
 exceptionMatch
@@ -583,8 +575,6 @@ null
 )
 {
 return
-PublicSuffixListData
-.
 PREVAILING_RULE
 }
 val
@@ -601,8 +591,6 @@ split
 )
 ?
 :
-PublicSuffixListData
-.
 EMPTY_RULE
 val
 wildcardRuleLabels
@@ -618,8 +606,6 @@ split
 )
 ?
 :
-PublicSuffixListData
-.
 EMPTY_RULE
 return
 if
@@ -894,8 +880,6 @@ labelsWithWildcard
 labelIndex
 ]
 =
-PublicSuffixListData
-.
 WILDCARD_LABEL
 val
 rule

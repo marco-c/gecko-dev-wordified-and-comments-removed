@@ -71,12 +71,6 @@ android
 .
 content
 .
-Context
-import
-android
-.
-content
-.
 Intent
 import
 android
@@ -299,8 +293,6 @@ lazy
 getSharedPreferences
 (
 SHARED_PREFERENCES_NAME
-Context
-.
 MODE_PRIVATE
 )
 }

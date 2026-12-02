@@ -549,8 +549,6 @@ null
 {
 view
 =
-View
-.
 inflate
 (
 context

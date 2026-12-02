@@ -69,12 +69,6 @@ widget
 import
 android
 .
-app
-.
-Activity
-import
-android
-.
 content
 .
 ActivityNotFoundException
@@ -471,8 +465,6 @@ activityResult
 resultCode
 =
 =
-Activity
-.
 RESULT_OK
 )
 {

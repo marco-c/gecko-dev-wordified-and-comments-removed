@@ -448,14 +448,6 @@ RemoteSettingsConfig
 *
 /
 fun
-mozilla
-.
-components
-.
-support
-.
-remotesettings
-.
 RemoteSettingsServerConfig
 .
 into

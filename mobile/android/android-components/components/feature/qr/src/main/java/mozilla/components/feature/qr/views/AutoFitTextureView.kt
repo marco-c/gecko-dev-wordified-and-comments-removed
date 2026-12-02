@@ -204,12 +204,6 @@ view
 .
 TextureView
 import
-android
-.
-view
-.
-View
-import
 androidx
 .
 annotation
@@ -434,8 +428,6 @@ heightMeasureSpec
 val
 width
 =
-View
-.
 MeasureSpec
 .
 getSize
@@ -445,8 +437,6 @@ widthMeasureSpec
 val
 height
 =
-View
-.
 MeasureSpec
 .
 getSize

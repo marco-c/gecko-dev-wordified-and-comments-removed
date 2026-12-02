@@ -78,12 +78,6 @@ android
 os
 .
 Looper
-import
-android
-.
-os
-.
-Looper
 .
 getMainLooper
 import
@@ -2958,8 +2952,6 @@ LayoutParams
 )
 shadowOf
 (
-Looper
-.
 getMainLooper
 (
 )
@@ -3024,8 +3016,6 @@ view
 )
 shadowOf
 (
-Looper
-.
 getMainLooper
 (
 )

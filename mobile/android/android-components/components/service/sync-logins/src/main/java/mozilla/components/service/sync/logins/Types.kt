@@ -206,12 +206,6 @@ Login
 *
 /
 fun
-mozilla
-.
-appservices
-.
-logins
-.
 BulkResultEntry
 .
 toLoginResult
