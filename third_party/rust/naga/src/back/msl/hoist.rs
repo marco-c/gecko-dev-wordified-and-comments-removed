@@ -473,6 +473,16 @@ result
 St
 :
 :
+SubgroupBallotFindBit
+{
+result
+.
+.
+}
+|
+St
+:
+:
 SubgroupGather
 {
 result

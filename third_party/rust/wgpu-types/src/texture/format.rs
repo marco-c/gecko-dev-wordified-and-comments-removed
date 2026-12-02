@@ -3758,7 +3758,7 @@ NV12
 >
 (
 none
-binding
+attachment
 )
 Self
 :
@@ -3768,7 +3768,7 @@ P010
 >
 (
 none
-binding
+basic
 )
 Self
 :
@@ -7270,7 +7270,7 @@ must_use
 ]
 pub
 fn
-is_srgb
+has_srgb_suffix
 (
 &
 self

@@ -84,8 +84,6 @@ checked
 >
 Self
 {
-unsafe
-{
 Self
 :
 :
@@ -93,7 +91,6 @@ all
 (
 true
 )
-}
 }
 #
 [
@@ -109,8 +106,6 @@ unchecked
 >
 Self
 {
-unsafe
-{
 Self
 :
 :
@@ -119,14 +114,12 @@ all
 false
 )
 }
-}
 #
 [
 must_use
 ]
 pub
 const
-unsafe
 fn
 all
 (
