@@ -17650,6 +17650,9 @@ paddingInlineEnd
 "
 width
 "
+"
+fill
+"
 ]
 ;
 const
