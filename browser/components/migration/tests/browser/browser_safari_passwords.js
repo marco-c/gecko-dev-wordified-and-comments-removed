@@ -260,7 +260,7 @@ SafariProfileMigrator
 .
 prototype
 "
-getImportableMigrateData
+getMigrateData
 "
 )
 .
@@ -1941,7 +1941,7 @@ SafariProfileMigrator
 .
 prototype
 "
-getImportableMigrateData
+getMigrateData
 "
 )
 .
