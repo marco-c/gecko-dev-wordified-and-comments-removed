@@ -3008,19 +3008,6 @@ return
 publicFlags
 ;
 }
-unsigned
-long
-SECMOD_InternaltoPubCipherFlags
-(
-unsigned
-long
-internalFlags
-)
-{
-return
-internalFlags
-;
-}
 PRBool
 SECMOD_IsModulePresent
 (
@@ -6208,7 +6195,6 @@ slots
 [
 i
 ]
-PR_TRUE
 )
 ;
 if

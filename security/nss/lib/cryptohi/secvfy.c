@@ -1464,6 +1464,13 @@ mechparamsp
 mechparamsp
 -
 >
+type
+=
+siBuffer
+;
+mechparamsp
+-
+>
 data
 =
 NULL

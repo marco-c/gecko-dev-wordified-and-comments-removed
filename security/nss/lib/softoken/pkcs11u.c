@@ -10497,6 +10497,13 @@ so
 attributeLock
 )
 ;
+so
+-
+>
+attributeLock
+=
+NULL
+;
 sftk_tokenKeyLock
 (
 so
@@ -11327,10 +11334,6 @@ HASH_AlgNULL
 ;
 }
 }
-#
-ifdef
-NSS_HAS_FIPS_INDICATORS
-static
 SECOidTag
 sftk_quickGetECCCurveOid
 (
@@ -11354,7 +11357,7 @@ char
 *
 encoded
 ;
-int
+CK_ULONG
 len
 ;
 SECItem
@@ -11468,6 +11471,9 @@ return
 tag
 ;
 }
+#
+ifdef
+NSS_HAS_FIPS_INDICATORS
 static
 CK_ULONG
 sftk_getKeyLength

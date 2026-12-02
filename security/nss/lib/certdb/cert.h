@@ -1467,16 +1467,6 @@ derAVAValue
 extern
 char
 *
-CERT_GetCertificateEmailAddress
-(
-CERTCertificate
-*
-cert
-)
-;
-extern
-char
-*
 CERT_GetCertEmailAddress
 (
 const
