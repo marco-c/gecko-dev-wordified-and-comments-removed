@@ -139,6 +139,16 @@ aDir
 )
 ;
 static
+bool
+EnsureMFCDMDataPermissionsOnDir
+(
+const
+nsString
+&
+aDir
+)
+;
+static
 void
 CacheGeckoDirs
 (
