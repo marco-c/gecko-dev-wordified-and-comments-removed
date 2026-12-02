@@ -120,6 +120,12 @@ aParams
 mOrigin
 aParams
 .
+mNodeId
+aParams
+.
+mStoreType
+aParams
+.
 mInitDataTypes
 aParams
 .

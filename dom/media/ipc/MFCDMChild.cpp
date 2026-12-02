@@ -1417,6 +1417,12 @@ nsAString
 &
 aOrigin
 const
+nsACString
+&
+aNodeId
+MFCDMStoreType
+aStoreType
+const
 CopyableTArray
 <
 nsString
@@ -1534,6 +1540,11 @@ nsString
 (
 aOrigin
 )
+nsCString
+(
+aNodeId
+)
+aStoreType
 aInitDataTypes
 aDistinctiveID
 aPersistentState
