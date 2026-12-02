@@ -407,15 +407,6 @@ clear
 )
 ;
 await
-PlacesUtils
-.
-history
-.
-clear
-(
-)
-;
-await
 PlacesTestUtils
 .
 addVisits
