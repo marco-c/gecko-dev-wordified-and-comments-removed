@@ -1123,24 +1123,6 @@ true
 "
 ]
 )
-            
-args_list
-.
-extend
-(
-[
-"
--
--
-android
-.
-verifyForeground
-"
-"
-false
-"
-]
-)
         
 if
 self
