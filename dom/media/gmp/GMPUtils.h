@@ -432,6 +432,15 @@ nsACString
 aNodeId
 )
 ;
+nsCString
+MFCDMTempStorePrefix
+(
+const
+nsAString
+&
+aStoreRoot
+)
+;
 #
 endif
 }

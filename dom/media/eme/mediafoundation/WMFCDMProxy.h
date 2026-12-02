@@ -535,10 +535,6 @@ InitCDM
 PromiseId
 aPromiseId
 const
-nsAString
-&
-aOrigin
-const
 nsACString
 &
 aNodeId

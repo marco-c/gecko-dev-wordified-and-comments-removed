@@ -874,7 +874,6 @@ Throwaway
 InitCDM
 (
 aPromiseId
-aOrigin
 "
 "
 _ns
@@ -905,12 +904,6 @@ this
 }
 this
 aPromiseId
-origin
-=
-nsString
-(
-aOrigin
-)
 ]
 (
 const
@@ -948,7 +941,6 @@ store
 InitCDM
 (
 aPromiseId
-origin
 "
 "
 _ns
@@ -964,7 +956,6 @@ return
 InitCDM
 (
 aPromiseId
-origin
 aNodeId
 MFCDMStoreType
 :
@@ -982,12 +973,6 @@ this
 }
 this
 aPromiseId
-origin
-=
-nsString
-(
-aOrigin
-)
 ]
 (
 nsresult
@@ -1032,7 +1017,6 @@ aRv
 InitCDM
 (
 aPromiseId
-origin
 "
 "
 _ns
@@ -1054,10 +1038,6 @@ InitCDM
 (
 PromiseId
 aPromiseId
-const
-nsAString
-&
-aOrigin
 const
 nsACString
 &
@@ -1129,10 +1109,6 @@ WMFCDMImpl
 InitParams
 params
 {
-nsString
-(
-aOrigin
-)
 nsCString
 (
 aNodeId
