@@ -487,10 +487,6 @@ enabled
 of
 [
 [
-false
-false
-]
-[
 true
 true
 ]
@@ -501,6 +497,10 @@ false
 [
 false
 true
+]
+[
+false
+false
 ]
 ]
 )
