@@ -7,6 +7,13 @@ WOFF2_WOFF2_OUT_H_
 #
 include
 <
+stdint
+.
+h
+>
+#
+include
+<
 algorithm
 >
 #
@@ -31,7 +38,7 @@ const
 size_t
 kDefaultMaxSize
 =
-30
+128
 *
 1024
 *
