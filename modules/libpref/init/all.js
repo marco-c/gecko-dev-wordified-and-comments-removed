@@ -28464,11 +28464,6 @@ cdn
 mozilla
 .
 net
-accounts
-.
-firefox
-.
-com
 addons
 .
 cdn
@@ -28541,6 +28536,11 @@ guards
 fxa
 "
 "
+accounts
+.
+firefox
+.
+com
 "
 )
 ;
