@@ -12040,7 +12040,7 @@ funcImportIndex
 Label
 *
 throwLabel
-ImportOffsets
+CallableOffsets
 *
 offsets
 )
@@ -19516,7 +19516,7 @@ canHaveJitExit
 continue
 ;
 }
-ImportOffsets
+CallableOffsets
 jitOffsets
 ;
 if

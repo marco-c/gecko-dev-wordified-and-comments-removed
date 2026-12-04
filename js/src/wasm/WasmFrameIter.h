@@ -94,9 +94,6 @@ struct
 CallableOffsets
 ;
 struct
-ImportOffsets
-;
-struct
 FuncOffsets
 ;
 struct
@@ -1554,7 +1551,7 @@ jit
 MacroAssembler
 &
 masm
-ImportOffsets
+CallableOffsets
 *
 offsets
 )
