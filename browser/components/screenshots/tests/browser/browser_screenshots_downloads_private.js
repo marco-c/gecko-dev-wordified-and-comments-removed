@@ -161,6 +161,8 @@ BrowserTestUtils
 browserLoaded
 (
 privateBrowser
+false
+TEST_PAGE
 )
 ;
 let
