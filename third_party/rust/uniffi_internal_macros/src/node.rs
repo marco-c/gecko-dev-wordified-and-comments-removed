@@ -1,11 +1,8 @@
 use
-std
+indexmap
 :
 :
-collections
-:
-:
-HashSet
+IndexSet
 ;
 use
 proc_macro2
@@ -179,7 +176,7 @@ collect
 :
 :
 <
-HashSet
+IndexSet
 <
 _
 >
@@ -660,7 +657,7 @@ collect
 :
 :
 <
-HashSet
+IndexSet
 <
 _
 >
