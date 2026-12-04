@@ -449,7 +449,7 @@ dst_i420_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i420_c
 [
@@ -1017,7 +1017,7 @@ dst_i422_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i422_c
 [
@@ -1413,7 +1413,7 @@ dst_i444_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i444_c
 [
@@ -1975,7 +1975,7 @@ dst_i420_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i420_c
 [
@@ -2952,7 +2952,7 @@ j
 )
 {
 \
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_y_c
 [
@@ -3019,7 +3019,7 @@ j
 )
 {
 \
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_u_c
 [
@@ -3095,7 +3095,7 @@ j
 )
 {
 \
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_v_c
 [
@@ -3722,7 +3722,7 @@ dst_i010_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i010_c
 [
@@ -4186,7 +4186,7 @@ dst_i210_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i210_c
 [
@@ -4586,7 +4586,7 @@ dst_i410_size
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_i410_c
 [
@@ -4700,7 +4700,7 @@ ENABLE_ROW_TESTS
 TEST_F
 (
 LibYUVRotateTest
-Transpose4x4_Test
+TransposeWx4_32_Test
 )
 {
 const
@@ -4812,7 +4812,7 @@ height
 4
 )
 ;
-Transpose4x4_32_C
+TransposeWx4_32_C
 (
 (
 const
@@ -4874,7 +4874,7 @@ i
 if
 defined
 (
-HAS_TRANSPOSE4X4_32_NEON
+HAS_TRANSPOSEWX4_32_NEON
 )
 if
 (
@@ -4884,7 +4884,7 @@ kCpuHasNEON
 )
 )
 {
-Transpose4x4_32_NEON
+TransposeWx4_32_NEON
 (
 (
 const
@@ -4912,7 +4912,7 @@ else
 elif
 defined
 (
-HAS_TRANSPOSE4X4_32_SSE2
+HAS_TRANSPOSEWX4_32_SSE2
 )
 if
 (
@@ -4922,7 +4922,7 @@ kCpuHasSSE2
 )
 )
 {
-Transpose4x4_32_SSE2
+TransposeWx4_32_SSE2
 (
 (
 const
@@ -4949,7 +4949,7 @@ else
 #
 endif
 {
-Transpose4x4_32_C
+TransposeWx4_32_C
 (
 (
 const
@@ -5005,7 +5005,7 @@ j
 j
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_pixels_c
 [
@@ -5023,7 +5023,7 @@ i
 ]
 )
 ;
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_pixels_c
 [
@@ -5047,7 +5047,7 @@ j
 TEST_F
 (
 LibYUVRotateTest
-Transpose4x4_Opt
+TransposeWx4_32_Opt
 )
 {
 const
@@ -5139,7 +5139,7 @@ height
 4
 )
 ;
-Transpose4x4_32_C
+TransposeWx4_32_C
 (
 (
 const
@@ -5181,7 +5181,7 @@ i
 if
 defined
 (
-HAS_TRANSPOSE4X4_32_NEON
+HAS_TRANSPOSEWX4_32_NEON
 )
 if
 (
@@ -5191,7 +5191,7 @@ kCpuHasNEON
 )
 )
 {
-Transpose4x4_32_NEON
+TransposeWx4_32_NEON
 (
 (
 const
@@ -5219,40 +5219,8 @@ else
 elif
 defined
 (
-HAS_TRANSPOSE4X4_32_AVX2
+HAS_TRANSPOSEWX4_32_SSE2
 )
-if
-(
-TestCpuFlag
-(
-kCpuHasAVX2
-)
-)
-{
-Transpose4x4_32_AVX2
-(
-(
-const
-uint8_t
-*
-)
-src_pixels
-height
-*
-4
-(
-uint8_t
-*
-)
-dst_pixels_opt
-width
-*
-4
-width
-)
-;
-}
-else
 if
 (
 TestCpuFlag
@@ -5261,7 +5229,7 @@ kCpuHasSSE2
 )
 )
 {
-Transpose4x4_32_SSE2
+TransposeWx4_32_SSE2
 (
 (
 const
@@ -5288,7 +5256,7 @@ else
 #
 endif
 {
-Transpose4x4_32_C
+TransposeWx4_32_C
 (
 (
 const
@@ -5330,7 +5298,7 @@ height
 i
 )
 {
-EXPECT_EQ
+ASSERT_EQ
 (
 dst_pixels_c
 [
