@@ -771,7 +771,7 @@ Glean
 .
 firefoxAiRuntime
 .
-engineCreationSuccessFlow
+engineCreation
 .
 testGetValue
 (
