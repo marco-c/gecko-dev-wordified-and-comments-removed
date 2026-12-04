@@ -2561,6 +2561,11 @@ SessionHistoryEntry
 >
 mEntry
 ;
+bool
+mWasActiveEntry
+=
+false
+;
 }
 ;
 nsTArray
