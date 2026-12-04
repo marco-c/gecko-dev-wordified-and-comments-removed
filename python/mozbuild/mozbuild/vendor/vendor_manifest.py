@@ -6284,10 +6284,13 @@ repository
 .
 get_changed_files
 (
-diff_filter
-=
 "
 D
+"
+mode
+=
+"
+staged
 "
 )
         
@@ -6299,10 +6302,13 @@ repository
 .
 get_changed_files
 (
-diff_filter
-=
 "
 A
+"
+mode
+=
+"
+staged
 "
 )
         
