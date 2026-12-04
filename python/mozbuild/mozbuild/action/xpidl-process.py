@@ -157,6 +157,15 @@ topsrcdir
 )
 )
     
+rule
+.
+add_dependencies
+(
+[
+bindings_conf
+]
+)
+    
 for
 path
 in
