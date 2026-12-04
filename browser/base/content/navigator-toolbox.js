@@ -1303,6 +1303,7 @@ FullZoom
 .
 resetFromURLBar
 (
+window
 )
 ;
 }
@@ -1893,6 +1894,7 @@ FullZoom
 .
 resetFromURLBar
 (
+window
 )
 ;
 }

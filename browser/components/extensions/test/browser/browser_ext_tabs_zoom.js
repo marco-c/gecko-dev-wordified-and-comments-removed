@@ -1870,6 +1870,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 }

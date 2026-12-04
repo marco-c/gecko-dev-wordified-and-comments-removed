@@ -53,11 +53,9 @@ gContentPrefs
 .
 removeByName
 (
-window
-.
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 gLoadContext
 {
 handleResult
@@ -136,7 +134,7 @@ setGlobal
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 parsedZoomValue
 nonPrivateLoadContext
 {
@@ -201,7 +199,7 @@ getCachedGlobal
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 gLoadContext
 )
 )
@@ -242,7 +240,7 @@ getGlobal
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 gLoadContext
 {
 handleResult

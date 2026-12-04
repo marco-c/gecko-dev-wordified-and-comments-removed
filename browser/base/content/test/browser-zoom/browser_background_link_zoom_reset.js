@@ -70,6 +70,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 await
@@ -121,6 +124,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 gTestZoom

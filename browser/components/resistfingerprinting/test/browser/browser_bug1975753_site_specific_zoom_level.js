@@ -264,6 +264,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 BrowserTestUtils
@@ -403,7 +406,7 @@ setGlobal
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 defaultZoom
 context
 cb
@@ -433,7 +436,7 @@ removeGlobal
 (
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 context
 cb
 )

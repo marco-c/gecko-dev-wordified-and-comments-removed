@@ -529,6 +529,9 @@ FullZoom
 .
 enlarge
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 info
@@ -687,6 +690,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 info
@@ -710,6 +716,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 info
@@ -733,6 +742,9 @@ FullZoom
 .
 reduce
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 info
@@ -857,6 +869,9 @@ FullZoom
 .
 reset
 (
+gBrowser
+.
+selectedBrowser
 )
 ;
 await

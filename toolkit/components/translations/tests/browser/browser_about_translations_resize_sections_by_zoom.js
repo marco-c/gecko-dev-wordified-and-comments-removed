@@ -326,6 +326,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -425,6 +428,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -582,6 +588,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -822,6 +831,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -902,6 +914,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }
@@ -990,6 +1005,9 @@ setZoom
 Math
 .
 SQRT1_2
+gBrowser
+.
+selectedBrowser
 )
 ;
 }

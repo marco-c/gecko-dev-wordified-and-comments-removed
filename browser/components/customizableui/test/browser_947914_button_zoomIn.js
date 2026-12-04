@@ -115,11 +115,9 @@ gContentPrefs
 .
 removeByName
 (
-window
-.
 FullZoom
 .
-name
+CONTENT_PREF_NAME
 gLoadContext
 {
 handleResult

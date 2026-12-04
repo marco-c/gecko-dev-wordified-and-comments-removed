@@ -415,12 +415,15 @@ level
 finally
 {
 await
-miniWin
-.
 FullZoom
 .
 reset
 (
+miniWin
+.
+gBrowser
+.
+selectedBrowser
 )
 ;
 let
