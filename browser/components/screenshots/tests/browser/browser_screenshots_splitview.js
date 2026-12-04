@@ -406,13 +406,6 @@ tab2closed
 await
 exitObserved
 ;
-BrowserTestUtils
-.
-removeTab
-(
-tab1
-)
-;
 await
 BrowserTestUtils
 .
@@ -420,6 +413,13 @@ switchTab
 (
 gBrowser
 tab3
+)
+;
+BrowserTestUtils
+.
+removeTab
+(
+tab1
 )
 ;
 helper3
