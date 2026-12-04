@@ -198,7 +198,7 @@ kwargs
 start
 from
 a
-YAML
+JSON
 config
 file
 "

@@ -164,8 +164,13 @@ results
 :
 list
 of
-RaptorTestResult
-instances
+result
+dicts
+built
+by
+the
+results
+handler
         
 "
 "
@@ -11437,8 +11442,7 @@ ingestion
         
 Note
 :
-For
-the
+The
 overall
 subtest
 values
@@ -11454,25 +11458,27 @@ each
 measurement
 type
 )
-we
-will
-use
+are
+computed
         
+from
+the
+replicates
+(
+geomean
+by
+default
+)
+;
 the
 Browsertime
 -
 provided
 statistics
-instead
-of
-calcuating
-our
-own
-geomeans
-from
-the
+are
+not
         
-replicates
+used
 .
         
 "

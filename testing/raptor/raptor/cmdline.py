@@ -1154,11 +1154,9 @@ speedometer3
 -
 -
 test
-raptor
+browsertime
 -
 tp6
--
-1
 '
 or
 for
@@ -1182,13 +1180,7 @@ e
 -
 -
 test
-raptor
--
-tp6
--
-google
--
-firefox
+amazon
 '
 )
 "
@@ -1746,7 +1738,7 @@ MOZ_UPLOAD_DIR
         
 "
 After
-talos
+raptor
 is
 finished
 profiler

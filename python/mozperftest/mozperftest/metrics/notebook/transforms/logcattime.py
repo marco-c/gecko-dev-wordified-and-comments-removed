@@ -389,12 +389,12 @@ is
         
 :
 param
-list
+str
 logcat
 :
 The
 logcat
-lines
+content
 to
 parse
 .

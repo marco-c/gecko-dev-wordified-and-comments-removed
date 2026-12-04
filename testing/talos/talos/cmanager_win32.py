@@ -142,7 +142,9 @@ list
 of
 strings
 or
-None
+an
+empty
+list
 if
 no
 counter

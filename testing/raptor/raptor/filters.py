@@ -54,8 +54,6 @@ like
 :
 :
   
-from
-raptor
 import
 filters
   
@@ -87,6 +85,8 @@ filter_list
 data
 =
 filter
+.
+apply
 (
 data
 )

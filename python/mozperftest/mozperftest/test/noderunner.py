@@ -144,9 +144,6 @@ None
 "
 Invoke
 node
-(
-interactively
-)
 with
 the
 given

@@ -534,7 +534,9 @@ help
 "
 :
 "
-Use
+Do
+not
+use
 the
 window
 recorder

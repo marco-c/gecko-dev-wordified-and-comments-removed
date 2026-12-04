@@ -24,7 +24,7 @@ Layer
 "
 Determines
 the
-version
+binary
 of
 a
 given

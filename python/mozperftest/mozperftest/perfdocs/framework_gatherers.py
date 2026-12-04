@@ -2117,16 +2117,14 @@ suite_name
 "
         
 Returns
-a
-list
-of
+the
 (
 sub
 )
 tests
 from
-an
-ini
+a
+manifest
 file
 containing
 the
@@ -2142,18 +2140,22 @@ manifest_path
 path
 to
 the
-ini
+manifest
 file
         
 :
 return
-list
+dict
 :
 the
-list
+descriptions
 of
 the
 tests
+keyed
+by
+test
+name
         
 "
 "

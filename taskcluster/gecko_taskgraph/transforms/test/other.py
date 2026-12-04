@@ -8632,9 +8632,8 @@ dependencies
 when
 profiling
 raptor
-talos
 or
-mochitest
+talos
 tests
 "
 "

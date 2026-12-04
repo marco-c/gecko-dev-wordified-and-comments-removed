@@ -2485,7 +2485,7 @@ mochitest
 that
 collects
 the
-perfResults
+perfMetrics
 from
 stdout
 "

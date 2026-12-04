@@ -1731,9 +1731,13 @@ Layer
 "
 "
 Runs
-an
-xpcshell
-test
+the
+tests
+of
+a
+Perfherder
+alert
+summary
 .
 "
 "

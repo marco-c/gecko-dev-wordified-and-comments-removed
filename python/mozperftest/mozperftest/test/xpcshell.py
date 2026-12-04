@@ -362,7 +362,8 @@ help
                 
 "
 mozinfo
-binary
+.
+json
 path
 .
 If

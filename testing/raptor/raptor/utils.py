@@ -329,29 +329,46 @@ has
 no
 nested
 entries
+    
+(
+keys
+are
+joined
+by
+sep
+"
+/
+"
+by
+default
+)
 :
         
 {
             
 "
 dict1
--
+/
 dict2
--
+/
 key1
 "
 :
+[
 value1
+]
             
 "
 dict1
--
+/
 dict2
--
+/
 key2
 "
 :
+[
 value2
+]
             
 .
 .
@@ -359,19 +376,23 @@ value2
             
 "
 dict3
--
+/
 key3
 "
 :
+[
 value3
+]
             
 "
 dict3
--
+/
 key4
 "
 :
+[
 value4
+]
             
 .
 .
@@ -404,7 +425,9 @@ dict
 {
 subtest
 :
-value
+[
+values
+]
 }
     
 "
