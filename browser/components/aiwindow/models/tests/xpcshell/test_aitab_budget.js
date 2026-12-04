@@ -5,7 +5,7 @@ strict
 ;
 const
 {
-AITab
+AITabSources
 }
 =
 ChromeUtils
@@ -30,7 +30,7 @@ models
 /
 aitab
 /
-AITab
+AITabSources
 .
 sys
 .
@@ -43,7 +43,7 @@ const
 shareBudget
 }
 =
-AITab
+AITabSources
 ;
 const
 sum
