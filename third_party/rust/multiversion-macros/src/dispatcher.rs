@@ -35,7 +35,7 @@ std
 collections
 :
 :
-HashMap
+BTreeMap
 ;
 use
 syn
@@ -2444,7 +2444,7 @@ collect
 :
 :
 <
-HashMap
+BTreeMap
 <
 _
 _
