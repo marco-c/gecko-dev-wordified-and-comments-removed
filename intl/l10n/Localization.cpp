@@ -2573,7 +2573,7 @@ else
 promise
 -
 >
-MaybeResolve
+MaybeSafeResolve
 (
 std
 :
