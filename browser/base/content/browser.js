@@ -3396,7 +3396,7 @@ gBrowser
 .
 selectedBrowser
 .
-_awaitingSetURI
+awaitingSetURI
 )
 |
 |
