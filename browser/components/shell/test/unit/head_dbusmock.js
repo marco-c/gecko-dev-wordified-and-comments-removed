@@ -517,6 +517,7 @@ DBUS_MOCK
 .
 kill
 (
+0
 )
 ;
 }
