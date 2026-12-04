@@ -1066,6 +1066,15 @@ globalEvent
 load
 "
 "
+pagereveal
+"
+)
+globalEvent
+(
+"
+load
+"
+"
 popstate
 "
 )
