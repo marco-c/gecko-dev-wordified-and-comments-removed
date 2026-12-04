@@ -7480,6 +7480,12 @@ getPackageResourcePath
 )
 ;
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 WrapForJNI
 (
 calledFrom

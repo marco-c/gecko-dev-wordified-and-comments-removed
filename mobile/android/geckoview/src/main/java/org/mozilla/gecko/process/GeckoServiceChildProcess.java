@@ -10,6 +10,13 @@ process
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 app
 .
 Application
@@ -261,6 +268,12 @@ e
 ;
 }
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 Override
 public
 void

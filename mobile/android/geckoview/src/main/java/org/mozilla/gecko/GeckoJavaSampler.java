@@ -2158,9 +2158,14 @@ poll
 }
 SuppressLint
 (
+{
 "
 DiscouragedApi
 "
+"
+LogConditional
+"
+}
 )
 WrapForJNI
 public
@@ -3004,6 +3009,12 @@ MILLISECONDS
 ;
 }
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 WrapForJNI
 public
 static

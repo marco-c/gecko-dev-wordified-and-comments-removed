@@ -124,6 +124,14 @@ HardwareCodecCapability
 private
 static
 final
+boolean
+DEBUG
+=
+false
+;
+private
+static
+final
 String
 [
 ]
@@ -793,6 +801,11 @@ getEncoderInfos
 true
 )
 ;
+if
+(
+DEBUG
+)
+{
 for
 (
 final
@@ -816,6 +829,7 @@ support
 typeit
 )
 ;
+}
 }
 return
 mimeTypes
@@ -1322,6 +1336,10 @@ String
 aMimeType
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -1517,6 +1535,10 @@ null
 continue
 ;
 }
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -1570,6 +1592,11 @@ getCapabilitiesForType
 aMimeType
 )
 ;
+if
+(
+DEBUG
+)
+{
 for
 (
 final
@@ -1651,6 +1678,7 @@ level
 )
 )
 ;
+}
 }
 final
 int
@@ -2019,6 +2047,10 @@ video
 )
 )
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d

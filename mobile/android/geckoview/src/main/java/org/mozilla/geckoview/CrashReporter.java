@@ -8,6 +8,13 @@ geckoview
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 content
 .
 Context
@@ -465,6 +472,12 @@ annotations
 )
 ;
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 AnyThread
 private
 static
@@ -494,7 +507,7 @@ URISyntaxException
 {
 Log
 .
-d
+i
 (
 LOGTAG
 "

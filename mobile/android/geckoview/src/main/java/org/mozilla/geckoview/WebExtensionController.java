@@ -241,6 +241,14 @@ WebExtension
 "
 ;
 private
+static
+final
+boolean
+DEBUG
+=
+false
+;
+private
 AddonManagerDelegate
 mAddonManagerDelegate
 ;
@@ -672,6 +680,11 @@ GeckoSession
 session
 )
 {
+if
+(
+DEBUG
+)
+{
 Log
 .
 i
@@ -706,6 +719,7 @@ session
 session
 )
 ;
+}
 final
 List
 <
@@ -1290,6 +1304,7 @@ void
 onDisabling
 (
 NonNull
+final
 WebExtension
 extension
 )
@@ -1301,6 +1316,7 @@ void
 onOptionalPermissionsChanged
 (
 NonNull
+final
 WebExtension
 extension
 )
@@ -3628,6 +3644,10 @@ callback
 session
 )
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d

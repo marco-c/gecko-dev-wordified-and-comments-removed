@@ -2184,6 +2184,11 @@ NullPointerException
 npe
 )
 {
+if
+(
+DEBUG
+)
+{
 Log
 .
 d
@@ -2216,6 +2221,7 @@ sample
 npe
 )
 ;
+}
 }
 sample
 .

@@ -96,6 +96,14 @@ LOGTAG
 GeckoScreenOrientation
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 public
 enum
 ScreenOrientation
@@ -624,6 +632,10 @@ mScreenOrientation
 =
 screenOrientation
 ;
+if
+(
+DEBUG
+)
 Log
 .
 d

@@ -199,6 +199,14 @@ GeckoNetworkManager
 private
 static
 final
+boolean
+DEBUG
+=
+false
+;
+private
+static
+final
 String
 LINK_DATA_CHANGED
 =
@@ -827,6 +835,11 @@ mCurrentState
 event
 )
 ;
+if
+(
+DEBUG
+)
+{
 Log
 .
 d
@@ -854,6 +867,7 @@ mCurrentState
 nextState
 )
 ;
+}
 if
 (
 nextState
@@ -1435,6 +1449,11 @@ getConnectionSubType
 connectivityManager
 )
 ;
+if
+(
+DEBUG
+)
+{
 Log
 .
 d
@@ -1460,6 +1479,7 @@ mCurrentConnectionType
 mCurrentConnectionSubtype
 )
 ;
+}
 }
 WrapForJNI
 (

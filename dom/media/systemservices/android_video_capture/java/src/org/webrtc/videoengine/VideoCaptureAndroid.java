@@ -194,6 +194,14 @@ JC
 ;
 private
 final
+static
+boolean
+DEBUG
+=
+false
+;
+private
+final
 String
 deviceName
 ;
@@ -650,6 +658,11 @@ long
 native_capturer
 )
 {
+if
+(
+DEBUG
+)
+{
 Log
 .
 d
@@ -680,6 +693,7 @@ min_mfps
 max_mfps
 )
 ;
+}
 if
 (
 cameraVideoCapturer

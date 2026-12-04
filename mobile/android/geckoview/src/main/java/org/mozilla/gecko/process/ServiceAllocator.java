@@ -185,6 +185,14 @@ ServiceAllocator
 private
 static
 final
+boolean
+DEBUG
+=
+false
+;
+private
+static
+final
 int
 MAX_NUM_ISOLATED_CONTENT_SERVICES
 =
@@ -1496,6 +1504,11 @@ numBindFailures
 }
 }
 }
+if
+(
+DEBUG
+)
+{
 final
 String
 svcName
@@ -1645,6 +1658,7 @@ toString
 )
 )
 ;
+}
 return
 numBindFailures
 =

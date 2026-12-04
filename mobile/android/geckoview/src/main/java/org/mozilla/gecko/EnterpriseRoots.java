@@ -106,6 +106,14 @@ LOGTAG
 EnterpriseRoots
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 WrapForJNI
 private
 static
@@ -496,6 +504,10 @@ cee
 }
 }
 }
+if
+(
+DEBUG
+)
 Log
 .
 d

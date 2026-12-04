@@ -95,6 +95,14 @@ LOGTAG
 CrashPull
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 public
 interface
 Delegate
@@ -304,6 +312,10 @@ EventCallback
 callback
 )
 {
+if
+(
+DEBUG
+)
 Log
 .
 d

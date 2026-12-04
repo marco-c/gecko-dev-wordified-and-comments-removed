@@ -10,6 +10,13 @@ process
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 content
 .
 ComponentCallbacks2
@@ -156,6 +163,12 @@ return
 LOW
 ;
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 public
 void
 onTrimMemory

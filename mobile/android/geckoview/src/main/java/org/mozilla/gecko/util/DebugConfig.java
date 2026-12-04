@@ -187,6 +187,14 @@ LOGTAG
 GeckoDebugConfig
 "
 ;
+private
+static
+final
+boolean
+DEBUG
+=
+false
+;
 protected
 Map
 <
@@ -445,6 +453,10 @@ return
 extras
 ;
 }
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -589,6 +601,10 @@ return
 initArgs
 ;
 }
+if
+(
+DEBUG
+)
 Log
 .
 d
@@ -696,6 +712,10 @@ return
 initPrefs
 ;
 }
+if
+(
+DEBUG
+)
 Log
 .
 d
