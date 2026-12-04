@@ -1120,10 +1120,7 @@ MOZ_REQUIRES
 mMonitor
 )
 ;
-RefPtr
-<
-AndroidImageWrapper
->
+void
 DisconnectRemoteLocked
 (
 )
