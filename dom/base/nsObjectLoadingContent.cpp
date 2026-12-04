@@ -5725,6 +5725,10 @@ NS_ERROR_FAILURE
 break
 ;
 }
+RefreshPermissionsPolicy
+(
+)
+;
 nsLoadFlags
 flags
 =
@@ -8102,10 +8106,6 @@ return
 NS_ERROR_FAILURE
 ;
 }
-RefreshPermissionsPolicy
-(
-)
-;
 bc
 .
 forget
