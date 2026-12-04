@@ -9157,8 +9157,9 @@ valueOr
 (
 1
 )
-<
-0
+!
+=
+1
 )
 {
 rangeOrderHasChanged
