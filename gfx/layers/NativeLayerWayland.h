@@ -991,6 +991,11 @@ aParentWaylandSurfaceLock
 )
 ;
 void
+MapRestored
+(
+)
+;
+void
 Unmap
 (
 )
