@@ -4,6 +4,11 @@ create_worker
 worker_type
 script_url
 {
+type
+=
+'
+classic
+'
 name
 reply
 =
@@ -139,6 +144,9 @@ new
 Worker
 (
 script_url
+{
+type
+}
 )
 ;
 if
@@ -191,7 +199,10 @@ new
 SharedWorker
 (
 script_url
+{
 name
+type
+}
 )
 ;
 if
@@ -251,6 +262,9 @@ serviceWorker
 register
 (
 script_url
+{
+type
+}
 )
 ;
 const
