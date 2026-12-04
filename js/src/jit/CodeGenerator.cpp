@@ -132259,7 +132259,7 @@ ToRegister
 ins
 -
 >
-input
+object
 (
 )
 )
@@ -132290,7 +132290,7 @@ mir
 )
 -
 >
-getClass
+clasp
 (
 )
 =
@@ -132333,7 +132333,7 @@ mir
 )
 -
 >
-getClass
+clasp
 (
 )
 temp
