@@ -18,6 +18,9 @@ null
 l10nID
 =
 null
+l10nArgs
+=
+null
 checked
 =
 false
@@ -84,6 +87,12 @@ this
 l10nID
 =
 l10nID
+;
+this
+.
+l10nArgs
+=
+l10nArgs
 ;
 this
 .
