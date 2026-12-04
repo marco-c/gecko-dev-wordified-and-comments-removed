@@ -51402,14 +51402,13 @@ offsetOfObjectBeingIterated
 )
 )
 ;
-guardedCallPreBarrierAnyZone
+guardedCallPreBarrier
 (
 iterObjAddr
 MIRType
 :
 :
 Object
-temp2
 )
 ;
 storePtr

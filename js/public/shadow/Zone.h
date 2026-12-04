@@ -200,6 +200,16 @@ needsMarkingBarrier_
 kind
 ;
 }
+uint32_t
+needsMarkingBarrierRaw
+(
+)
+const
+{
+return
+needsMarkingBarrier_
+;
+}
 JSTracer
 *
 barrierTracer
