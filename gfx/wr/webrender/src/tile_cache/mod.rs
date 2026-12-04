@@ -11771,9 +11771,7 @@ scratch
 .
 frame
 .
-required_backdrop_chains
-.
-insert
+require_backdrop_chain
 (
 pic_index
 )
