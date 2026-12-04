@@ -2464,6 +2464,9 @@ this
 -
 >
 GetAsHTMLSlotElementIfFilled
+<
+aKind
+>
 (
 )
 ;
