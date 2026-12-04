@@ -92,10 +92,11 @@ async
 =
 >
 {
-gBrowserThumbnails
+BrowserThumbnails
 .
 clearTopSiteURLCache
 (
+window
 )
 ;
 await
