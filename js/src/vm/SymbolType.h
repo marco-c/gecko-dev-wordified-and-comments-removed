@@ -575,6 +575,15 @@ SymbolCode
 :
 :
 isConcatSpreadable
+|
+|
+code_
+=
+=
+SymbolCode
+:
+:
+hasInstance
 ;
 }
 bool
