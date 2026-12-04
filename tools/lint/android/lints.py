@@ -3293,6 +3293,13 @@ err
 level
 "
 :
+(
+                    
+"
+error
+"
+                    
+if
 issue
 .
 get
@@ -3301,9 +3308,21 @@ get
 severity
 "
 )
-.
-lower
+in
 (
+"
+Error
+"
+"
+Fatal
+"
+)
+                    
+else
+"
+warning
+"
+                
 )
                 
 "
@@ -4156,7 +4175,20 @@ text
 level
 "
 :
+"
+error
+"
+if
 level
+=
+=
+"
+error
+"
+else
+"
+warning
+"
                 
 }
                 
