@@ -4593,6 +4593,15 @@ frame
 frame
 -
 >
+IsSubDocumentFrame
+(
+)
+|
+|
+!
+frame
+-
+>
 StyleVisibility
 (
 )
