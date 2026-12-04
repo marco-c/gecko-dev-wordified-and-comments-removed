@@ -66574,6 +66574,17 @@ string
 :
 void
 ;
+launchNewInstance
+(
+aArgs
+:
+string
+[
+]
+)
+:
+void
+;
 trackStartupCrashBegin
 (
 )
