@@ -514,7 +514,7 @@ SidebarController
 :
 {
 readonly
-_positionStart
+positionStart
 :
 boolean
 ;
