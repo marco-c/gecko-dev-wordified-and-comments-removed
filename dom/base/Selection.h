@@ -786,6 +786,8 @@ ShadowRoot
 >
 &
 aShadowRoots
+CallerType
+aCallerType
 )
 const
 ;
@@ -1944,12 +1946,16 @@ aOutType
 )
 const
 ;
+already_AddRefed
+<
 Range
-*
+>
 GetRangeAt
 (
 uint32_t
 aIndex
+CallerType
+aCallerType
 mozilla
 :
 :
@@ -2026,6 +2032,8 @@ StaticRange
 >
 &
 aComposedRanges
+CallerType
+aCallerType
 )
 ;
 enum
