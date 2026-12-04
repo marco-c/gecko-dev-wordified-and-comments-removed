@@ -93,8 +93,11 @@ ipc
 IPCResult
 RecvUnregister
 (
-const
+Tainted
+<
 PrincipalInfo
+>
+&
 &
 aPrincipalInfo
 const
@@ -112,8 +115,11 @@ ipc
 IPCResult
 RecvPropagateUnregister
 (
-const
+Tainted
+<
 PrincipalInfo
+>
+&
 &
 aPrincipalInfo
 const

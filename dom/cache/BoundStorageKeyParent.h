@@ -95,8 +95,10 @@ const
 Namespace
 &
 aNamespace
-const
+Tainted
+<
 PrincipalInfo
+>
 &
 aPrincipalInfo
 )

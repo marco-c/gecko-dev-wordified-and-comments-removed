@@ -335,8 +335,11 @@ ipc
 IPCResult
 RecvGetSubscriptionsRequest
 (
-const
+Tainted
+<
 PrincipalInfo
+>
+&
 &
 aPrincipalInfo
 const
@@ -358,8 +361,11 @@ ipc
 IPCResult
 RecvSubscribeOrUnsubscribeRequest
 (
-const
+Tainted
+<
 PrincipalInfo
+>
+&
 &
 aPrincipalInfo
 const
