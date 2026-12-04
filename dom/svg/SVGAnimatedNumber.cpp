@@ -172,8 +172,10 @@ DOMAnimatedNumber
 >
 sSVGAnimatedNumberTearoffTable
 ;
-static
 bool
+SVGAnimatedNumber
+:
+:
 GetValueFromString
 (
 const
