@@ -27186,7 +27186,7 @@ GetEventTarget
 {
 aThreadData
 .
-ResetMainThread
+SetThread
 (
 NS_GetCurrentThreadNoCreate
 (
