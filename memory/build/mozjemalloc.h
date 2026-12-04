@@ -443,11 +443,6 @@ h
 ;
 #
 endif
-using
-CanonicalMalloc
-=
-MozJemalloc
-;
 #
 ifdef
 MOZ_REPLACE_MALLOC
@@ -461,7 +456,7 @@ else
 using
 DefaultMalloc
 =
-CanonicalMalloc
+MozJemalloc
 ;
 #
 endif
