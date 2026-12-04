@@ -109,6 +109,12 @@ token_resolve
 check
 (
 DIST
+token_resolve
+.
+component_sheets
+(
+DIST
+)
 )
 :
         
