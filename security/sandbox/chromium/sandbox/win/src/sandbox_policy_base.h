@@ -968,8 +968,6 @@ unique_ptr
 <
 TargetProcess
 >
-&
-&
 target
 )
 ;
