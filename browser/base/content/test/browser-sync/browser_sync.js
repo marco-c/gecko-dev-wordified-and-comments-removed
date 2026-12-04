@@ -11879,9 +11879,11 @@ getElementById
 "
 fxa
 -
-avatar
+toolbar
 -
-image
+menu
+-
+button
 "
 )
 ]

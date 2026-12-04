@@ -145,9 +145,11 @@ querySelector
 #
 fxa
 -
-avatar
+toolbar
 -
-image
+menu
+-
+button
 "
 )
 ;
