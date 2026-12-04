@@ -603,6 +603,12 @@ CheckVariationFontSupport
 (
 )
 ;
+static
+bool
+CheckAvar2Support
+(
+)
+;
 protected
 :
 bool

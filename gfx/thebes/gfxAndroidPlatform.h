@@ -181,6 +181,16 @@ true
 ;
 }
 static
+bool
+CheckAvar2Support
+(
+)
+{
+return
+true
+;
+}
+static
 void
 InitializeFontAPI
 (
