@@ -553,12 +553,6 @@ aFormat
 )
 const
 ;
-bool
-SupportsHDRComposition
-(
-)
-const
-;
 private
 :
 void
