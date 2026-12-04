@@ -10597,6 +10597,16 @@ wrapperDenialWarnings
 WrapperDenialTypeCount
 ]
 ;
+bool
+hasXrayPrototypeOverride
+=
+false
+;
+bool
+hasInterfaceChainExpando
+=
+false
+;
 const
 nsACString
 &
