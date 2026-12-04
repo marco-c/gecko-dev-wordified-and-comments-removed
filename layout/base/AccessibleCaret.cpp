@@ -1085,9 +1085,6 @@ aDocument
 >
 InsertAnonymousContent
 (
-AnonymousContentOptions
-{
-}
 IgnoreErrors
 (
 )

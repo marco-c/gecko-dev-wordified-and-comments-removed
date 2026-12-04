@@ -65,8 +65,6 @@ Create
 (
 Document
 &
-bool
-aPrintable
 )
 ;
 Element
@@ -97,16 +95,6 @@ mRoot
 get
 (
 )
-;
-}
-bool
-IsPrintable
-(
-)
-const
-{
-return
-mPrintable
 ;
 }
 bool
@@ -155,8 +143,6 @@ already_AddRefed
 ShadowRoot
 >
 aRoot
-bool
-aPrintable
 )
 ;
 RefPtr
@@ -170,9 +156,6 @@ RefPtr
 ShadowRoot
 >
 mRoot
-;
-bool
-mPrintable
 ;
 }
 ;
