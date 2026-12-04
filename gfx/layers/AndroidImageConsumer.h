@@ -183,10 +183,6 @@ GetSize
 )
 ;
 const
-GpuProcessAndroidImageReaderId
-mImageReaderId
-;
-const
 RefPtr
 <
 gl
@@ -208,6 +204,7 @@ AndroidImageConsumer
 (
 )
 ;
+const
 RefPtr
 <
 AndroidImageReader
