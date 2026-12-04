@@ -173,17 +173,6 @@ SimpleGlyph
 :
 FLAG_ON_CURVE
 ;
-#
-ifdef
-HB_NO_CUBIC_GLYF
-constexpr
-bool
-is_cubic
-=
-false
-;
-#
-else
 bool
 is_cubic
 =
@@ -205,8 +194,6 @@ SimpleGlyph
 FLAG_CUBIC
 )
 ;
-#
-endif
 optional_point_t
 p
 (

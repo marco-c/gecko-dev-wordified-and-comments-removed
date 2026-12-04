@@ -872,9 +872,11 @@ font
 )
 codepoint_t
 glyph
+ptr_d
+(
 char
-*
 s
+)
 uint32_t
 size
 )
@@ -1140,10 +1142,12 @@ features
 )
 uint32_t
 num_features
+ptr_d
+(
 const
 char
-*
 shaper
+)
 )
 ;
 HB_WASM_INTERFACE

@@ -1283,7 +1283,15 @@ base_extents
 .
 x_bearing
 =
-0
+buffer
+-
+>
+pos
+[
+base
+]
+.
+x_offset
 ;
 base_extents
 .

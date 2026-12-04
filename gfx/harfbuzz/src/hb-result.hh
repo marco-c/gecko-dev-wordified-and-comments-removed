@@ -116,7 +116,10 @@ X
 struct
 _hb_is_result_tag
 :
-hb_false_type
+std
+:
+:
+false_type
 {
 }
 ;
@@ -134,7 +137,10 @@ X
 >
 >
 :
-hb_true_type
+std
+:
+:
+true_type
 {
 }
 ;
@@ -152,7 +158,10 @@ X
 >
 >
 :
-hb_true_type
+std
+:
+:
+true_type
 {
 }
 ;

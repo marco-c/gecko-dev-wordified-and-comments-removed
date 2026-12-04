@@ -243,6 +243,11 @@ HB_OT_ACCELERATOR
 OT
 GPOS
 )
+HB_OT_TABLE
+(
+OT
+JSTF
+)
 #
 endif
 #

@@ -29,18 +29,18 @@ harfbuzz
 -
 gobject
 "
-    
-"
-harfbuzz
--
-cairo
-"
 ]
 CHECK_SYMBOL_LIBS
 =
 CHECK_LIBSTDCXX_LIBS
 +
 [
+    
+"
+harfbuzz
+-
+cairo
+"
     
 "
 harfbuzz

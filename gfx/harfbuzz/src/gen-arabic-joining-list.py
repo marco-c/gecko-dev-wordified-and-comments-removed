@@ -11,7 +11,7 @@ arabic
 -
 joining
 -
-table
+list
 .
 py
 ArabicShaping

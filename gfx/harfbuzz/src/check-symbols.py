@@ -213,6 +213,8 @@ getenv
 "
 NM
 "
+)
+or
 shutil
 .
 which
@@ -221,6 +223,16 @@ which
 nm
 "
 )
+or
+shutil
+.
+which
+(
+"
+llvm
+-
+nm
+"
 )
 if
 not

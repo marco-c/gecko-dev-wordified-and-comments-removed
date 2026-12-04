@@ -20,7 +20,7 @@ wasm
 endif
 #
 ifdef
-HAVE_GRAPHITE2
+HAVE_GRAPHITE
 HB_SHAPER_IMPLEMENT
 (
 graphite2

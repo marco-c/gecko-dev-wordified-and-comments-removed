@@ -37,6 +37,7 @@ max_len
 4
 ;
 static
+inline
 const
 codepoint_t
 *
@@ -417,6 +418,7 @@ text
 ;
 }
 static
+inline
 const
 codepoint_t
 *
@@ -880,6 +882,7 @@ max_len
 2
 ;
 static
+inline
 const
 codepoint_t
 *
@@ -1016,6 +1019,7 @@ text
 ;
 }
 static
+inline
 const
 codepoint_t
 *
@@ -1365,6 +1369,7 @@ max_len
 1
 ;
 static
+inline
 const
 TCodepoint
 *
@@ -1433,6 +1438,7 @@ text
 ;
 }
 static
+inline
 const
 TCodepoint
 *
@@ -1636,6 +1642,7 @@ max_len
 1
 ;
 static
+inline
 const
 codepoint_t
 *
@@ -1671,6 +1678,7 @@ text
 ;
 }
 static
+inline
 const
 codepoint_t
 *
@@ -1812,6 +1820,7 @@ max_len
 1
 ;
 static
+inline
 const
 codepoint_t
 *
@@ -1859,6 +1868,7 @@ text
 ;
 }
 static
+inline
 const
 codepoint_t
 *
@@ -2041,11 +2051,17 @@ unicode
 while
 (
 offset
--
--
 >
 0
+&
+&
+start
+<
+text
++
+text_len
 )
+{
 start
 =
 utf_t
@@ -2062,14 +2078,23 @@ unicode
 HB_BUFFER_REPLACEMENT_CODEPOINT_DEFAULT
 )
 ;
+offset
+-
+-
+;
+}
 while
 (
 offset
-+
-+
 <
 0
+&
+&
+start
+>
+text
 )
+{
 start
 =
 utf_t
@@ -2084,6 +2109,11 @@ unicode
 HB_BUFFER_REPLACEMENT_CODEPOINT_DEFAULT
 )
 ;
+offset
++
++
+;
+}
 return
 start
 ;

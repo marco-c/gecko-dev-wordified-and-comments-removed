@@ -238,6 +238,14 @@ new_gid
 ;
 if
 (
+unlikely
+(
+!
+c
+-
+>
+check_success
+(
 plan
 -
 >
@@ -253,6 +261,13 @@ extended
 new_gid
 )
 )
+)
+)
+return_trace
+(
+false
+)
+;
 const_cast
 <
 CompositeGlyphRecord
@@ -508,6 +523,9 @@ const
 glyf_accelerator_t
 &
 glyf
+int64_t
+*
+budget
 )
 {
 allocated
@@ -521,6 +539,7 @@ font
 glyf
 dest_start
 dest_end
+budget
 )
 ;
 return

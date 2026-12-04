@@ -422,8 +422,7 @@ NATIVE_SYMBOL
 (
 "
 (
-ii
-*
+iiii
 )
 "
 font_glyph_to_string
@@ -471,7 +470,7 @@ NATIVE_SYMBOL
 (
 "
 (
-iiii
+iiiii
 )
 i
 "

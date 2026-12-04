@@ -176,7 +176,7 @@ https
 :
 /
 /
-docs
+learn
 .
 microsoft
 .

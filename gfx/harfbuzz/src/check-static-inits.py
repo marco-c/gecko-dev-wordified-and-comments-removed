@@ -43,6 +43,8 @@ getenv
 "
 OBJDUMP
 "
+)
+or
 shutil
 .
 which
@@ -51,6 +53,16 @@ which
 objdump
 "
 )
+or
+shutil
+.
+which
+(
+"
+llvm
+-
+objdump
+"
 )
 if
 not
@@ -69,7 +81,7 @@ inits
 py
 :
 '
-ldd
+objdump
 '
 not
 found

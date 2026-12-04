@@ -415,7 +415,7 @@ hb_max
 -
 90
 .
-0
+f
 hb_min
 (
 axis_range
@@ -424,7 +424,7 @@ axis_range
 middle
 90
 .
-0
+f
 )
 )
 ;
@@ -681,6 +681,19 @@ table
 destroy
 (
 )
+;
+}
+hb_blob_ptr_t
+<
+post
+>
+borrow_sanitized_table
+(
+)
+const
+{
+return
+table
 ;
 }
 bool

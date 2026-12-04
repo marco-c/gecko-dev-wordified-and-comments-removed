@@ -45,11 +45,11 @@ HB_BEGIN_DECLS
 #
 define
 HB_VERSION_MAJOR
-14
+15
 #
 define
 HB_VERSION_MINOR
-6
+2
 #
 define
 HB_VERSION_MICRO
@@ -58,9 +58,9 @@ HB_VERSION_MICRO
 define
 HB_VERSION_STRING
 "
-14
+15
 .
-6
+2
 .
 0
 "

@@ -41,7 +41,7 @@ https
 :
 /
 /
-docs
+learn
 .
 microsoft
 .
