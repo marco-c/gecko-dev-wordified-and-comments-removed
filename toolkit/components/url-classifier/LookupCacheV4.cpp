@@ -2046,11 +2046,13 @@ FullHashResponseMap
 aResponseMap
 )
 {
-mFullHashCache
-.
-Add
+CopyClassHashTable
+<
+FullHashResponseMap
+>
 (
 aResponseMap
+mFullHashCache
 )
 ;
 return

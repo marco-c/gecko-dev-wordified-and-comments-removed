@@ -14,13 +14,6 @@ h
 #
 include
 "
-FullHashCache
-.
-h
-"
-#
-include
-"
 nsString
 .
 h
@@ -801,13 +794,11 @@ mPrimed
 ;
 }
 ;
-virtual
 void
 InvalidateExpiredCacheEntries
 (
 )
 ;
-virtual
 void
 CopyFullHashCache
 (
@@ -817,7 +808,6 @@ LookupCache
 aSource
 )
 ;
-virtual
 void
 ClearCache
 (
@@ -834,7 +824,7 @@ const
 return
 mFullHashCache
 .
-Contains
+Get
 (
 key
 )
@@ -867,7 +857,6 @@ const
 ;
 #
 endif
-virtual
 void
 GetCacheInfo
 (
@@ -1174,7 +1163,6 @@ const
 uint32_t
 MAX_BUFFER_SIZE
 ;
-virtual
 nsresult
 CheckCache
 (
@@ -1220,7 +1208,7 @@ friend
 class
 PerProviderDirectoryTestUtils
 ;
-FullHashCache
+FullHashResponseMap
 mFullHashCache
 ;
 RefPtr
