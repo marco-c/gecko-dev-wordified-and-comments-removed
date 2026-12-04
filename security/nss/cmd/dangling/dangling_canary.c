@@ -120,7 +120,14 @@ return
 2
 ;
 }
+(
+(
+volatile
+char
+*
+)
 p
+)
 [
 0
 ]

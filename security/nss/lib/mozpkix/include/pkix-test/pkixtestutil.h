@@ -1652,6 +1652,9 @@ skipResponseBytes
 ByteString
 signerNameDER
 ;
+ByteString
+trailingResponderKeyHashData
+;
 std
 :
 :

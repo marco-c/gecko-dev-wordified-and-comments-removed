@@ -186,16 +186,8 @@ retryConfigs
 PRBool
 retryConfigsValid
 ;
-PRUint8
-*
-hrrConfirmation
-;
 PRBool
 receivedInnerXtn
-;
-PRUint8
-*
-payloadStart
 ;
 }
 ;

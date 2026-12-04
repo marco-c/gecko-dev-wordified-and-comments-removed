@@ -5901,6 +5901,7 @@ CK_TOKEN_INFO
 tokenInfo
 =
 {
+0
 }
 ;
 if
@@ -9107,6 +9108,7 @@ CK_TOKEN_INFO
 tokenInfo
 =
 {
+0
 }
 ;
 if

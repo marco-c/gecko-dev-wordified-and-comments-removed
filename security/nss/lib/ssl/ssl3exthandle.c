@@ -7934,6 +7934,8 @@ scts
 xtnData
 -
 >
+msg
+.
 signedCertTimestamps
 ;
 PORT_Assert
