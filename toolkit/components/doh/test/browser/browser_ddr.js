@@ -226,9 +226,10 @@ Services
 .
 prefs
 .
-clearUserPref
+setBoolPref
 (
 DDR_ENABLED_PREF
+false
 )
 ;
 Services

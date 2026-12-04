@@ -4247,7 +4247,7 @@ WrapForJNI
 calledFrom
 =
 "
-gecko
+any
 "
 exceptionMode
 =
