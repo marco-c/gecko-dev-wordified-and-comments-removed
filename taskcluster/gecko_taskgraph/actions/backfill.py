@@ -2540,29 +2540,46 @@ type
 "
 :
 "
-array
+object
 "
                 
 "
 default
 "
 :
-[
-]
+{
+}
                 
 "
 description
 "
 :
 "
-An
-array
+A
+mapping
 of
+test
+suite
+to
 test
 manifest
 paths
 "
                 
+"
+additionalProperties
+"
+:
+{
+                    
+"
+type
+"
+:
+"
+array
+"
+                    
 "
 items
 "
@@ -2575,6 +2592,8 @@ type
 "
 string
 "
+}
+                
 }
             
 }
