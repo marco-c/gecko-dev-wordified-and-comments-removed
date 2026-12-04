@@ -1587,6 +1587,11 @@ uint32_t
 aLength
 )
 ;
+#
+if
+MOZ_HAS_JSRUST
+(
+)
 [
 [
 nodiscard
@@ -1695,6 +1700,8 @@ return
 true
 ;
 }
+#
+endif
 void
 ParseString
 (
@@ -2552,6 +2559,11 @@ const
 nsAString
 &
 aUTF16String
+bool
+*
+aHadUTF16Error
+=
+nullptr
 )
 ;
 void
