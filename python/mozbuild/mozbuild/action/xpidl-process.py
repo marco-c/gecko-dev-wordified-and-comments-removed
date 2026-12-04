@@ -485,6 +485,10 @@ argparse
 .
 ArgumentParser
 (
+fromfile_prefix_chars
+=
+"
+"
 )
     
 parser
