@@ -2915,6 +2915,9 @@ waitForContentMousePosition
 (
 left
 top
+tolerance
+=
+1
 )
 {
 return
@@ -2928,11 +2931,13 @@ browser
 [
 left
 top
+tolerance
 ]
 async
 (
 x
 y
+maxDiff
 )
 =
 >
@@ -3001,7 +3006,7 @@ cursorX
 .
 value
 x
-1
+maxDiff
 )
 &
 &
@@ -3011,7 +3016,7 @@ cursorY
 .
 value
 y
-1
+maxDiff
 )
 )
 {
