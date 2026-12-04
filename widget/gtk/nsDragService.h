@@ -749,6 +749,11 @@ mDragTaskSourceFinished
 =
 false
 ;
+bool
+mGtkSourceEnding
+=
+false
+;
 RefPtr
 <
 nsWindow
