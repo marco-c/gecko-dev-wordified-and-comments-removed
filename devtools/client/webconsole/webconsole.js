@@ -864,6 +864,9 @@ getSelectedFrameActorID
 getMappedExpression
 (
 expression
+wrapAwaitResult
+=
+false
 )
 {
 const
@@ -899,6 +902,7 @@ panel
 getMappedExpression
 (
 expression
+wrapAwaitResult
 )
 ;
 }
@@ -938,6 +942,7 @@ null
 null
 shouldMapBindings
 shouldMapAwait
+wrapAwaitResult
 )
 ;
 return

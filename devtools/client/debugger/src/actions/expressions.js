@@ -664,6 +664,9 @@ getMappedExpression
 expression
 thread
 thunkArgs
+wrapAwaitResult
+=
+false
 )
 {
 const
@@ -761,6 +764,7 @@ thread
 features
 .
 mapAwaitExpression
+wrapAwaitResult
 )
 ;
 }

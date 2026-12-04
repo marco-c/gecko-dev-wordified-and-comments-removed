@@ -1054,6 +1054,9 @@ null
 getMappedExpression
 (
 expression
+wrapAwaitResult
+=
+false
 )
 {
 const
@@ -1097,6 +1100,7 @@ toolbox
 .
 parserWorker
 }
+wrapAwaitResult
 )
 ;
 }

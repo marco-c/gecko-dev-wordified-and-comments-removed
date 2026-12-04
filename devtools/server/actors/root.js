@@ -303,6 +303,9 @@ true
 resources
 :
 supportedResources
+supportsWrappedAwaitResult
+:
+true
 workerConsoleApiMessagesDispatchedToMainThread
 :
 Services
