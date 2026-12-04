@@ -2469,17 +2469,6 @@ themes
 /
 shared
 /
-sidebar
-.
-css
-"
-"
-browser
-/
-themes
-/
-shared
-/
 syncedtabs
 /
 sidebar
