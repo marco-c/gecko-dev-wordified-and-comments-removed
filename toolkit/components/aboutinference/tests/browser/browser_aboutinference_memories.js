@@ -1366,9 +1366,6 @@ call
 call
 .
 args
-[
-0
-]
 )
 [
 .
@@ -1391,12 +1388,11 @@ prompt
 )
 =
 >
-(
+[
 {
 args
 :
 prompt
-featureId
 inferenceParams
 :
 {
@@ -1405,7 +1401,12 @@ temperature
 0
 }
 }
-)
+{
+purpose
+:
+featureId
+}
+]
 )
 "
 Every
@@ -4477,7 +4478,7 @@ download
 files
 download
 .
-feature_id
+purpose
 ]
 )
 [
@@ -4562,7 +4563,7 @@ run
 >
 run
 .
-feature_id
+purpose
 )
 [
 .

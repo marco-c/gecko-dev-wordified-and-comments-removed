@@ -78521,6 +78521,10 @@ outcome
 ?
 :
 string
+purpose
+?
+:
+string
 }
 >
 ;
@@ -78564,10 +78568,6 @@ engine_id
 :
 string
 error
-?
-:
-string
-feature_id
 ?
 :
 string
@@ -78615,6 +78615,10 @@ output_tokens
 string
 |
 number
+purpose
+?
+:
+string
 system_memory_mb
 ?
 :
@@ -78687,10 +78691,6 @@ failed_files
 string
 |
 number
-feature_id
-?
-:
-string
 files
 ?
 :
@@ -78706,6 +78706,10 @@ model_revision
 :
 string
 outcome
+?
+:
+string
+purpose
 ?
 :
 string
