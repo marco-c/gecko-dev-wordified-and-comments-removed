@@ -12791,6 +12791,12 @@ aSource
 .
 mShapeImageThreshold
 )
+mZoom
+(
+aSource
+.
+mZoom
+)
 mShapeMargin
 (
 aSource
@@ -14428,6 +14434,14 @@ mScrollbarInsetInline
 aNewData
 .
 mScrollbarInsetInline
+|
+|
+mZoom
+!
+=
+aNewData
+.
+mZoom
 )
 )
 {
