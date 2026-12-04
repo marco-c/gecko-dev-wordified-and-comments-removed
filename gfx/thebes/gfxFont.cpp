@@ -14271,15 +14271,6 @@ currentColor
 =
 aRunParams
 .
-foregroundColor
-?
-*
-aRunParams
-.
-foregroundColor
-:
-aRunParams
-.
 context
 -
 >

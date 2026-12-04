@@ -14763,11 +14763,6 @@ alpha
 .
 0
 ;
-sRGBColor
-currentColor
-=
-aCurrentColor
-;
 if
 (
 aTextDrawer
@@ -14826,14 +14821,6 @@ aCurrentColor
 .
 a
 ;
-currentColor
-.
-a
-=
-1
-.
-0f
-;
 }
 unsigned
 int
@@ -14876,7 +14863,7 @@ aScaledFont
 nullptr
 aDrawOptions
 length
-currentColor
+aCurrentColor
 0
 .
 0
