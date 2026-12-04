@@ -497,7 +497,7 @@ module
 -
 level
 '
-PARAMS
+PARAMS_NEW_CONFIG
 '
 variable
 "
@@ -617,7 +617,6 @@ module
 def
 optimized_task_graph_new_config
 (
-full_task_graph
 tgg_new_config
 )
 :
