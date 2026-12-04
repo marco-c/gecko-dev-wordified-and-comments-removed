@@ -31,10 +31,8 @@ experimental
 .
 dynamicstart
 .
-container
--
-isolation
--
+containerisolation
+.
 enabled
 "
 :
