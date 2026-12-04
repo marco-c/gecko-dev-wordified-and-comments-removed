@@ -357,6 +357,12 @@ pattern
 final
 ;
 ResultCode
+AllowFontFileAccess
+(
+)
+final
+;
+ResultCode
 AllowExtraDll
 (
 const
@@ -962,6 +968,8 @@ unique_ptr
 <
 TargetProcess
 >
+&
+&
 target
 )
 ;
