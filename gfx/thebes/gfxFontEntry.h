@@ -2839,6 +2839,11 @@ mSkipDefaultFeatureSpaceCheck
 :
 1
 ;
+bool
+mAvar2Polyfilled
+:
+1
+;
 mozilla
 :
 :
