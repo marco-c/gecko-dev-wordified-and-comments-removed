@@ -157,7 +157,9 @@ components
 /
 aiwindow
 /
-services
+models
+/
+memories
 /
 MemoryStore
 .

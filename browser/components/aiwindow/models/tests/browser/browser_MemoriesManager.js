@@ -61,7 +61,9 @@ components
 /
 aiwindow
 /
-services
+models
+/
+memories
 /
 MemoryStore
 .
@@ -176,7 +178,9 @@ components
 /
 aiwindow
 /
-services
+models
+/
+memories
 /
 MemoryStoreConstants
 .
