@@ -33,6 +33,18 @@ mozilla
 -
 central
 "
+    
+"
+mozilla
+-
+beta
+"
+    
+"
+mozilla
+-
+release
+"
 }
 partials_transforms
 .
@@ -186,24 +198,7 @@ only
     
 used
 on
-nightly
-builds
-allowing
-thorough
-testing
-before
-the
-implementation
-rides
-the
-    
-train
-to
-beta
-release
-and
-ESR
-channels
+ZUCCHINI_PARTIALS_PROJECTS
 .
     
 The
