@@ -32983,6 +32983,10 @@ trap
 )
 )
 {
+syncStackPtr
+(
+)
+;
 afp
 .
 emplace
