@@ -1118,11 +1118,13 @@ gBrowser
 let
 browser
 =
+(
 window
 .
 docShell
 .
 chromeEventHandler
+)
 ;
 let
 tab
