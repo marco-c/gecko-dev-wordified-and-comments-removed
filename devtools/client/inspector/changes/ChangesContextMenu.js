@@ -95,7 +95,15 @@ config
 {
 super
 (
+{
+.
+.
+.
 config
+accesskeyConflictsBug
+:
+2073896
+}
 )
 ;
 this
@@ -353,7 +361,7 @@ menu
 -
 copy
 -
-rule2
+rule
 "
 )
 click
@@ -406,7 +414,7 @@ menu
 -
 copy
 -
-declaration2
+declaration
 "
 )
 click
