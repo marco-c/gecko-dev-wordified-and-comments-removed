@@ -283,6 +283,8 @@ HEX
 NopIns
 }
 addi
+\
+\
 .
 w
 \
@@ -313,6 +315,8 @@ HEX
 NopIns
 }
 addi
+\
+\
 .
 w
 \
