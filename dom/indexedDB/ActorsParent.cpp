@@ -42576,6 +42576,17 @@ AssertIsOnBackgroundThread
 (
 )
 ;
+if
+(
+IsInvalidated
+(
+)
+)
+{
+return
+nullptr
+;
+}
 SafeRefPtr
 <
 DatabaseFileInfo
