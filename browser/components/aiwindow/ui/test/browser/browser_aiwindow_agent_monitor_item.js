@@ -1699,11 +1699,6 @@ AGENT
 status
 :
 {
-label
-:
-"
-Paused
-"
 kind
 :
 "
@@ -10938,11 +10933,6 @@ AGENT
 status
 :
 {
-label
-:
-"
-Paused
-"
 kind
 :
 "
