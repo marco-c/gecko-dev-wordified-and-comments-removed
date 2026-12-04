@@ -102,6 +102,8 @@ get_confidence_threshold
     
 is_try_auto
     
+push_rev
+    
 push_schedules
 )
 logger
@@ -3558,14 +3560,12 @@ params
 project
 "
 ]
+push_rev
+(
 self
 .
 params
-[
-"
-head_rev
-"
-]
+)
 )
         
 except

@@ -155,6 +155,8 @@ SUPPORTED_PROJECTS
     
 is_try_auto
     
+push_rev
+    
 push_schedules
     
 read_push_schedules_data
@@ -2113,14 +2115,12 @@ parameters
 project
 "
 ]
+push_rev
+(
 tgg
 .
 parameters
-[
-"
-head_rev
-"
-]
+)
             
 )
         
@@ -2144,14 +2144,12 @@ project
 "
 ]
                 
+push_rev
+(
 tgg
 .
 parameters
-[
-"
-head_rev
-"
-]
+)
             
 )
         
@@ -4025,6 +4023,26 @@ PUSH_SCHEDULES_ENV
 =
 result_path
     
+rev
+=
+os
+.
+environ
+.
+get
+(
+"
+COMM_HEAD_REV
+"
+)
+or
+options
+[
+"
+head_rev
+"
+]
+    
 proc
 =
 start_push_schedules
@@ -4035,12 +4053,7 @@ options
 project
 "
 ]
-options
-[
-"
-head_rev
-"
-]
+rev
 result_path
 )
     
