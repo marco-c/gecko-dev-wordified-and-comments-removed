@@ -410,7 +410,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 close
 -
@@ -735,7 +737,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 close
 -
@@ -909,7 +913,7 @@ eq
 }
 ;
 use
-nss
+nss_as
 :
 :
 ensure_initialized

@@ -3049,7 +3049,9 @@ report_error
 !
 (
 "
-fxaclient
+fxa
+-
+client
 -
 scoped
 -

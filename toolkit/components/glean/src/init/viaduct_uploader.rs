@@ -436,6 +436,8 @@ NetworkError
 _
 )
 |
+NetworkTimeoutError
+|
 BackendNotInitialized
 |
 SetBackendError
@@ -449,6 +451,12 @@ OhttpRequestError
 (
 _
 )
+|
+OhttpResponseHttpError
+{
+.
+.
+}
 |
 OhttpResponseError
 (
