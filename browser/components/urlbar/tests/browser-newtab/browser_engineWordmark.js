@@ -287,11 +287,11 @@ true
 }
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 }
@@ -933,11 +933,11 @@ popPrefEnv
 (
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 tab

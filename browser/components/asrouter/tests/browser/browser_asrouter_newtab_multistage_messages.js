@@ -111,11 +111,11 @@ true
 }
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 Services

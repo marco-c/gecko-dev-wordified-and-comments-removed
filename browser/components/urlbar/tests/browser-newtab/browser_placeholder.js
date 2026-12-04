@@ -451,11 +451,11 @@ engine2
 }
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 let

@@ -337,11 +337,11 @@ true
 }
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 await

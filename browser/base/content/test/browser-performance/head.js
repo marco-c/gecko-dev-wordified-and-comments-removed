@@ -1110,11 +1110,13 @@ win
 window
 )
 {
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
 win
+.
+gBrowser
 )
 ;
 await

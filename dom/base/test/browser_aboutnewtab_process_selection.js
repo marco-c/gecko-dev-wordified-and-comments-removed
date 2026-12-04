@@ -494,11 +494,11 @@ tab
 )
 ;
 }
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 ppmm
@@ -638,11 +638,11 @@ gBrowser
 selectedTab
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 }

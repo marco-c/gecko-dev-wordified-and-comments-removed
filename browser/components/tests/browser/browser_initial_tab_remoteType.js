@@ -296,11 +296,11 @@ function
 (
 )
 {
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 await

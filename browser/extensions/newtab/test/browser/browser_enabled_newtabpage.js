@@ -130,11 +130,11 @@ popPrefEnv
 (
 )
 ;
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 ok

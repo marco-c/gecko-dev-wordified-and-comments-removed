@@ -880,11 +880,11 @@ preload
 return
 ;
 }
-NewTabPagePreloading
+BrowserTestUtils
 .
 removePreloadedBrowser
 (
-window
+gBrowser
 )
 ;
 await
