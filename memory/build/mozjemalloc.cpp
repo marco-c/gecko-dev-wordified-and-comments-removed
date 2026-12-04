@@ -16499,6 +16499,10 @@ aPtr
 MOZ_RELEASE_ASSERT
 (
 malloc_initialized
+|
+|
+!
+aPtr
 )
 ;
 #
@@ -16547,11 +16551,6 @@ offset
 0
 )
 {
-MOZ_RELEASE_ASSERT
-(
-malloc_initialized
-)
-;
 arena_dalloc
 (
 aPtr
@@ -16566,11 +16565,6 @@ if
 aPtr
 )
 {
-MOZ_RELEASE_ASSERT
-(
-malloc_initialized
-)
-;
 huge_dalloc
 (
 aPtr
