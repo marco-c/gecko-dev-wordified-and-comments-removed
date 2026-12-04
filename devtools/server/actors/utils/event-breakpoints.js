@@ -1075,6 +1075,15 @@ globalEvent
 load
 "
 "
+pageswap
+"
+)
+globalEvent
+(
+"
+load
+"
+"
 popstate
 "
 )
