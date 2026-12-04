@@ -2322,6 +2322,11 @@ GetNextWrEpoch
 )
 ;
 void
+RegisterPipeline
+(
+)
+;
+void
 RollbackWrEpoch
 (
 )
@@ -2727,6 +2732,11 @@ mWrEpoch
 {
 0
 }
+;
+uint64_t
+mPipelineGeneration
+=
+0
 ;
 CompositionOpportunityId
 mCompositionOpportunityId
