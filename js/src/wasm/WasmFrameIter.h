@@ -316,6 +316,10 @@ uintptr_t
 shadowStackPointer
 =
 nullptr
+bool
+enteredFromJitExit
+=
+false
 )
 ;
 WasmFrameIter
@@ -1550,8 +1554,6 @@ jit
 MacroAssembler
 &
 masm
-uint32_t
-fallbackOffset
 ImportOffsets
 *
 offsets
