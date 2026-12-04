@@ -298,12 +298,17 @@ Mutex
 h
 "
 #
+ifdef
+MOZ_PHC
+#
 include
 "
 PHC
 .
 h
 "
+#
+endif
 #
 include
 "
