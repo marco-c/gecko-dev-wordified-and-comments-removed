@@ -98,6 +98,12 @@ params
 =
 {
 }
+parentURL
+=
+FRAMEBUSTING_PARENT_URL
+frameURL
+=
+FRAMEBUSTING_FRAME_URL
 )
 {
 info
@@ -120,7 +126,7 @@ startLoadingURIString
 tab
 .
 linkedBrowser
-FRAMEBUSTING_PARENT_URL
+parentURL
 )
 ;
 await
@@ -132,7 +138,7 @@ tab
 .
 linkedBrowser
 false
-FRAMEBUSTING_PARENT_URL
+parentURL
 )
 ;
 const
@@ -141,7 +147,7 @@ url
 new
 URL
 (
-FRAMEBUSTING_FRAME_URL
+frameURL
 )
 ;
 for
