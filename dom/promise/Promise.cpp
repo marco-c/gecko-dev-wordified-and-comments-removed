@@ -4778,7 +4778,7 @@ PromiseWorkerProxyRunnable
 final
 :
 public
-WorkerThreadRunnable
+MainThreadWorkerRunnable
 {
 public
 :
@@ -4794,7 +4794,7 @@ RunCallbackFunc
 aFunc
 )
 :
-WorkerThreadRunnable
+MainThreadWorkerRunnable
 (
 "
 PromiseWorkerProxyRunnable
@@ -4809,13 +4809,6 @@ mFunc
 aFunc
 )
 {
-MOZ_ASSERT
-(
-NS_IsMainThread
-(
-)
-)
-;
 MOZ_ASSERT
 (
 mPromiseWorkerProxy
