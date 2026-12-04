@@ -48,6 +48,7 @@ dom
 :
 MediaSourceEnum
 MediaSinkEnum
+bool
 nsTArray
 <
 RefPtr

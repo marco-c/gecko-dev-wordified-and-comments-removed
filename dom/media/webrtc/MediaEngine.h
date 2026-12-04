@@ -131,6 +131,8 @@ dom
 :
 MediaSourceEnum
 MediaSinkEnum
+bool
+aChromeCaller
 nsTArray
 <
 RefPtr

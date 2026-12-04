@@ -2286,6 +2286,7 @@ MediaSinkEnum
 :
 :
 Other
+false
 fakeDevices
 )
 ;
@@ -2331,6 +2332,7 @@ MediaSinkEnum
 :
 :
 Other
+false
 fakeDevices
 )
 ;
