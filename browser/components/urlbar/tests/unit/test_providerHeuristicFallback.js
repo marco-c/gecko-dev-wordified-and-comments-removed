@@ -2099,14 +2099,9 @@ for
 let
 sapName
 of
-[
-"
-searchbar
-"
-"
-newtab_searchbar
-"
-]
+UrlbarShared
+.
+SEARCHBAR_SAPS
 )
 {
 info
