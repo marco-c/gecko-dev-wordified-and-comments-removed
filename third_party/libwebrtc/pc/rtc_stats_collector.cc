@@ -12591,6 +12591,15 @@ srtp_crypto_suite
 channel_transport_stats
 -
 >
+ccfb_messages_sent
+=
+call_stats
+.
+ccfb_messages_sent
+;
+channel_transport_stats
+-
+>
 ccfb_messages_received
 =
 call_stats

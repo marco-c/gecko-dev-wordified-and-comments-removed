@@ -2884,6 +2884,15 @@ optional
 <
 int
 >
+ccfb_messages_sent
+;
+std
+:
+:
+optional
+<
+int
+>
 ccfb_messages_received
 ;
 }
