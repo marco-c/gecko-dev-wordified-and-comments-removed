@@ -194,6 +194,14 @@ nsITimer
 >
 mTimer
 ;
+TimeStamp
+mStartTime
+;
+bool
+mTimedOut
+=
+false
+;
 MozPromiseHolder
 <
 PrefetchMatchPromise

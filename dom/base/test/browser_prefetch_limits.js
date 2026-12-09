@@ -3595,7 +3595,7 @@ dom
 .
 speculation_rules
 .
-wait_timeout_ms
+wait_timeout_immediate_ms
 "
 30000
 ]
