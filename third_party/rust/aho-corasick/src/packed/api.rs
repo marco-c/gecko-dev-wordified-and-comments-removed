@@ -1708,7 +1708,6 @@ searcher
 .
 find_in
 (
-&
 self
 .
 haystack
