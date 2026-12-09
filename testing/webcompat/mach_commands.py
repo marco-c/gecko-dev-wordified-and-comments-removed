@@ -2419,12 +2419,10 @@ passed
 =
 (
             
+not
 summary
 .
 unexpected_statuses
-=
-=
-0
             
 and
 summary
