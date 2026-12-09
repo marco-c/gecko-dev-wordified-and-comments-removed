@@ -98,15 +98,9 @@ Flags
 NoFlags
 =
 0x0
-UseNearestFilter
-=
-0x1
 OriginBottomLeft
 =
 0x2
-DisallowBigImage
-=
-0x4
 }
 ;
 typedef
