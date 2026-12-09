@@ -283,7 +283,7 @@ testReadClipboardDataFromPage
 (
 kSameOriginUrl
 text
-false
+true
 )
 ;
 await
@@ -292,7 +292,7 @@ testReadClipboardDataFromExtensionContentScript
 kSameOriginUrl
 false
 text
-false
+true
 )
 ;
 await
@@ -371,7 +371,7 @@ testReadClipboardDataFromPage
 (
 kSameOriginUrl
 text
-false
+true
 )
 ;
 await
@@ -380,7 +380,7 @@ testReadClipboardDataFromExtensionContentScript
 kSameOriginUrl
 false
 text
-false
+true
 )
 ;
 await
@@ -495,7 +495,7 @@ testReadClipboardDataFromPage
 (
 url
 text
-false
+true
 )
 ;
 await
@@ -504,7 +504,7 @@ testReadClipboardDataFromExtensionContentScript
 url
 false
 text
-false
+true
 )
 ;
 await
