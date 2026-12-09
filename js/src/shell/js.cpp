@@ -22039,7 +22039,8 @@ DummyPreserveWrapperCallback
 JSContext
 *
 cx
-HandleObject
+JSObject
+*
 obj
 )
 {
@@ -22048,7 +22049,8 @@ static
 bool
 DummyHasReleasedWrapperCallback
 (
-HandleObject
+JSObject
+*
 obj
 )
 {

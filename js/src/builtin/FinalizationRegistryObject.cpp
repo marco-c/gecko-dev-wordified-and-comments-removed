@@ -1901,10 +1901,10 @@ isObject
 )
 )
 {
-RootedObject
+JSObject
+*
 object
-(
-cx
+=
 CheckedUnwrapDynamic
 (
 &
@@ -1914,7 +1914,6 @@ toObject
 (
 )
 cx
-)
 )
 ;
 if
@@ -3925,6 +3924,14 @@ compartment
 )
 )
 ;
+JS
+:
+:
+AssertObjectIsNotGray
+(
+queue
+)
+;
 RootedValue
 callback
 (
@@ -4048,7 +4055,7 @@ isInRecordMap
 JS
 :
 :
-ExposeObjectToActiveJS
+AssertObjectIsNotGray
 (
 record
 )
