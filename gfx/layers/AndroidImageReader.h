@@ -830,6 +830,15 @@ GLuint
 aTexture
 )
 ;
+gfx
+:
+:
+Matrix4x4
+GetCropTransform
+(
+)
+const
+;
 bool
 ReadTexImage
 (
