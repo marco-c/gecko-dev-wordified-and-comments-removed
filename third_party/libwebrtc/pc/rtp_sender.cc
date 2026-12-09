@@ -370,6 +370,17 @@ modules
 /
 sframe
 /
+sframe_encryptor_handle
+.
+h
+"
+#
+include
+"
+modules
+/
+sframe
+/
 synchronized_sframe_encryptor
 .
 h
@@ -6974,6 +6985,11 @@ scoped_refptr
 SframeEncryptorInterface
 >
 (
+SframeEncryptorHandle
+:
+:
+Create
+(
 std
 :
 :
@@ -6982,6 +6998,7 @@ move
 sframe_encryption_config
 .
 encryptor
+)
 )
 )
 ;
