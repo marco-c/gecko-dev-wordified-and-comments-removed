@@ -761,6 +761,12 @@ RUST_TARGET
 "
 :
 _as_str
+    
+"
+WINCHECKSEC
+"
+:
+_as_str
 }
 CARGO_SPEC_FILES
 =
