@@ -4,12 +4,6 @@
 macro_use
 ]
 use
-crate
-:
-:
-Error
-;
-use
 std
 :
 :
@@ -20,6 +14,9 @@ raw
 :
 :
 c_int
+;
+use
+Error
 ;
 pub
 fn
@@ -70,7 +67,6 @@ expr
 >
 (
 {
-crate
 :
 :
 call

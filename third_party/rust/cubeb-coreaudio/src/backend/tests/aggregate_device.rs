@@ -278,8 +278,13 @@ symmetric_difference
 right
 )
 .
-copied
+map
 (
+|
+&
+i
+|
+i
 )
 .
 collect
@@ -1761,9 +1766,10 @@ get_device_uids
 devices
 :
 &
-[
+Vec
+<
 AudioObjectID
-]
+>
 )
 -
 >
