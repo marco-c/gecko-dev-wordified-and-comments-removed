@@ -200,6 +200,10 @@ OldZECompatHack
 )
 DEPRECATED_OPERATION
 (
+SynologyFileStationCompatHack
+)
+DEPRECATED_OPERATION
+(
 MozorientationDeprecated
 )
 DEPRECATED_OPERATION
@@ -225,4 +229,16 @@ IDBIndexMozGetAll
 DEPRECATED_OPERATION
 (
 IDBIndexMozGetAllKeys
+)
+DEPRECATED_OPERATION
+(
+GamepadHand
+)
+DEPRECATED_OPERATION
+(
+GamepadHapticActuators
+)
+DEPRECATED_OPERATION
+(
+GamepadPose
 )

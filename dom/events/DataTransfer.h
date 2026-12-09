@@ -582,6 +582,12 @@ HasFile
 )
 const
 ;
+bool
+ShouldExposeMozFileTypeForCompat
+(
+)
+const
+;
 void
 GetData
 (
