@@ -8837,6 +8837,19 @@ contentLength
 )
 |
 |
+(
+contentLength
+<
+0
+?
+!
+StaticPrefs
+:
+:
+network_http_flow_control_unknown_content_length_AtStartup
+(
+)
+:
 contentLength
 <
 gHttpHandler
@@ -8844,6 +8857,7 @@ gHttpHandler
 >
 SendWindowSize
 (
+)
 )
 )
 {
