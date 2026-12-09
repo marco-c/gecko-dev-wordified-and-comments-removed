@@ -4944,6 +4944,11 @@ event
 resumption_token
 .
 expire_in
+event
+.
+resumption_token
+.
+plaintext_secret
 )
 )
 )
