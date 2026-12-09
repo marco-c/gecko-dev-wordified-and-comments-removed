@@ -673,14 +673,6 @@ ImageKey
 aKey
 )
 ;
-already_AddRefed
-<
-ImageClient
->
-GetImageClient
-(
-)
-;
 Maybe
 <
 wr
@@ -1137,12 +1129,6 @@ wr
 ImageKey
 >
 GetImageKey
-(
-)
-;
-WebRenderImageData
-*
-PaintIntoImage
 (
 )
 ;

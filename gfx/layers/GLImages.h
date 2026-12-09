@@ -105,7 +105,6 @@ aFormat
 :
 Image
 (
-nullptr
 aFormat
 )
 {

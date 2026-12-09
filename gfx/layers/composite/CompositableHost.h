@@ -375,13 +375,6 @@ aRef
 }
 virtual
 void
-CleanupResources
-(
-)
-{
-}
-virtual
-void
 OnReleased
 (
 )

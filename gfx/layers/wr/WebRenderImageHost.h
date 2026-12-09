@@ -140,12 +140,6 @@ false
 override
 ;
 void
-CleanupResources
-(
-)
-override
-;
-void
 OnReleased
 (
 )

@@ -34,7 +34,6 @@ aPictureRect
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

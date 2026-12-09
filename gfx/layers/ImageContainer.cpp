@@ -5223,7 +5223,6 @@ PlanarYCbCrImage
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
@@ -7088,7 +7087,6 @@ NVImage
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
@@ -8503,7 +8501,6 @@ aSourceSurface
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
@@ -8541,7 +8538,6 @@ aSourceSurface
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :

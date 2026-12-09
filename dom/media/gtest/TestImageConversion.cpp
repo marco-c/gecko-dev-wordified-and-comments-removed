@@ -5057,7 +5057,6 @@ aSurface
 :
 Image
 (
-nullptr
 mozilla
 :
 :

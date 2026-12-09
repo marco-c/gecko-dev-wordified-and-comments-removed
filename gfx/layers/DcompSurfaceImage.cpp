@@ -550,7 +550,6 @@ aKnowsCompositor
 :
 Image
 (
-nullptr
 ImageFormat
 :
 :
