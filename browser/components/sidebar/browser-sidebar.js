@@ -4807,6 +4807,11 @@ tool
 .
 l10nId
 )
+attention
+:
+tool
+.
+attention
 }
 )
 ;
@@ -7686,6 +7691,8 @@ dismissSidebarBadge
 (
 commandID
 )
+;
+continue
 ;
 }
 const
