@@ -488,10 +488,6 @@ nsIFrame
 :
 IsAbsolutelyPositioned
 (
-const
-nsStyleDisplay
-*
-aStyleDisplay
 )
 const
 {
@@ -502,9 +498,8 @@ NS_FRAME_OUT_OF_FLOW
 )
 &
 &
-StyleDisplayWithOptionalParam
+StyleDisplay
 (
-aStyleDisplay
 )
 -
 >
