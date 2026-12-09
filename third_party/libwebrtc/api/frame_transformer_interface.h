@@ -884,6 +884,10 @@ TransformableVideoReceiverFrame
 ;
 friend
 class
+SframeEncryptedVideoFrame
+;
+friend
+class
 MockTransformableFrame
 ;
 friend
