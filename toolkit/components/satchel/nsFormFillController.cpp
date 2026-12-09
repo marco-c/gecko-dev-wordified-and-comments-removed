@@ -5582,10 +5582,17 @@ if
 (
 method
 &
+(
 nsIFocusManager
 :
 :
 FLAG_BYKEY
+|
+nsIFocusManager
+:
+:
+FLAG_BYACCESSIBILITY
+)
 )
 {
 *
