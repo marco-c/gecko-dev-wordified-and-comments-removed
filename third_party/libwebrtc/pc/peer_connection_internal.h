@@ -570,7 +570,7 @@ const
 0
 ;
 virtual
-void
+bool
 RunWithObserver
 (
 absl
@@ -605,7 +605,7 @@ ice_connection_state_internal
 0
 ;
 virtual
-void
+bool
 SetIceConnectionState
 (
 PeerConnectionInterface

@@ -662,7 +662,7 @@ return
 video_options_
 ;
 }
-void
+bool
 Close
 (
 )
@@ -1070,7 +1070,7 @@ HasNewIceCredentials
 (
 )
 ;
-void
+bool
 UpdateNegotiationNeeded
 (
 )
@@ -1400,7 +1400,7 @@ signaling_thread
 )
 )
 ;
-void
+bool
 ApplyRemoteDescriptionUpdateTransceiverState
 (
 SdpType
@@ -1419,7 +1419,7 @@ signaling_thread
 )
 ;
 PLAN_B_ONLY
-void
+bool
 PlanBUpdateSendersAndReceivers
 (
 const
@@ -1566,7 +1566,7 @@ IceParameters
 credentials
 )
 ;
-void
+bool
 ChangeSignalingState
 (
 PeerConnectionInterface
@@ -1744,7 +1744,12 @@ CheckIfNegotiationIsNeeded
 (
 )
 ;
-void
+bool
+FireNegotiationNeeded
+(
+)
+;
+bool
 GenerateNegotiationNeededEvent
 (
 )
@@ -2262,7 +2267,7 @@ removed_streams
 )
 ;
 PLAN_B_ONLY
-void
+bool
 RemoveSenders
 (
 webrtc
@@ -2294,7 +2299,7 @@ media_type
 )
 ;
 PLAN_B_ONLY
-void
+bool
 UpdateRemoteSendersListPlanB
 (
 const
@@ -2369,7 +2374,7 @@ SessionDescription
 desc
 )
 ;
-void
+bool
 UpdateEndedRemoteMediaStreams
 (
 )
