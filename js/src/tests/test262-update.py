@@ -152,19 +152,6 @@ pause
 "
     
 "
-Error
-.
-isError
-"
-:
-"
-!
-Error
-.
-isError
-"
-    
-"
 iterator
 -
 sequencing
