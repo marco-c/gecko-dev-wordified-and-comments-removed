@@ -311,6 +311,9 @@ buffer
 [
 kBigBufferSize
 ]
+=
+{
+}
 ;
 buffer
 [
