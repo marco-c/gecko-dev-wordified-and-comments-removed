@@ -1098,9 +1098,6 @@ GetMediaChannelTeardownTasks
 ScopedOperationsBatcher
 &
 network_tasks
-ScopedOperationsBatcher
-&
-worker_tasks
 )
 ;
 PLAN_B_ONLY
@@ -1891,10 +1888,7 @@ ContentGroup
 bundle_group
 ScopedOperationsBatcher
 &
-network_teardown_tasks
-ScopedOperationsBatcher
-&
-worker_tasks
+network_tasks
 ScopedOperationsBatcher
 &
 network_init_tasks

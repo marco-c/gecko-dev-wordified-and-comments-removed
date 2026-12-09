@@ -2920,7 +2920,7 @@ StopTransceivers
 (
 ScopedOperationsBatcher
 &
-worker_tasks
+tasks
 )
 RTC_RUN_ON
 (
