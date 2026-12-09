@@ -6873,15 +6873,17 @@ Progra
                 
 if
 not
-os
+pathlib
 .
-path
-.
-exists
+Path
 (
 self
 .
 chromium_dist_path
+)
+.
+exists
+(
 )
 :
                     
@@ -6988,15 +6990,17 @@ yet
 )
             
 if
-os
+pathlib
 .
-path
-.
-exists
+Path
 (
 self
 .
 chromium_dist_path
+)
+.
+exists
+(
 )
 :
                 
@@ -7278,15 +7282,17 @@ chromium_dist_path
 )
         
 if
-os
+pathlib
 .
-path
-.
-exists
+Path
 (
 self
 .
 chromium_dist_path
+)
+.
+exists
+(
 )
 :
             
@@ -9663,13 +9669,15 @@ platform_name
 (
 )
 and
-os
+pathlib
 .
-path
+Path
+(
+_python_interp
+)
 .
 exists
 (
-_python_interp
 )
 :
             
@@ -9685,13 +9693,15 @@ self
 .
 run_local
 and
-os
+pathlib
 .
-path
+Path
+(
+_virtualenv_path
+)
 .
 exists
 (
-_virtualenv_path
 )
 :
             
@@ -10208,13 +10218,10 @@ bin
 "
         
 if
-os
-.
-path
+path_to_ffmpeg
 .
 exists
 (
-path_to_ffmpeg
 )
 :
             
@@ -10975,11 +10982,9 @@ exe
 )
         
 if
-os
+pathlib
 .
-path
-.
-exists
+Path
 (
 env
 [
@@ -10987,6 +10992,10 @@ env
 XPCSHELL_PATH
 "
 ]
+)
+.
+exists
+(
 )
 and
 not
@@ -11101,7 +11110,6 @@ run_local
             
 internal_upload_dir
 =
-str
 (
                 
 pathlib
@@ -11131,25 +11139,27 @@ MOZ_INTERNAL_UPLOAD_DIR
 "
 ]
 =
-internal_upload_dir
-            
-if
-not
-os
-.
-path
-.
-exists
+str
 (
 internal_upload_dir
 )
+            
+if
+not
+internal_upload_dir
+.
+exists
+(
+)
 :
                 
-os
-.
-makedirs
-(
 internal_upload_dir
+.
+mkdir
+(
+parents
+=
+True
 )
         
 if
@@ -11968,13 +11978,10 @@ html
 "
             
 if
-os
-.
-path
+src
 .
 exists
 (
-src
 )
 :
                 

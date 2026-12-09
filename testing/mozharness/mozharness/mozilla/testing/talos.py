@@ -4950,13 +4950,10 @@ archive
                 
 if
 not
-os
-.
-path
+archive
 .
 exists
 (
-archive
 )
 :
                     
@@ -5193,13 +5190,10 @@ PerformanceTests
 )
         
 if
-os
-.
-path
+dest
 .
 exists
 (
-dest
 )
 :
             
@@ -5468,13 +5462,13 @@ platform_name
 (
 )
 and
-os
-.
-path
+Path
+(
+_python_interp
+)
 .
 exists
 (
-_python_interp
 )
 :
             
@@ -5490,13 +5484,13 @@ self
 .
 run_local
 and
-os
-.
-path
+Path
+(
+_virtualenv_path
+)
 .
 exists
 (
-_virtualenv_path
 )
 :
             

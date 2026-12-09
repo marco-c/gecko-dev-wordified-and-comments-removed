@@ -93,14 +93,6 @@ Exception
         
 run_in_ci
 =
-os
-.
-path
-.
-exists
-(
-str
-(
 Path
 (
 TOPDIR
@@ -108,7 +100,9 @@ TOPDIR
 mozfile
 "
 )
-)
+.
+exists
+(
 )
         
 if

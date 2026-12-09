@@ -801,13 +801,10 @@ recording_file
 )
             
 if
-os
-.
-path
+full_path
 .
 exists
 (
-full_path
 )
 :
                 

@@ -1,6 +1,4 @@
 import
-os
-import
 shutil
 from
 pathlib
@@ -144,12 +142,6 @@ True
 )
         
 assert
-os
-.
-path
-.
-exists
-(
 Path
 (
 dest_dir
@@ -159,6 +151,9 @@ hey
 txt
 "
 )
+.
+exists
+(
 )
 if
 __name__

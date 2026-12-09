@@ -225,15 +225,15 @@ cache
 )
         
 if
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 download_dir
+)
+.
+exists
+(
 )
 :
             
@@ -512,13 +512,13 @@ cache
 )
         
 if
-os
-.
-path
+Path
+(
+download_dir
+)
 .
 exists
 (
-download_dir
 )
 :
             

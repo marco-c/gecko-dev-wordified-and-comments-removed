@@ -2,6 +2,10 @@ import
 contextlib
 import
 os
+from
+pathlib
+import
+Path
 import
 attr
 from
@@ -304,15 +308,15 @@ binary
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 firefox
+)
+.
+exists
+(
 )
 :
                 

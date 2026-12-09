@@ -1511,13 +1511,10 @@ simpleperf
         
 if
 not
-os
-.
-path
+binary_path
 .
 exists
 (
-binary_path
 )
 :
             

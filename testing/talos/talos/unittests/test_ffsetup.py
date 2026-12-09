@@ -1865,9 +1865,7 @@ object
 (
 ffsetup
 .
-os
-.
-path
+Path
 "
 exists
 "

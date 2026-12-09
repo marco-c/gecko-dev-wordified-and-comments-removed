@@ -1124,13 +1124,13 @@ target
     
 if
 not
-os
-.
-path
+Path
+(
+fetches_target
+)
 .
 exists
 (
-fetches_target
 )
 :
         
@@ -1281,13 +1281,13 @@ target
 )
     
 if
-os
-.
-path
+Path
+(
+target
+)
 .
 exists
 (
-target
 )
 :
         
@@ -1297,11 +1297,7 @@ is
 None
 or
 not
-os
-.
-path
-.
-exists
+Path
 (
 target
 +
@@ -1309,6 +1305,10 @@ target
 .
 etag
 "
+)
+.
+exists
+(
 )
 :
             
@@ -1518,20 +1518,11 @@ target
 parent
     
 if
-target_dir
-!
-=
-"
-"
-and
 not
-os
-.
-path
+target_dir
 .
 exists
 (
-target_dir
 )
 :
         
@@ -1549,11 +1540,13 @@ target_dir
 "
 )
         
-os
-.
-makedirs
-(
 target_dir
+.
+mkdir
+(
+parents
+=
+True
 )
     
 with

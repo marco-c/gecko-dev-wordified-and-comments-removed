@@ -169,15 +169,12 @@ _base_name
 )
         
 if
-os
-.
-path
-.
-exists
-(
 self
 .
 _tempdir
+.
+exists
+(
 )
 :
             
@@ -253,13 +250,13 @@ mp
 )
         
 if
-os
-.
-path
+Path
+(
+path_to_zip_file
+)
 .
 exists
 (
-path_to_zip_file
 )
 :
             
@@ -286,15 +283,15 @@ _tempdir
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 _recording
+)
+.
+exists
+(
 )
 :
                 
@@ -306,15 +303,15 @@ _convert_to_new_format
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 _metadata_path
+)
+.
+exists
+(
 )
 :
                 
@@ -774,15 +771,15 @@ self
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 _recording
+)
+.
+exists
+(
 )
 :
             
@@ -813,15 +810,15 @@ missing
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 _metadata_path
+)
+.
+exists
+(
 )
 :
             
@@ -875,11 +872,7 @@ content
                 
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
@@ -887,6 +880,10 @@ _get_temp_path
 (
 content_file
 )
+)
+.
+exists
+(
 )
 :
                     
@@ -1012,13 +1009,13 @@ path
 :
         
 if
-os
-.
+Path
+(
 path
+)
 .
 exists
 (
-path
 )
 :
             
@@ -1108,13 +1105,13 @@ json
 )
         
 if
-os
-.
-path
+Path
+(
+dump_file
+)
 .
 exists
 (
-dump_file
 )
 :
             

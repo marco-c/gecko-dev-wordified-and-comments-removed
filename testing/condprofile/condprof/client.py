@@ -1039,23 +1039,19 @@ expanduser
 CONDPROF_CACHE
 )
         
-if
-not
-os
-.
-path
-.
-exists
+Path
 (
 download_dir
 )
-:
-            
-os
 .
-makedirs
+mkdir
 (
-download_dir
+parents
+=
+True
+exist_ok
+=
+True
 )
     
 downloaded_archive
@@ -1280,13 +1276,13 @@ tarball
 if
 download_cache
 and
-os
-.
-path
+Path
+(
+archive
+)
 .
 exists
 (
-archive
 )
 :
                 
@@ -1383,13 +1379,13 @@ profile
 )
         
 if
-os
-.
-path
+Path
+(
+downloaded_archive
+)
 .
 exists
 (
-downloaded_archive
 )
 :
             

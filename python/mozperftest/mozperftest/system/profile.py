@@ -1,6 +1,4 @@
 import
-os
-import
 shutil
 import
 tempfile
@@ -817,13 +815,13 @@ entries
 :
             
 if
-os
-.
-path
+Path
+(
+entry
+)
 .
 exists
 (
-entry
 )
 :
                 
@@ -943,13 +941,13 @@ _created_dirs
 :
             
 if
-os
-.
-path
+Path
+(
+dir
+)
 .
 exists
 (
-dir
 )
 :
                 
