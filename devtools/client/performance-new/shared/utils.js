@@ -14,7 +14,7 @@ memory
 -
 unit
 -
-b
+b2
 "
 "
 perftools
@@ -23,7 +23,7 @@ memory
 -
 unit
 -
-kib
+kib2
 "
 "
 perftools
@@ -32,7 +32,7 @@ memory
 -
 unit
 -
-mib
+mib2
 "
 "
 perftools
@@ -41,7 +41,7 @@ memory
 -
 unit
 -
-gib
+gib2
 "
 "
 perftools
@@ -50,7 +50,7 @@ memory
 -
 unit
 -
-tib
+tib2
 "
 "
 perftools
@@ -59,7 +59,7 @@ memory
 -
 unit
 -
-pib
+pib2
 "
 "
 perftools
@@ -68,7 +68,7 @@ memory
 -
 unit
 -
-eib
+eib2
 "
 "
 perftools
@@ -77,7 +77,7 @@ memory
 -
 unit
 -
-zib
+zib2
 "
 "
 perftools
@@ -86,7 +86,7 @@ memory
 -
 unit
 -
-yib
+yib2
 "
 ]
 ;

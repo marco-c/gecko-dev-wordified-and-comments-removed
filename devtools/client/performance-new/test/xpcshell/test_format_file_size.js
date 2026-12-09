@@ -118,7 +118,7 @@ memory
 -
 unit
 -
-b
+b2
 "
 }
 "
@@ -146,7 +146,7 @@ memory
 -
 unit
 -
-b
+b2
 "
 }
 "
@@ -174,7 +174,7 @@ memory
 -
 unit
 -
-b
+b2
 "
 }
 "
@@ -202,7 +202,7 @@ memory
 -
 unit
 -
-b
+b2
 "
 }
 "
@@ -260,7 +260,7 @@ memory
 -
 unit
 -
-kib
+kib2
 "
 }
 "
@@ -290,7 +290,7 @@ memory
 -
 unit
 -
-kib
+kib2
 "
 }
 "
@@ -320,7 +320,7 @@ memory
 -
 unit
 -
-kib
+kib2
 "
 }
 "
@@ -370,7 +370,7 @@ memory
 -
 unit
 -
-mib
+mib2
 "
 }
 "
@@ -398,7 +398,7 @@ memory
 -
 unit
 -
-mib
+mib2
 "
 }
 "
@@ -448,7 +448,7 @@ memory
 -
 unit
 -
-gib
+gib2
 "
 }
 "
@@ -519,7 +519,7 @@ memory
 -
 unit
 -
-mib
+mib2
 "
 }
 "
@@ -554,7 +554,7 @@ memory
 -
 unit
 -
-mib
+mib2
 "
 }
 "
