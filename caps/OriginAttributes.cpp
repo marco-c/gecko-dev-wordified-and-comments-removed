@@ -538,6 +538,16 @@ moz
 extension
 "
 )
+|
+|
+scheme
+.
+EqualsLiteral
+(
+"
+ai
+"
+)
 )
 {
 return
