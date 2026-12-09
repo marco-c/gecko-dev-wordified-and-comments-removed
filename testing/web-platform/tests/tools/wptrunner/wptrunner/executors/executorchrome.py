@@ -3217,6 +3217,19 @@ persistent_test_window
 =
 test_window
         
+protocol
+.
+cdp
+.
+execute_cdp_command
+(
+"
+Page
+.
+bringToFront
+"
+)
+        
 return
 test_window
     
