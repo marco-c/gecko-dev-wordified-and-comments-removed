@@ -564,6 +564,11 @@ local_streams
 const
 override
 {
+RTC_DCHECK_RUN_ON
+(
+network_thread_
+)
+;
 return
 local_streams_
 ;
