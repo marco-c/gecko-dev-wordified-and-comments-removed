@@ -408,10 +408,14 @@ payload_type
 -
 1
 ;
+std
+:
+:
+optional
+<
 uint32_t
+>
 ssrc
-=
-0
 ;
 std
 :
