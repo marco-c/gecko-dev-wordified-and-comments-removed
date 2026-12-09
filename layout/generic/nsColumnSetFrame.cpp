@@ -5687,9 +5687,6 @@ FinishAndStoreOverflow
 (
 &
 aDesiredSize
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 COLUMN_SET_LOG

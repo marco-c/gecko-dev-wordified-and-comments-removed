@@ -8702,9 +8702,6 @@ FinishAndStoreOverflow
 (
 &
 aMetrics
-aReflowInput
-.
-mStyleDisplay
 )
 ;
 ReflowChildren
