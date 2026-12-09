@@ -46,6 +46,10 @@ VALID_LICENSES
 [
     
 "
+0BSD
+"
+    
+"
 Apache
 -
 2
