@@ -41618,17 +41618,6 @@ temp
 )
 )
 ;
-assignSnapshot
-(
-lir
-ins
--
->
-bailoutKind
-(
-)
-)
-;
 add
 (
 lir

@@ -3420,7 +3420,7 @@ cx
 )
 ;
 }
-bool
+void
 preserveWrapper
 (
 JSObject
@@ -3484,16 +3484,12 @@ preservedWrappersCount_
 obj
 ;
 return
-true
 ;
 }
 preserveWrapperSlow
 (
 obj
 )
-;
-return
-true
 ;
 }
 bool
