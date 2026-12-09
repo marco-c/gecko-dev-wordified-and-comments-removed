@@ -30,6 +30,9 @@ addMatcher
 (
 callExpr
 (
+isTargetingWindows
+(
+)
 isFirstParty
 (
 )

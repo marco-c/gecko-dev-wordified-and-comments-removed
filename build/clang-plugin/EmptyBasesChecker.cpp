@@ -138,6 +138,9 @@ addMatcher
 (
 cxxRecordDecl
 (
+isTargetingWindows
+(
+)
 isDefinition
 (
 )
