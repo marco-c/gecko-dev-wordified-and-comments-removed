@@ -2333,9 +2333,11 @@ string
 &
 stream_id
 )
-=
-0
+{
+return
+nullptr
 ;
+}
 virtual
 std
 :
