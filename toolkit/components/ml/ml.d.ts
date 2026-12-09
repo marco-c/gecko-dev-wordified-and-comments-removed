@@ -1693,6 +1693,13 @@ number
 ;
 }
 ;
+finishReason
+?
+:
+string
+|
+null
+;
 }
 export
 type

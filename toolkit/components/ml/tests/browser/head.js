@@ -6022,6 +6022,11 @@ null
 holdResponses
 =
 false
+streamFinishReason
+=
+"
+stop
+"
 }
 =
 {
@@ -7393,9 +7398,7 @@ content
 }
 finish_reason
 :
-"
-stop
-"
+streamFinishReason
 }
 ]
 }
