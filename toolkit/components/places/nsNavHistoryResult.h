@@ -3206,8 +3206,14 @@ nullptr
 nsresult
 AppendRowAsChild
 (
-mozIStorageValueArray
-*
+mozilla
+:
+:
+places
+:
+:
+ResultRowReader
+&
 aRow
 int32_t
 &
