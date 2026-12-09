@@ -1861,8 +1861,6 @@ bool
 minimize_processing_for_unused_output
 bool
 enforce_48_khz_max_internal_processing_rate
-bool
-fallback_to_generic_downmixing_with_stereo_aec
 )
 :
 multi_channel_render_support
@@ -1885,10 +1883,6 @@ enforce_48_khz_max_internal_processing_rate
 (
 enforce_48_khz_max_internal_processing_rate
 )
-fallback_to_generic_downmixing_with_stereo_aec
-(
-fallback_to_generic_downmixing_with_stereo_aec
-)
 {
 }
 bool
@@ -1905,9 +1899,6 @@ minimize_processing_for_unused_output
 ;
 bool
 enforce_48_khz_max_internal_processing_rate
-;
-bool
-fallback_to_generic_downmixing_with_stereo_aec
 ;
 }
 constants_
