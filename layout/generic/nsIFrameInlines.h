@@ -339,6 +339,12 @@ NS_FRAME_OUT_OF_FLOW
 )
 &
 &
+(
+IsFloatingFirstLetterFrame
+(
+)
+|
+|
 StyleDisplay
 (
 )
@@ -347,6 +353,7 @@ StyleDisplay
 IsFloating
 (
 this
+)
 )
 ;
 }
