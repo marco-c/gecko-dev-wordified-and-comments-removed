@@ -1266,6 +1266,15 @@ key
 )
 const
 ;
+bool
+ModuleMapContainsRequestURL
+(
+ModuleLoadRequest
+*
+aRequest
+)
+const
+;
 nsresult
 GetFetchedModuleURLs
 (
