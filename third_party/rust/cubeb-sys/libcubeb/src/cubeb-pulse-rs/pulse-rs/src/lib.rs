@@ -172,7 +172,10 @@ use
 proplist
 :
 :
+{
+OwnedProplist
 Proplist
+}
 ;
 use
 std
@@ -201,7 +204,10 @@ use
 threaded_mainloop
 :
 :
+{
+MainloopLockGuard
 ThreadedMainloop
+}
 ;
 #
 [

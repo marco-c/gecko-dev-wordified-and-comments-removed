@@ -7,6 +7,9 @@ non_camel_case_types
 )
 ]
 use
+crate
+:
+:
 ffi
 ;
 use

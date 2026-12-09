@@ -1,4 +1,13 @@
 use
+crate
+:
+:
+stream
+:
+:
+cubeb_stream_params
+;
+use
 std
 :
 :
@@ -13,12 +22,6 @@ c_char
 c_int
 c_void
 }
-;
-use
-stream
-:
-:
-cubeb_stream_params
 ;
 pub
 enum
