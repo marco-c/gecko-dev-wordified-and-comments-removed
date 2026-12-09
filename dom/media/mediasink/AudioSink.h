@@ -164,6 +164,13 @@ mStreamName
 ;
 }
 ;
+static
+constexpr
+int64_t
+kMaxHeldGapFrames
+=
+16
+;
 AudioSink
 (
 AbstractThread
