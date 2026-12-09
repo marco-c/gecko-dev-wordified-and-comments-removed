@@ -2581,6 +2581,7 @@ path
 def
 commit
 (
+        
 self
 message
 author
@@ -2592,6 +2593,10 @@ None
 paths
 =
 None
+include_unstaged
+=
+False
+    
 )
 :
         
