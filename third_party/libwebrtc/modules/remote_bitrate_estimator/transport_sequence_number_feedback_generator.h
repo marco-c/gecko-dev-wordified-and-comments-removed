@@ -272,11 +272,10 @@ MaybeBuildFeedbackPacket
 bool
 include_timestamps
 int64_t
-begin_sequence_number_inclusive
+&
+begin_sequence_number
 int64_t
 end_sequence_number_exclusive
-bool
-is_periodic_update
 )
 RTC_EXCLUSIVE_LOCKS_REQUIRED
 (
