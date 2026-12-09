@@ -742,15 +742,6 @@ mDesc
 (
 partialDesc
 )
-mMutex
-(
-"
-SurfaceFactor
-:
-:
-mMutex
-"
-)
 {
 }
 SurfaceFactory

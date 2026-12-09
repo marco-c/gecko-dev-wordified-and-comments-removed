@@ -31,11 +31,8 @@ uint8_t
 Basic
 EGLImageShare
 EGLSurfaceANGLE
-DXGLInterop
 DXGLInterop2
 IOSurface
-GLXDrawable
-SharedGLTexture
 AndroidHardwareBuffer
 EGLSurfaceDMABUF
 }
