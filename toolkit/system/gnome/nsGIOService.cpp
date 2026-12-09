@@ -701,7 +701,7 @@ nsIHandlerApp
 {
 public
 :
-NS_DECL_ISUPPORTS
+NS_DECL_THREADSAFE_ISUPPORTS
 NS_DECL_NSIHANDLERAPP
 nsFlatpakHandlerApp
 (
@@ -1394,7 +1394,7 @@ nsIGIOMimeApp
 {
 public
 :
-NS_DECL_ISUPPORTS
+NS_DECL_THREADSAFE_ISUPPORTS
 NS_DECL_NSIHANDLERAPP
 NS_DECL_NSIGIOMIMEAPP
 explicit
@@ -3435,13 +3435,6 @@ GUniquePtr
 GError
 >
 error
-;
-nsAppShell
-:
-:
-DBusConnectionCheck
-(
-)
 ;
 RefPtr
 <
