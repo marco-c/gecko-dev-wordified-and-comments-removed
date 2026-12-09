@@ -7325,9 +7325,7 @@ preview
 backend
 :
 "
-llama
-.
-cpp
+onnx
 "
 modelId
 :
