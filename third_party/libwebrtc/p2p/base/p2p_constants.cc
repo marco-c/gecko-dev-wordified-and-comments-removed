@@ -115,16 +115,6 @@ data
 ;
 const
 char
-CN_OTHER
-[
-]
-=
-"
-main
-"
-;
-const
-char
 GROUP_TYPE_BUNDLE
 [
 ]
