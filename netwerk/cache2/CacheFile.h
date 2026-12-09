@@ -402,6 +402,14 @@ const
 char
 *
 aAltDataType
+const
+nsACString
+&
+aRemoteType
+const
+nsACString
+&
+aOrigin
 nsIAsyncOutputStream
 *
 *

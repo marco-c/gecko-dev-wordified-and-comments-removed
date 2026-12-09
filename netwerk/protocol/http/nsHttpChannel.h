@@ -2780,6 +2780,14 @@ bool
 startBuffering
 )
 ;
+bool
+AltDataProducerMatches
+(
+nsICacheEntry
+*
+aCacheEntry
+)
+;
 void
 SetOriginHeader
 (

@@ -6632,6 +6632,14 @@ nsACString
 type
 int64_t
 predictedSize
+const
+nsACString
+&
+remoteType
+const
+nsACString
+&
+origin
 nsIAsyncOutputStream
 *
 *
@@ -6784,6 +6792,8 @@ type
 get
 (
 )
+remoteType
+origin
 getter_AddRefs
 (
 stream
