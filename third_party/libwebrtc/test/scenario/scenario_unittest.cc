@@ -1038,15 +1038,6 @@ Seconds
 )
 ;
 }
-auto
-logs
-=
-storage
-.
-logs
-(
-)
-;
 EXPECT_GE
 (
 storage

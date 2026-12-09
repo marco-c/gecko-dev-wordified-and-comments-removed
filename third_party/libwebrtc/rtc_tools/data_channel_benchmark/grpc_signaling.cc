@@ -826,15 +826,6 @@ description
 )
 ;
 auto
-content
-=
-description
-.
-content
-(
-)
-;
-auto
 sdp
 =
 CreateSessionDescription

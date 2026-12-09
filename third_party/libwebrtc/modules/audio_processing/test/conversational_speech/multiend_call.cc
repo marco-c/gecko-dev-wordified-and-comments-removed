@@ -362,16 +362,7 @@ wavreader_abstract_factory_
 >
 Create
 (
-test
-:
-:
-JoinFilename
-(
-audiotracks_path_
-turn
-.
-audiotrack_file_name
-)
+audiotrack_file_path
 )
 ;
 if

@@ -1028,15 +1028,6 @@ hpf
 1
 )
 ;
-std
-:
-:
-vector
-<
-float
->
-y
-=
 ProcessOneFrameAsAudioBuffer
 (
 x_mono
@@ -1052,8 +1043,6 @@ Reset
 2
 )
 ;
-y
-=
 ProcessOneFrameAsAudioBuffer
 (
 x_stereo
@@ -1069,8 +1058,6 @@ Reset
 1
 )
 ;
-y
-=
 ProcessOneFrameAsAudioBuffer
 (
 x_mono
@@ -1085,8 +1072,6 @@ Reset
 (
 )
 ;
-y
-=
 ProcessOneFrameAsAudioBuffer
 (
 x_mono
@@ -1155,15 +1140,6 @@ hpf
 1
 )
 ;
-std
-:
-:
-vector
-<
-float
->
-y
-=
 ProcessOneFrameAsVector
 (
 x_mono
@@ -1179,8 +1155,6 @@ Reset
 2
 )
 ;
-y
-=
 ProcessOneFrameAsVector
 (
 x_stereo
@@ -1196,8 +1170,6 @@ Reset
 1
 )
 ;
-y
-=
 ProcessOneFrameAsVector
 (
 x_mono
@@ -1212,8 +1184,6 @@ Reset
 (
 )
 ;
-y
-=
 ProcessOneFrameAsVector
 (
 x_mono

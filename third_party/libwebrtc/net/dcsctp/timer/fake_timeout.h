@@ -26,11 +26,6 @@ utility
 >
 #
 include
-<
-vector
->
-#
-include
 "
 api
 /
@@ -501,15 +496,6 @@ now
 get_time_
 (
 )
-;
-std
-:
-:
-vector
-<
-TimeoutID
->
-expired_timers
 ;
 for
 (
