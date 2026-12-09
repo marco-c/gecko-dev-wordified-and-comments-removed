@@ -12544,6 +12544,8 @@ stub
 pcOffset
 (
 )
+*
+lock
 )
 ;
 break

@@ -3700,6 +3700,13 @@ prev
 ICCacheIRStub
 *
 stub
+const
+gc
+:
+:
+AutoMarkingLock
+&
+lock
 )
 {
 PreWriteBarrier
@@ -3890,6 +3897,7 @@ stub
 toCacheIRStub
 (
 )
+lock
 )
 ;
 stub

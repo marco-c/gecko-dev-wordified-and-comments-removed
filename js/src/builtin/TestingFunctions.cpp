@@ -61069,6 +61069,7 @@ stub
 pcOffset
 (
 )
+lock
 )
 ;
 }
