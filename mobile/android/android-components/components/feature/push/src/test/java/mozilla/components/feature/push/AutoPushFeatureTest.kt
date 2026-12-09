@@ -79,6 +79,14 @@ SharedPreferences
 import
 androidx
 .
+core
+.
+content
+.
+edit
+import
+androidx
+.
 lifecycle
 .
 Lifecycle
@@ -525,9 +533,7 @@ testContext
 )
 .
 edit
-(
-)
-.
+{
 putString
 (
 PREF_TOKEN
@@ -535,10 +541,7 @@ PREF_TOKEN
 token
 "
 )
-.
-apply
-(
-)
+}
 val
 feature
 =
