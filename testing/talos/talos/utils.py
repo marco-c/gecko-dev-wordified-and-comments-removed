@@ -23,6 +23,10 @@ urllib
 .
 parse
 from
+pathlib
+import
+Path
+from
 sys
 import
 stdout
@@ -48,11 +52,9 @@ LOG
 stdout
 here
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -62,6 +64,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 class
 Timer

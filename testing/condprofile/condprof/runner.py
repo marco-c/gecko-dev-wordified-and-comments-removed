@@ -200,20 +200,16 @@ str
 (
 Path
 (
-os
-.
-path
-.
-dirname
-(
 firefox
 )
+.
+parent
+/
 "
 firefox
 .
 app
 "
-)
 )
             
 extract_from_dmg

@@ -630,13 +630,14 @@ dmd
         
 bin_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 binary
+)
+.
+parent
 )
         
 if

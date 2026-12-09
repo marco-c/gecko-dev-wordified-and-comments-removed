@@ -2919,14 +2919,12 @@ wl_temp
     
 dirname
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
     
 if
 os
@@ -2935,29 +2933,25 @@ path
 .
 exists
 (
-Path
-(
 dirname
+/
 "
 xperf_allowlist
 .
 json
 "
-)
 )
 :
         
 allowlist_path
 =
-Path
-(
 dirname
+/
 "
 xperf_allowlist
 .
 json
 "
-)
     
 elif
 os
@@ -2966,13 +2960,11 @@ path
 .
 exists
 (
-Path
-(
 dirname
+/
 "
 xtalos
 "
-)
 )
 and
 os
@@ -2982,36 +2974,34 @@ path
 exists
 (
         
-Path
-(
 dirname
+/
 "
 xtalos
 "
+/
 "
 xperf_allowlist
 .
 json
 "
-)
     
 )
 :
         
 allowlist_path
 =
-Path
-(
 dirname
+/
 "
 xtalos
 "
+/
 "
 xperf_allowlist
 .
 json
 "
-)
     
 wl_temp
 =

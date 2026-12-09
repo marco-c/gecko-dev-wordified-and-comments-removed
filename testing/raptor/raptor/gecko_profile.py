@@ -34,11 +34,7 @@ import
 symbolicate_profile_file
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -49,6 +45,8 @@ realpath
 __file__
 )
 )
+.
+parent
 LOG
 =
 RaptorLogger

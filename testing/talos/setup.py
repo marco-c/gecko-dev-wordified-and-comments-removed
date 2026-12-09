@@ -14,11 +14,7 @@ try
     
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -29,6 +25,8 @@ abspath
 __file__
 )
 )
+.
+parent
     
 description
 =

@@ -251,13 +251,14 @@ os
 environ
 BROWSERTIME_ROOT
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 __file__
+)
+.
+parent
 )
 PILLOW_VERSION
 =
@@ -2091,16 +2092,17 @@ package_json
     
 node_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 node_path
 (
 command_context
 )
+)
+.
+parent
 )
     
 if
@@ -2373,16 +2375,17 @@ bin
     
 node_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 node_path
 (
 command_context
 )
+)
+.
+parent
 )
     
 path

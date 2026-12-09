@@ -43,11 +43,7 @@ import
 source_path_mapping_args
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -58,6 +54,8 @@ realpath
 __file__
 )
 )
+.
+parent
 LOG
 =
 RaptorLogger
@@ -1429,14 +1427,12 @@ f
                 
 results_dir
 =
-os
-.
-path
-.
-dirname
+Path
 (
 results_json
 )
+.
+parent
                 
 for
 entry

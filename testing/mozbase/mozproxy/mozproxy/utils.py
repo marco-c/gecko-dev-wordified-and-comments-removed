@@ -1524,14 +1524,12 @@ False
 extract_archive
 (
 local_dest
-os
-.
-path
-.
-dirname
+Path
 (
 local_dest
 )
+.
+parent
 typ
 )
     

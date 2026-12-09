@@ -43,11 +43,9 @@ as
 Conditions
 HERE
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -57,6 +55,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 ANDROID_BROWSERS
 =

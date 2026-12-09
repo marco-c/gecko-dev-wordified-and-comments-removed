@@ -31,14 +31,12 @@ import
 firefox_binary
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 if
 os
 .
@@ -702,34 +700,32 @@ topobjdir
             
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 new_record
 .
 zip
 "
 )
-)
             
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 new_record2
 .
 zip
 "
-)
 )
         
 ]
@@ -914,18 +910,17 @@ topobjdir
             
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 record
 .
 zip
 "
-)
 )
         
 ]
@@ -1036,18 +1031,17 @@ finally
         
 record_file
 =
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 record
 .
 zip
 "
-)
         
 if
 os
@@ -1142,12 +1136,12 @@ topobjdir
             
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -1159,7 +1153,6 @@ amazon
 .
 zip
 "
-)
 )
         
 ]
@@ -1303,12 +1296,12 @@ local
             
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 mitm5
 -
@@ -1320,7 +1313,6 @@ amazon
 .
 zip
 "
-)
 )
         
 ]

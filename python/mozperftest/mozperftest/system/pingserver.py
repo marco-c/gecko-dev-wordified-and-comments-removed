@@ -1,8 +1,6 @@
 import
 json
 import
-os
-import
 socketserver
 import
 threading
@@ -40,14 +38,12 @@ proxy
 )
 HERE
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 class
 PingServer
 (
