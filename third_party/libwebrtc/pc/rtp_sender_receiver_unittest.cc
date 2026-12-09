@@ -1404,8 +1404,6 @@ video_bitrate_allocator_factory_
 get
 (
 )
-nullptr
-nullptr
 )
 ;
 voice_media_receive_channel_
