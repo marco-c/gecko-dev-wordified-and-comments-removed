@@ -4751,11 +4751,6 @@ optional
 uint16_t
 >
 rtx_osn
-=
-std
-:
-:
-nullopt
 ;
 if
 (
@@ -4950,11 +4945,6 @@ optional
 uint16_t
 >
 rtx_osn
-=
-std
-:
-:
-nullopt
 ;
 if
 (

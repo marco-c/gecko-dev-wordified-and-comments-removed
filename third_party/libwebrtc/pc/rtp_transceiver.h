@@ -2139,11 +2139,6 @@ RTC_GUARDED_BY
 (
 thread_
 )
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -2172,11 +2167,6 @@ RTC_GUARDED_BY
 (
 thread_
 )
-=
-std
-:
-:
-nullopt
 ;
 std
 :

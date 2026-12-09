@@ -892,11 +892,6 @@ optional
 UnwrappedTSN
 >
 fast_recovery_exit_tsn_
-=
-std
-:
-:
-nullopt
 ;
 SendQueue
 &

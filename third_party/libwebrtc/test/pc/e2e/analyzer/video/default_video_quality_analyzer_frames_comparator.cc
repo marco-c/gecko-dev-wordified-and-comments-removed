@@ -2675,11 +2675,6 @@ optional
 FrameComparison
 >
 comparison
-=
-std
-:
-:
-nullopt
 ;
 bool
 more_new_comparisons_expected

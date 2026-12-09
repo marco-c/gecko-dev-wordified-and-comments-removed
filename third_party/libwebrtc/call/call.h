@@ -298,11 +298,6 @@ optional
 int64_t
 >
 ccfb_messages_sent
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -312,11 +307,6 @@ optional
 int64_t
 >
 ccfb_messages_received
-=
-std
-:
-:
-nullopt
 ;
 flat_map
 <

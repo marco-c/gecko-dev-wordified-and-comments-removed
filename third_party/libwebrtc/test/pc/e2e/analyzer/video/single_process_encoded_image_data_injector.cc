@@ -597,11 +597,6 @@ optional
 uint16_t
 >
 id
-=
-std
-:
-:
-nullopt
 ;
 bool
 discard

@@ -368,11 +368,6 @@ libgav1
 ObuSequenceHeader
 >
 sequence_header_
-=
-std
-:
-:
-nullopt
 ;
 }
 ;

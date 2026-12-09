@@ -183,11 +183,6 @@ optional
 VideoFrame
 >
 last_frame_
-=
-std
-:
-:
-nullopt
 ;
 }
 ;

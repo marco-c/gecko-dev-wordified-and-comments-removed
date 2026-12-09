@@ -337,11 +337,6 @@ optional
 int
 >
 last_seen_qp_limit
-=
-std
-:
-:
-nullopt
 ;
 for
 (

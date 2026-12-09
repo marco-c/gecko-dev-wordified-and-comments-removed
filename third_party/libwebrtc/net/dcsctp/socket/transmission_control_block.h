@@ -985,11 +985,6 @@ optional
 CookieEchoChunk
 >
 cookie_echo_chunk_
-=
-std
-:
-:
-nullopt
 ;
 }
 ;

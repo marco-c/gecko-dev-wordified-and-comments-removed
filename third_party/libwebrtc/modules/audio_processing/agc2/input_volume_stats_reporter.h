@@ -283,11 +283,6 @@ optional
 int
 >
 previous_input_volume_
-=
-std
-:
-:
-nullopt
 ;
 }
 ;

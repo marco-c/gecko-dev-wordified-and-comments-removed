@@ -164,11 +164,6 @@ optional
 DurationMs
 >
 lifetime
-=
-std
-:
-:
-nullopt
 ;
 std
 :
@@ -178,11 +173,6 @@ optional
 size_t
 >
 max_retransmissions
-=
-std
-:
-:
-nullopt
 ;
 LifecycleId
 lifecycle_id

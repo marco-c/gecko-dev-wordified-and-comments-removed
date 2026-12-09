@@ -10862,11 +10862,6 @@ optional
 Timestamp
 >
 prev_frame_rendered_time
-=
-std
-:
-:
-nullopt
 ;
 for
 (
