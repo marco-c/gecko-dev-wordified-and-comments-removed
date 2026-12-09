@@ -711,6 +711,19 @@ RTC_DCHECK_RUN_ON
 api_checker_
 )
 ;
+{
+MutexLock
+lock
+(
+&
+session_
+-
+>
+nodes_lock
+(
+)
+)
+;
 auto
 node
 =
@@ -792,6 +805,7 @@ id
 (
 )
 ;
+}
 const
 int
 len
