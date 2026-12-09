@@ -13980,18 +13980,6 @@ SetBuildingRect
 visible
 )
 ;
-const
-nsStyleDisplay
-*
-disp
-=
-mFrame
--
->
-StyleDisplay
-(
-)
-;
 if
 (
 mFrame
@@ -13999,7 +13987,6 @@ mFrame
 >
 BackfaceIsHidden
 (
-disp
 )
 )
 {
