@@ -12,7 +12,7 @@ cstdint
 #
 include
 "
-frontend
+ds
 /
 TypedIndex
 .
@@ -28,9 +28,6 @@ class
 ScopeIndex
 :
 public
-frontend
-:
-:
 TypedIndex
 <
 Scope
@@ -39,9 +36,6 @@ Scope
 using
 Base
 =
-frontend
-:
-:
 TypedIndex
 <
 Scope
