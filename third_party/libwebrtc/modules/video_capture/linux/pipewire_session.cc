@@ -3157,6 +3157,10 @@ portal
 .
 "
 ;
+connection_lost_
+=
+true
+;
 Finish
 (
 VideoCaptureOptions

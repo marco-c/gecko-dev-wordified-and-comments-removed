@@ -73,6 +73,13 @@ captureTime
 =
 0
 ;
+virtual
+void
+OnCaptureError
+(
+)
+{
+}
 }
 ;
 }

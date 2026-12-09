@@ -290,6 +290,15 @@ RTC_GUARDED_BY
 api_lock_
 )
 ;
+bool
+stream_end_reported_
+RTC_GUARDED_BY
+(
+api_lock_
+)
+=
+false
+;
 int
 node_id_
 RTC_GUARDED_BY

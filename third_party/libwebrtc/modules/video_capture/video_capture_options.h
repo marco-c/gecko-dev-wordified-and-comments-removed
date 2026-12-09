@@ -250,6 +250,12 @@ pipewire_session
 (
 )
 ;
+bool
+pipewire_connection_lost
+(
+)
+const
+;
 #
 endif
 private

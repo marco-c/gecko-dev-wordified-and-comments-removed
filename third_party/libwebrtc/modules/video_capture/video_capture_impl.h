@@ -424,6 +424,15 @@ RTC_GUARDED_BY
 api_checker_
 )
 ;
+void
+ReportCaptureError
+(
+)
+RTC_EXCLUSIVE_LOCKS_REQUIRED
+(
+api_lock_
+)
+;
 private
 :
 void
