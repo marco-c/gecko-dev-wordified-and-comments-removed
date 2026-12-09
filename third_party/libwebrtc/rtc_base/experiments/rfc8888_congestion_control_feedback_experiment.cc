@@ -29,13 +29,6 @@ defined
 (
 WEBRTC_CHROMIUM_BUILD
 )
-&
-&
-!
-defined
-(
-WEBRTC_ANDROID
-)
 #
 define
 RTC_RFC8888_ENABLED_BY_DEFAULT
