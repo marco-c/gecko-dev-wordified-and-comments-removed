@@ -32,7 +32,7 @@ const
 uint64_t
 poly
 =
-0xC96C5795D7870F42
+0xC96C5795D7870F42ULL
 ;
 uint32_t
 i
