@@ -3827,6 +3827,17 @@ signaling_thread
 )
 )
 ;
+bool
+legacy_stats_requested_
+RTC_GUARDED_BY
+(
+signaling_thread
+(
+)
+)
+=
+false
+;
 RTCStatsCollector
 stats_collector_
 RTC_GUARDED_BY

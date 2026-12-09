@@ -8210,6 +8210,10 @@ RTC_LOG_THREAD_BLOCK_COUNT
 (
 )
 ;
+legacy_stats_requested_
+=
+true
+;
 legacy_stats_
 -
 >
@@ -8220,7 +8224,7 @@ level
 ;
 RTC_DCHECK_BLOCK_COUNT_NO_MORE_THAN
 (
-4
+3
 )
 ;
 if
@@ -11710,6 +11714,11 @@ OnClose
 )
 ;
 }
+if
+(
+legacy_stats_requested_
+)
+{
 legacy_stats_
 -
 >
@@ -11718,6 +11727,7 @@ UpdateStats
 kStatsOutputLevelStandard
 )
 ;
+}
 ice_connection_state_
 =
 PeerConnectionInterface
