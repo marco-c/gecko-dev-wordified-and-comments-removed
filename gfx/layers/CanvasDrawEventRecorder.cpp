@@ -759,11 +759,7 @@ RecordedCheckpoint
 )
 )
 ;
-ClearProcessedExternalSurfaces
-(
-)
-;
-ClearProcessedExternalImages
+ClearProcessedExternalResources
 (
 )
 ;
@@ -1518,11 +1514,7 @@ pop
 )
 ;
 }
-ClearProcessedExternalSurfaces
-(
-)
-;
-ClearProcessedExternalImages
+ClearProcessedExternalResources
 (
 )
 ;
@@ -2492,7 +2484,7 @@ void
 CanvasDrawEventRecorder
 :
 :
-ClearProcessedExternalSurfaces
+ClearProcessedExternalResources
 (
 )
 {
@@ -2503,6 +2495,10 @@ mHeader
 -
 >
 processedCount
+)
+;
+ClearProcessedExternalImages
+(
 )
 ;
 }

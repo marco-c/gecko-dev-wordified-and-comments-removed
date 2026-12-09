@@ -476,12 +476,7 @@ DropFreeBuffers
 )
 ;
 void
-ClearProcessedExternalSurfaces
-(
-)
-;
-void
-ClearProcessedExternalImages
+ClearProcessedExternalResources
 (
 )
 ;
@@ -534,6 +529,11 @@ WriteInternalEvent
 (
 EventType
 aEventType
+)
+;
+void
+ClearProcessedExternalImages
+(
 )
 ;
 void
