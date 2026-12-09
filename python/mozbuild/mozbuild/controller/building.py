@@ -9805,6 +9805,9 @@ topobjdir
 not_indexed
 =
 True
+exclude_from_backup
+=
+True
 )
         
 with
@@ -12603,6 +12606,9 @@ self
 .
 topobjdir
 not_indexed
+=
+True
+exclude_from_backup
 =
 True
 )
