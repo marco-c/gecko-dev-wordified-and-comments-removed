@@ -309,13 +309,13 @@ mIsEncrypted
 ;
 }
 bool
-IsExtensionOrigin
+IsNonEvictableOrigin
 (
 )
 const
 {
 return
-mIsExtension
+mIsNonEvictable
 ;
 }
 bool
@@ -730,7 +730,7 @@ mPersisted
 ;
 const
 bool
-mIsExtension
+mIsNonEvictable
 ;
 bool
 mDirectoryExists
