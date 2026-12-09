@@ -2194,20 +2194,6 @@ None
         
 if
 name
-and
-config
-.
-params
-[
-"
-repository_type
-"
-]
-=
-=
-"
-git
-"
 :
             
 patterns
