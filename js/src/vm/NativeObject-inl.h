@@ -3223,6 +3223,9 @@ getObjectClass
 )
 )
 ;
+#
+ifndef
+JS_GC_CONCURRENT_MARKING
 MOZ_ASSERT
 (
 oldCapacity
@@ -3231,6 +3234,8 @@ oldCapacity
 newCapacity
 )
 ;
+#
+endif
 if
 (
 oldCapacity
