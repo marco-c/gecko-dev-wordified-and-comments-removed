@@ -230,6 +230,14 @@ nsMenuX
 sSimulatedOpeningLevel
 >
 0
+|
+|
+nsMenuX
+:
+:
+sRebindingLevel
+>
+0
 ;
 if
 (
