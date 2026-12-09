@@ -7380,6 +7380,15 @@ if
 IsSeeking
 (
 )
+|
+|
+mPlayState
+!
+=
+MediaDecoder
+:
+:
+PLAY_STATE_PLAYING
 )
 {
 return
