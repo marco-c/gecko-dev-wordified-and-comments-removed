@@ -2913,7 +2913,7 @@ class
 VideoStreamEncoderUnderTest
 :
 public
-VideoStreamEncoderOwner
+VideoStreamEncoder
 {
 public
 :
@@ -2964,7 +2964,7 @@ SendStatisticsProxy
 stats_proxy
 VideoStreamEncoderSettings
 settings
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -2977,7 +2977,7 @@ encoder_switch_request_callback
 nullptr
 )
 :
-VideoStreamEncoderOwner
+VideoStreamEncoder
 (
 env
 num_cores
@@ -4349,15 +4349,15 @@ class
 AdaptedVideoStreamEncoder
 :
 public
-VideoStreamEncoderOwner
+VideoStreamEncoder
 {
 public
 :
 using
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
-VideoStreamEncoderOwner
+VideoStreamEncoder
 ;
 ~
 AdaptedVideoStreamEncoder
@@ -4542,7 +4542,7 @@ move
 (
 encoder_queue
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -5433,13 +5433,13 @@ ConfigureEncoder
 (
 VideoEncoderConfig
 video_encoder_config
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
 allocation_callback_type
 =
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -5738,13 +5738,13 @@ int
 max_frame_rate
 =
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
 allocation_callback_type
 =
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -8539,7 +8539,7 @@ class
 TestSink
 :
 public
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 EncoderSink
@@ -11918,7 +11918,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -19321,7 +19321,7 @@ AV1
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -30175,7 +30175,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -33354,7 +33354,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -33775,7 +33775,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -34048,7 +34048,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -34281,7 +34281,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -34611,7 +34611,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -34863,7 +34863,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -35165,7 +35165,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -35497,7 +35497,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -35835,7 +35835,7 @@ move
 (
 video_encoder_config
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -35989,7 +35989,7 @@ H264
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36156,7 +36156,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36353,7 +36353,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36572,7 +36572,7 @@ kNumTemporalLayers
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36711,7 +36711,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36838,7 +36838,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -36860,7 +36860,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -38872,7 +38872,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -39116,7 +39116,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -42868,7 +42868,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -48353,7 +48353,7 @@ FAKE
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -52309,7 +52309,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -53070,7 +53070,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -53448,7 +53448,7 @@ video_encoder_config_
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -55942,7 +55942,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57251,7 +57251,7 @@ VP9
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57344,7 +57344,7 @@ VP9
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57422,7 +57422,7 @@ VP9
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57536,7 +57536,7 @@ VP9
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57655,7 +57655,7 @@ VP9
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57753,7 +57753,7 @@ AV1
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57851,7 +57851,7 @@ AV1
 1
 true
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -57946,7 +57946,7 @@ VP8
 1
 false
 kDefaultFramerate
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -59090,7 +59090,7 @@ config
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -60535,7 +60535,7 @@ video_encoder_config
 Copy
 (
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
@@ -63535,11 +63535,11 @@ std
 :
 unique_ptr
 <
-VideoStreamEncoderOwner
+VideoStreamEncoder
 >
 encoder
 =
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 Create
@@ -63581,7 +63581,7 @@ move
 (
 encoder_queue
 )
-VideoStreamEncoderOwner
+VideoStreamEncoder
 :
 :
 BitrateAllocationCallbackType
