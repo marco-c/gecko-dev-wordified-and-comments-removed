@@ -183,7 +183,7 @@ source
 .
 firefox
 .
-com
+dev
 /
 "
 Command
