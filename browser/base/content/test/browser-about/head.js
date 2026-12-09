@@ -1706,7 +1706,7 @@ let
 browser
 tab
 ;
-const
+let
 url
 =
 about
@@ -1718,6 +1718,15 @@ e
 {
 errorType
 }
+;
+if
+(
+hostAndPort
+)
+{
+url
++
+=
 &
 u
 =
@@ -1737,6 +1746,7 @@ hostAndPort
 %
 2F
 ;
+}
 await
 BrowserTestUtils
 .
