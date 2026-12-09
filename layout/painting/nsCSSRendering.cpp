@@ -7596,18 +7596,6 @@ bool
 aMaybeHasBorderRadius
 )
 {
-const
-nsStyleDisplay
-*
-styleDisplay
-=
-aFrame
--
->
-StyleDisplay
-(
-)
-;
 nsITheme
 :
 :
@@ -7621,7 +7609,6 @@ aFrame
 >
 IsThemed
 (
-styleDisplay
 &
 transparency
 )

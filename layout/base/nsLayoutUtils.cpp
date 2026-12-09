@@ -24271,7 +24271,6 @@ aFrame
 >
 IsThemed
 (
-disp
 )
 )
 {
@@ -42550,7 +42549,6 @@ aFrame
 >
 IsThemed
 (
-styleDisplay
 &
 transparency
 )

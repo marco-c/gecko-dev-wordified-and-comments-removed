@@ -20697,7 +20697,6 @@ StyleFrame
 >
 IsThemed
 (
-disp
 &
 mThemeTransparency
 )
