@@ -4471,7 +4471,7 @@ GetPositionIgnoringScrolling
 const
 ;
 nsPoint
-GetPositionIgnoringScrollingAndSticky
+GetPositionIgnoringScrollingAndScrollAffecting
 (
 )
 const
@@ -9066,7 +9066,7 @@ aOther
 const
 ;
 nsPoint
-GetOffsetToIgnoringScrollingAndSticky
+GetOffsetToIgnoringScrollingAndScrollAffecting
 (
 const
 nsIFrame
