@@ -139,17 +139,6 @@ OnSetCurrent
 (
 )
 ;
-GPUVideoTextureData
-*
-AsGPUVideoTextureData
-(
-)
-override
-{
-return
-this
-;
-}
 protected
 :
 RefPtr
