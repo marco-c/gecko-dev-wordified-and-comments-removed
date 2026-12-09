@@ -1111,8 +1111,11 @@ flushBufferIfDue
 (
 )
 {
-flushBuffer
+m_buffer
+.
+flushPool
 (
+0
 )
 ;
 }
