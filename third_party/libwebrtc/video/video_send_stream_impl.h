@@ -483,12 +483,6 @@ PacingConfig
 ;
 FieldTrialParameter
 <
-double
->
-pacing_factor
-;
-FieldTrialParameter
-<
 TimeDelta
 >
 max_pacing_delay
