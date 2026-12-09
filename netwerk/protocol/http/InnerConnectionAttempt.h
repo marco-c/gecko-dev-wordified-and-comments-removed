@@ -338,6 +338,15 @@ RealTransaction
 )
 const
 ;
+static
+bool
+NeedsExtendedCONNECT
+(
+nsHttpTransaction
+*
+aTrans
+)
+;
 void
 OnEstablisherDone
 (

@@ -8531,15 +8531,6 @@ UsingConnect
 aTrans
 -
 >
-IsWebsocketUpgrade
-(
-)
-&
-&
-!
-aTrans
--
->
 IsForWebTransport
 (
 )
