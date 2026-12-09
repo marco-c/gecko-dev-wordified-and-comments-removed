@@ -602,12 +602,6 @@ nullptr
 }
 virtual
 void
-Destroy
-(
-)
-;
-virtual
-void
 SetIsSoftwareDecodedVideo
 (
 )
