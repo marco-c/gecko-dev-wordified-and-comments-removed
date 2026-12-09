@@ -9,6 +9,15 @@ include
 "
 mozilla
 /
+WeakPtr
+.
+h
+"
+#
+include
+"
+mozilla
+/
 ipc
 /
 ProtocolUtils
@@ -52,6 +61,8 @@ final
 :
 public
 PAPZChild
+public
+SupportsWeakPtr
 {
 public
 :
