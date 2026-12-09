@@ -4010,10 +4010,7 @@ TransactionInvalidations
 >
 mTransactions
 ;
-mozilla
-:
-:
-UniquePtr
+RefPtr
 <
 gfxTextPerfMetrics
 >

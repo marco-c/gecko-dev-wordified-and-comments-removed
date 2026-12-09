@@ -4966,8 +4966,10 @@ mCurrGeneration
 =
 0
 ;
+RefPtr
+<
 gfxTextPerfMetrics
-*
+>
 mTextPerf
 ;
 FontFamily
