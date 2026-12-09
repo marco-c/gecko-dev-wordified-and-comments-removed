@@ -245,7 +245,8 @@ js
 ;
 var
 {
-L10N
+l10n
+MEMORY_FTL_RESOURCES
 }
 =
 require
@@ -261,7 +262,7 @@ client
 /
 memory
 /
-utils
+l10n
 .
 js
 "
@@ -297,6 +298,7 @@ EXPECTED_DTU_ASSERT_FAILURE_COUNT
 ;
 add_setup
 (
+async
 function
 (
 )
@@ -363,6 +365,14 @@ requestedLocales
 requestedLocales
 ;
 }
+)
+;
+await
+l10n
+.
+init
+(
+MEMORY_FTL_RESOURCES
 )
 ;
 }

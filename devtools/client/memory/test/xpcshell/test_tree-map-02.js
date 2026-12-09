@@ -206,9 +206,10 @@ fillTextValues
 ]
 [
 "
-1KiB
+1
+KiB
 100
-count
+items
 "
 141
 .
