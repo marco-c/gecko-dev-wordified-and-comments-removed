@@ -887,11 +887,18 @@ if
 instr
 .
 opname
-=
-=
+in
+(
+                
 "
 LOAD_FAST_LOAD_FAST
 "
+                
+"
+LOAD_FAST_BORROW_LOAD_FAST_BORROW
+"
+            
+)
 :
                 
 for
@@ -923,6 +930,9 @@ in
 (
 "
 LOAD_FAST
+"
+"
+LOAD_FAST_BORROW
 "
 "
 LOAD_CLOSURE
