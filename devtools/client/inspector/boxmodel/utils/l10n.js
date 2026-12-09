@@ -44,7 +44,10 @@ exports
 {
 getStr
 :
+(
 id
+args
+)
 =
 >
 L10N
@@ -52,6 +55,7 @@ L10N
 formatValueSync
 (
 id
+args
 )
 }
 ;
