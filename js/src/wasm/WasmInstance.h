@@ -2648,6 +2648,8 @@ funcRef
 void
 *
 baseFrameStub
+uint32_t
+paramsAreaBytes
 )
 ;
 static

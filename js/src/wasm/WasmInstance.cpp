@@ -10037,6 +10037,8 @@ funcRef
 void
 *
 baseFrameStub
+uint32_t
+paramsAreaBytes
 )
 {
 MOZ_ASSERT
@@ -10130,6 +10132,7 @@ create
 (
 cx
 target
+paramsAreaBytes
 baseFrameStub
 &
 creatorCode
