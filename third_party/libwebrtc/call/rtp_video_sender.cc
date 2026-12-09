@@ -3664,6 +3664,12 @@ CodecSpecificInfo
 codec_specific_info
 )
 {
+RTC_DCHECK_RUN_ON
+(
+&
+transport_checker_
+)
+;
 fec_controller_
 -
 >
