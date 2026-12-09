@@ -221,6 +221,11 @@ DeviceInfo
 >
 mDeviceInfo
 ;
+bool
+mUseFakeCamera
+=
+false
+;
 MediaEventProducer
 <
 void

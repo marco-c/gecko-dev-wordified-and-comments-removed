@@ -205,11 +205,6 @@ UpdateCameraAvailability
 (
 )
 ;
-void
-Invalidate
-(
-)
-;
 protected
 :
 ~
@@ -252,12 +247,6 @@ HasCameraDevicePromise
 HasCameraDevice
 (
 )
-;
-Maybe
-<
-bool
->
-mUseFakeCamera
 ;
 std
 :
