@@ -123,6 +123,9 @@ class
 AndroidHardwareBuffer
 ;
 class
+AndroidImageReader
+;
+class
 AndroidSurfaceTextureData
 :
 public
@@ -657,6 +660,13 @@ mSize
 const
 bool
 mHasAlpha
+;
+const
+RefPtr
+<
+AndroidImageReader
+>
+mImageReader
 ;
 }
 ;
