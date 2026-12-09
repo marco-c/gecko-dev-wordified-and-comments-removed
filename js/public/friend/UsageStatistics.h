@@ -487,6 +487,13 @@ _
 SUPER_CALL_IN_NESTED_CLASS_HERITAGE
 SuperCallInNestedClassHeritage
 )
+\
+_
+(
+SUPER_CALL_IN_EVAL_IN_NESTED_CLASS_COMPUTED_KEY
+\
+SuperCallInEvalInNestedClassComputedKey
+)
 #
 define
 ENUM_DEF

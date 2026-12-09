@@ -2664,6 +2664,11 @@ inWith
 false
 ;
 bool
+superCallInNestedClassBody
+=
+false
+;
+bool
 enclosingScopeIsArrow
 =
 false
