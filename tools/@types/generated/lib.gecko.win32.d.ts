@@ -743,6 +743,10 @@ nsIWindowsAlertsService
 extends
 nsIAlertsService
 {
+deliveringWhileClosed
+:
+boolean
+;
 handleWindowsTag
 (
 aWindowsTag
