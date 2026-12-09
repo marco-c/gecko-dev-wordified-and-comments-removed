@@ -890,7 +890,7 @@ else
 mDurationNearDesired
 +
 =
-mTargetClock
+targetDuration
 ;
 }
 ;
