@@ -947,13 +947,6 @@ aAddr
 )
 ;
 void
-SetupTimer
-(
-uint64_t
-aTimeoutUs
-)
-;
-void
 EnterSucceeded
 (
 )
@@ -1109,12 +1102,6 @@ bool
 mRetryWithoutTRR
 =
 false
-;
-nsCOMPtr
-<
-nsITimer
->
-mTimer
 ;
 WeakPtr
 <

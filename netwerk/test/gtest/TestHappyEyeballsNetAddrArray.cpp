@@ -280,6 +280,7 @@ ResolutionMode
 :
 :
 ByIp
+0
 )
 NS_OK
 )

@@ -106,6 +106,10 @@ ResolutionMode
 :
 :
 ByIp
+uint32_t
+aConnectionAttemptDelayMs
+=
+0
 )
 ;
 void

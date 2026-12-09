@@ -371,6 +371,9 @@ HttpVersions
 resolution
 :
 ResolutionMode
+connection_attempt_delay_ms_override
+:
+u32
 )
 -
 >
@@ -664,6 +667,16 @@ cmp
 max
 (
 10
+if
+connection_attempt_delay_ms_override
+!
+=
+0
+{
+connection_attempt_delay_ms_override
+}
+else
+{
 static_prefs
 :
 :
@@ -678,6 +691,7 @@ http
 happy_eyeballs_connection_attempt_delay
 "
 )
+}
 )
 ;
 let

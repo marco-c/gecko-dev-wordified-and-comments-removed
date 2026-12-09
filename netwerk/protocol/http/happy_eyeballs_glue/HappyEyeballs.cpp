@@ -52,6 +52,8 @@ happy_eyeballs
 :
 ResolutionMode
 aResolution
+uint32_t
+aConnectionAttemptDelayMs
 )
 {
 return
@@ -74,6 +76,7 @@ aAltSvc
 aPref
 aHttpVersions
 aResolution
+aConnectionAttemptDelayMs
 )
 ;
 }
