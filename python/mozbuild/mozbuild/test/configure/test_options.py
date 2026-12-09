@@ -2926,12 +2926,15 @@ a
 )
 :
             
+self
+.
+assertEqual
+(
 val
-=
-=
 "
 foo
 "
+)
         
 empty_positive
 =
