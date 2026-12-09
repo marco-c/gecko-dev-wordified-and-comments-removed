@@ -38,7 +38,7 @@ c_void
 sync
 :
 :
-OnceLock
+LazyLock
 }
 ;
 use
@@ -529,7 +529,7 @@ FREEBLVectorStr
 static
 FREEBL
 :
-OnceLock
+LazyLock
 <
 Res
 <
@@ -537,11 +537,12 @@ FreeblFns
 >
 >
 =
-OnceLock
+LazyLock
 :
 :
 new
 (
+load_freebl_fns
 )
 ;
 fn
@@ -559,11 +560,6 @@ FreeblFns
 >
 {
 FREEBL
-.
-get_or_init
-(
-load_freebl_fns
-)
 .
 as_ref
 (

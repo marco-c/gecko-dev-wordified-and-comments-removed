@@ -441,7 +441,6 @@ group
 .
 bench_function
 (
-&
 format
 !
 (
@@ -530,7 +529,7 @@ Duration
 :
 from_secs
 (
-5
+1
 )
 )
 .

@@ -442,7 +442,7 @@ SECItem
 {
 unsafe
 {
-SECITEM_FreeItem
+SECITEM_ZfreeItem
 (
 item
 PRBool
@@ -858,7 +858,7 @@ self
 {
 unsafe
 {
-SECITEM_FreeItem
+SECITEM_ZfreeItem
 (
 &
 raw

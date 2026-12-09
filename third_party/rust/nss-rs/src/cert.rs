@@ -1237,6 +1237,13 @@ output_len
 )
 }
 ;
+output_slice
+.
+fill
+(
+0
+)
+;
 let
 Ok
 (

@@ -323,6 +323,17 @@ u8
 #
 [
 deprecated
+(
+since
+=
+"
+0
+.
+14
+.
+0
+"
+note
 =
 "
 use
@@ -331,6 +342,7 @@ der
 :
 object_id
 "
+)
 ]
 pub
 fn

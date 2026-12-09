@@ -398,6 +398,18 @@ Option
 EventData
 >
 {
+if
+self
+.
+inner
+.
+is_none
+(
+)
+{
+return
+;
+}
 self
 .
 add_event_with_stream
@@ -559,7 +571,7 @@ e
 =
 >
 {
-log
+tracing
 :
 :
 error
@@ -680,7 +692,7 @@ finish_log
 (
 )
 {
-log
+tracing
 :
 :
 error

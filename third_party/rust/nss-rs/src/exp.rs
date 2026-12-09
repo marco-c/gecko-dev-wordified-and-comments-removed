@@ -420,6 +420,12 @@ mod
 test
 {
 use
+test_fixture
+:
+:
+fixture_init
+;
+use
 crate
 :
 :
@@ -477,6 +483,10 @@ nonexistent_fn
 (
 )
 {
+fixture_init
+(
+)
+;
 assert_eq
 !
 (
