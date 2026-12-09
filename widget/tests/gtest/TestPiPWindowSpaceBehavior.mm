@@ -180,6 +180,13 @@ nullptr
 native
 )
 ;
+window
+-
+>
+SetFloatsOverFullscreenApplications
+(
+)
+;
 EXPECT_TRUE
 (
 [

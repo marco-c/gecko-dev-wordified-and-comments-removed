@@ -2955,6 +2955,13 @@ aShouldPreventAppSwitching
 )
 {
 }
+virtual
+void
+SetFloatsOverFullscreenApplications
+(
+)
+{
+}
 enum
 WindowAnimationType
 {
