@@ -253,7 +253,7 @@ ffi_type
 t
 )
 {
-int
+size_t
 sz
 =
 t
@@ -270,6 +270,9 @@ sz
 )
 return
 -
+(
+int
+)
 sz
 ;
 else
@@ -1144,7 +1147,7 @@ ptr
 >
 type
 ;
-int
+size_t
 size
 =
 (

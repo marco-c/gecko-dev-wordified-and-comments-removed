@@ -1557,7 +1557,7 @@ arg_types
 i
 ]
 ;
-int
+size_t
 size
 =
 at
@@ -2895,6 +2895,19 @@ return
 FFI_OK
 ;
 }
+#
+ifdef
+PA_LINUX
+extern
+void
+ffi_closure_pa32
+(
+void
+)
+FFI_HIDDEN
+;
+#
+else
 extern
 void
 ffi_closure_pa32
@@ -2902,6 +2915,8 @@ ffi_closure_pa32
 void
 )
 ;
+#
+endif
 ffi_status
 ffi_prep_closure_loc
 (

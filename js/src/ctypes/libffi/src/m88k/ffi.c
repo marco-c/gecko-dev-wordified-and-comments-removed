@@ -426,7 +426,12 @@ char
 FFI_ALIGN
 (
 stackp
-a
+2
+*
+sizeof
+(
+int
+)
 )
 ;
 argp
@@ -1191,7 +1196,12 @@ char
 FFI_ALIGN
 (
 stackp
-a
+2
+*
+sizeof
+(
+int
+)
 )
 ;
 argp
