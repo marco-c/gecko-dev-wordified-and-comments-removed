@@ -24,23 +24,6 @@ perform_actions
 .
 support
 .
-mouse
-import
-(
-    
-get_inview_center
-    
-get_viewport_rect
-)
-from
-tests
-.
-classic
-.
-perform_actions
-.
-support
-.
 refine
 import
 get_events
@@ -62,6 +45,7 @@ classic
 helpers
 import
 center_point
+get_inview_center
 from
 tests
 .
@@ -1174,12 +1158,6 @@ center
 get_inview_center
 (
 outer
-.
-rect
-get_viewport_rect
-(
-session
-)
 )
     
 mouse_chain
