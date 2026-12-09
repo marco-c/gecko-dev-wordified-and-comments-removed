@@ -201,12 +201,8 @@ toObject
 (
 )
 ;
-MaybePreserveDOMWrapper
+if
 (
-cx
-keyObj
-)
-;
 JSObject
 *
 delegate
@@ -215,10 +211,6 @@ UncheckedUnwrapWithoutExpose
 (
 keyObj
 )
-;
-if
-(
-delegate
 )
 {
 MaybePreserveDOMWrapper
