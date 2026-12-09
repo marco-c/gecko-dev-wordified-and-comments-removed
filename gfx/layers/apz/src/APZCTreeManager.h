@@ -309,9 +309,6 @@ class
 AsyncPanZoomController
 ;
 class
-APZCTreeManagerParent
-;
-class
 APZSampler
 ;
 class
@@ -1311,6 +1308,15 @@ LayersId
 aLayersId
 )
 const
+;
+AsyncPanZoomController
+*
+FindDoubleTapHandlerFor
+(
+AsyncPanZoomController
+*
+aApzc
+)
 ;
 ScreenMargin
 GetCompositorFixedLayerMargins
