@@ -3283,6 +3283,19 @@ True
 }
 )
         
+mozinfo
+.
+update
+(
+{
+"
+standalone
+"
+:
+True
+}
+)
+        
 self
 .
 info
