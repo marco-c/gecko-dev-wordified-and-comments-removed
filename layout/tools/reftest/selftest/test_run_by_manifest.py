@@ -340,7 +340,13 @@ launches
 [
         
 (
-MANIFEST_A
+"
+a
+/
+reftest
+.
+list
+"
 "
 a
 /
@@ -351,7 +357,13 @@ list
 )
         
 (
-MANIFEST_B
+"
+b
+/
+reftest
+.
+list
+"
 "
 b
 /
