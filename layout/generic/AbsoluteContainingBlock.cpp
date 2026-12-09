@@ -3669,6 +3669,10 @@ viewport
 GetContainingBlockAdjustedForScrollbars
 (
 aReflowInput
+.
+ComputedPhysicalSize
+(
+)
 aKidFrame
 )
 ;

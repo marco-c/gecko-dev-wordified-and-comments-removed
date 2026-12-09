@@ -232,13 +232,15 @@ nsRect
 GetContainingBlockAdjustedForScrollbars
 (
 const
-ReflowInput
+nsSize
 &
-aReflowInput
+aSize
 const
 nsIFrame
 *
 aKidFrame
+=
+nullptr
 )
 const
 ;
