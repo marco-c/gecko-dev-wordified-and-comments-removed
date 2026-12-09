@@ -2144,6 +2144,17 @@ PrefetchRecordParent
 aJustCompleted
 )
 ;
+void
+AdmitPrefetchRecord
+(
+dom
+:
+:
+PrefetchRecordParent
+*
+aRec
+)
+;
 static
 void
 ClearPrefetchCache

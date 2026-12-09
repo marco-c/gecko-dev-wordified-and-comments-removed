@@ -719,9 +719,12 @@ DryRun
 return
 ;
 }
-StartFetch
-(
 aWGP
+-
+>
+AdmitPrefetchRecord
+(
+this
 )
 ;
 }
@@ -2823,7 +2826,7 @@ nsITimer
 self
 -
 >
-ReleaseCacheToken
+MarkCanceled
 (
 )
 ;
