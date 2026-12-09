@@ -329,6 +329,10 @@ Socket
 >
 socket_
 ;
+const
+size_t
+ip_overhead_bytes_
+;
 bool
 has_set_ect1_options_
 =
