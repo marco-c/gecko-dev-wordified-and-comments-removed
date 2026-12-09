@@ -259,6 +259,8 @@ const
 {
 bool
 isLocal
+=
+false
 ;
 DebugOnly
 <
@@ -312,6 +314,8 @@ const
 {
 bool
 isDefault
+=
+false
 ;
 DebugOnly
 <
