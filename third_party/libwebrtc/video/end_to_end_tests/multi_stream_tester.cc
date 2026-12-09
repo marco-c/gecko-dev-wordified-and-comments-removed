@@ -402,11 +402,6 @@ Start
 ;
 CallConfig
 sender_config
-=
-CallConfig
-:
-:
-CreateWithJoinedWorkerAndNetworkQueue
 (
 env
 network_thread
@@ -418,11 +413,6 @@ get
 ;
 CallConfig
 receiver_config
-=
-CallConfig
-:
-:
-CreateWithJoinedWorkerAndNetworkQueue
 (
 env
 network_thread

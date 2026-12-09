@@ -92,7 +92,7 @@ Thread
 signaling_thread
 Thread
 *
-worker_thread
+network_thread
 )
 {
 RTCObjCVideoSourceAdapter
@@ -131,7 +131,7 @@ video_source
 CreateVideoTrackSourceProxy
 (
 signaling_thread
-worker_thread
+network_thread
 objc_video_track_source
 .
 get

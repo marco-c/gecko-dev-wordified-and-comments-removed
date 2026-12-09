@@ -176,7 +176,7 @@ TaskQueueBase
 signaling_thread
 TaskQueueBase
 *
-worker_thread
+generation_queue
 )
 ;
 ~
@@ -218,7 +218,7 @@ signaling_thread_
 TaskQueueBase
 *
 const
-worker_thread_
+generation_queue_
 ;
 }
 ;

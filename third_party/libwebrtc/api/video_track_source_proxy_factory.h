@@ -57,7 +57,7 @@ Thread
 signaling_thread
 Thread
 *
-worker_thread
+network_thread
 VideoTrackSourceInterface
 *
 source
