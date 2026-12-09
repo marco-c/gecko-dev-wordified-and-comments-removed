@@ -14,6 +14,17 @@ h
 #
 include
 "
+mozilla
+/
+dom
+/
+Element
+.
+h
+"
+#
+include
+"
 nsGridContainerFrame
 .
 h
@@ -38,9 +49,6 @@ mozilla
 :
 dom
 {
-class
-Element
-;
 class
 GridDimension
 ;

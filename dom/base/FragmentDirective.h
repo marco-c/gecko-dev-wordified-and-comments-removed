@@ -40,6 +40,17 @@ mozilla
 /
 dom
 /
+Document
+.
+h
+"
+#
+include
+"
+mozilla
+/
+dom
+/
 fragmentdirectives_ffi_generated
 .
 h
@@ -77,9 +88,6 @@ mozilla
 :
 dom
 {
-class
-Document
-;
 class
 Range
 ;
