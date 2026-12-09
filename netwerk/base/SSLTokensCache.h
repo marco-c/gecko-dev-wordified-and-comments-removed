@@ -536,7 +536,7 @@ Span
 const
 uint8_t
 >
-aCompressedPayload
+aPayload
 const
 CertHashChain
 &
@@ -561,7 +561,7 @@ aDER
 ;
 static
 bool
-DecodeCompressedPayload
+DecodePayload
 (
 const
 SSLTokensCacheRecordInfo
@@ -580,11 +580,6 @@ aToken
 SessionCacheInfo
 &
 aInfo
-uint32_t
-*
-aDecompressedLength
-=
-nullptr
 )
 ;
 #
@@ -1143,7 +1138,7 @@ uint8_t
 >
 &
 &
-aCompressedPayload
+aPayload
 )
 ;
 static
@@ -1589,7 +1584,7 @@ nsTArray
 <
 uint8_t
 >
-mCompressedPayload
+mPayload
 ;
 uint8_t
 mOverridableError
