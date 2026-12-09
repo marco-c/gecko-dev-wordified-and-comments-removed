@@ -113,6 +113,13 @@ DtmfBuffer
 {
 public
 :
+static
+constexpr
+size_t
+kMaxDtmfBufferSize
+=
+100
+;
 enum
 BufferReturnCodes
 {
