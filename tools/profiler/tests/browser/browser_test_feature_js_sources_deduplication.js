@@ -81,6 +81,12 @@ jssources
 )
 ;
 await
+defineCaptureSampleInContent
+(
+contentBrowser
+)
+;
+await
 SpecialPowers
 .
 spawn

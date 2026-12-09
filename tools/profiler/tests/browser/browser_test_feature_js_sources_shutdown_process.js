@@ -174,6 +174,12 @@ process
 )
 ;
 await
+defineCaptureSampleInContent
+(
+contentBrowser
+)
+;
+await
 SpecialPowers
 .
 spawn
@@ -203,6 +209,10 @@ t
 (
 )
 {
+captureSample
+(
+)
+;
 return
 42
 ;
