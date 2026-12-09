@@ -12489,6 +12489,7 @@ cx
 frame
 stub
 val
+frame
 )
 ;
 JSObject

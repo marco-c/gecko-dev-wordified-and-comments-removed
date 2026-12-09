@@ -1119,6 +1119,15 @@ createWithoutEnclosing
 \
 _
 (
+CloneObjectBaselineFallback
+js
+:
+:
+CloneObjectBaselineFallback
+)
+\
+_
+(
 CloneObjectOperation
 js
 :
