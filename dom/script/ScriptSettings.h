@@ -127,15 +127,6 @@ GetIncumbentGlobal
 (
 )
 ;
-JSObject
-*
-GetIncumbentGlobalJSObject
-(
-JSContext
-*
-aCx
-)
-;
 nsIGlobalObject
 *
 GetCurrentGlobal
