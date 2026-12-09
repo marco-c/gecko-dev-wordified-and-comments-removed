@@ -29,7 +29,7 @@ include
 <
 fontconfig
 /
-fcfreetype
+fontconfig
 .
 h
 >
@@ -38,7 +38,7 @@ include
 <
 fontconfig
 /
-fontconfig
+fcfreetype
 .
 h
 >
