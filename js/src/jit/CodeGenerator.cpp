@@ -42203,17 +42203,6 @@ popReturnAddress
 ;
 #
 endif
-#
-ifdef
-JS_CODEGEN_ARM64
-masm
-.
-syncStackPtr
-(
-)
-;
-#
-endif
 }
 else
 {
