@@ -501,8 +501,11 @@ Gecko
 profiling
 data
 for
-one
-pagecycle
+all
+cycles
+of
+the
+test
 .
         
 "

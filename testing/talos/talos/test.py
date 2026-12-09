@@ -8659,22 +8659,20 @@ PageloaderTest
 "
     
 Test
-modifying
-single
-items
-in
-a
-large
-display
-list
-.
-Measure
-transaction
-speed
+expensive
+SVG
+rasterization
+(
+filtered
+rotating
+resizing
+shapes
+)
     
-to
-the
-compositor
+over
+many
+animation
+frames
 .
     
 "
@@ -8958,11 +8956,17 @@ PageloaderTest
 "
 "
     
-Base
-class
-for
-about_preferences
-test
+Measures
+the
+load
+time
+of
+the
+about
+:
+preferences
+categories
+.
     
 "
 "

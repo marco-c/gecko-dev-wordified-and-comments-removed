@@ -10,17 +10,17 @@ device
 "
 "
 import
+contextlib
+import
+logging
+import
 os
 import
 posixpath
 import
 tempfile
 import
-contextlib
-import
 time
-import
-logging
 import
 attr
 from
@@ -43,13 +43,13 @@ util
 import
 (
     
-write_yml_file
-    
-logger
-    
 DEFAULT_PREFS
     
 BaseEnv
+    
+logger
+    
+write_yml_file
 )
 class
 AndroidDevice
@@ -1306,7 +1306,7 @@ tmp_on_device
 :
             
 raise
-IOError
+OSError
 (
 f
 "

@@ -103,8 +103,14 @@ Measures
 time
 to
 load
+a
 Politico
+page
+opened
+from
+a
 homepage
+link
 "
 }
 ;

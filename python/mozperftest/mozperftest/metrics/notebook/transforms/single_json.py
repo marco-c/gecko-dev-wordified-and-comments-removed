@@ -15,8 +15,8 @@ SingleJsonRetriever
 "
 "
 "
-Transforms
-perfherder
+Flattens
+JSON
 data
 into
 the

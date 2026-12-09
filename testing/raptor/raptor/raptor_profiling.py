@@ -554,7 +554,7 @@ RaptorProfiling
 Superclass
 for
 handling
-profling
+profiling
 for
 Firefox
 and

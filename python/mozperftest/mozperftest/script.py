@@ -602,9 +602,13 @@ Loads
 and
 parses
 a
-Browsertime
-test
+perftest
 script
+or
+an
+alert
+summary
+ID
 .
 "
 "
@@ -1084,9 +1088,7 @@ names
 that
 are
 called
-but
-not
-declared
+directly
 .
                 
 -

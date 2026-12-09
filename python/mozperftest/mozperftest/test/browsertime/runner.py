@@ -360,10 +360,6 @@ to
 the
 desktop
 browser
-or
-Android
-app
-name
 .
 "
         

@@ -145,6 +145,22 @@ collection
     
 -
 "
+TabsClosedExtraProcesses
+"
+-
+After
+closing
+all
+tabs
+before
+dropping
+      
+the
+preloaded
+browser
+    
+-
+"
 TabsClosed
 "
 -
@@ -152,6 +168,11 @@ After
 closing
 all
 tabs
+and
+dropping
+the
+preloaded
+browser
     
 -
 "
@@ -947,7 +968,7 @@ Marionette
 test
 entry
 that
-returns
+stores
 an
 array
 of

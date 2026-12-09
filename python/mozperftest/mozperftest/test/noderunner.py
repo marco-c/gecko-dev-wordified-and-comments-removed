@@ -111,12 +111,13 @@ self
 "
 "
 "
-Install
-the
+Verify
+that
 Node
 .
 js
-package
+is
+installed
 .
 "
 "

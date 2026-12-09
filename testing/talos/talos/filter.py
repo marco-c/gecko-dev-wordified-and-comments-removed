@@ -856,8 +856,18 @@ series
 "
 "
     
-geometric_mean
+geometric
+mean
+of
+(
+x
++
+1
+)
+minus
+1
 :
+    
 http
 :
 /

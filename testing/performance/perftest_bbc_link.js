@@ -108,8 +108,14 @@ Measures
 time
 to
 load
+a
 BBC
+page
+opened
+from
+a
 homepage
+link
 "
 }
 ;

@@ -627,9 +627,9 @@ returns
 the
 Github
 link
-branch
-and
 revision
+and
+branch
 of
 the
 commit
