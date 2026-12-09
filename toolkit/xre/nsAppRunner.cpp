@@ -12714,9 +12714,8 @@ IsHeadless
 )
 )
 {
-Output
+printf_stderr
 (
-true
 "
 Could
 not
@@ -13037,9 +13036,8 @@ IsHeadless
 )
 )
 {
-Output
+printf_stderr
 (
-true
 "
 Profile
 encryption
@@ -13599,9 +13597,8 @@ IsHeadless
 )
 )
 {
-Output
+printf_stderr
 (
-true
 "
 %
 s
@@ -18451,9 +18448,8 @@ IsHeadless
 )
 )
 {
-Output
+printf_stderr
 (
-true
 "
 This
 profile
