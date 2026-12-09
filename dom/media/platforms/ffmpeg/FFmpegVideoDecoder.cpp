@@ -9398,6 +9398,10 @@ int
 (
 AVERROR_EOF
 )
+&
+&
+!
+aData
 )
 {
 rv
