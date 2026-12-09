@@ -178,7 +178,7 @@ createNewClient
 :
 Client
 =
-HttpURLConnectionClient
+HttpUrlConnectionClient
 (
 )
 /
@@ -221,7 +221,7 @@ class
 .
 assertIs
 <
-HttpURLConnectionClient
+HttpUrlConnectionClient
 >
 (
 createNewClient

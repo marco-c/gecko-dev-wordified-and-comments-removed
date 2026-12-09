@@ -255,7 +255,7 @@ Toolbar
 /
 internal
 class
-URLRenderer
+UrlRenderer
 (
 private
 val

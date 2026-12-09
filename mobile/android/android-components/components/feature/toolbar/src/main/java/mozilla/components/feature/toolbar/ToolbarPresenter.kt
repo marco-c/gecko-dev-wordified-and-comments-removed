@@ -205,7 +205,7 @@ toolbar
 .
 internal
 .
-URLRenderer
+UrlRenderer
 import
 mozilla
 .
@@ -309,7 +309,7 @@ internal
 var
 renderer
 =
-URLRenderer
+UrlRenderer
 (
 toolbar
 urlRenderConfiguration
