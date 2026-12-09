@@ -474,6 +474,12 @@ _
 OPTIMIZE_PROMISE_LOOKUP_FUSE
 OptimizePromiseLookupFuse
 )
+\
+_
+(
+SUPER_CALL_IN_NESTED_CLASS_COMPUTED_KEY
+SuperCallInNestedClassComputedKey
+)
 #
 define
 ENUM_DEF

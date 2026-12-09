@@ -331,6 +331,11 @@ FunctionBox
 *
 constructorBox
 ;
+bool
+inBody
+=
+false
+;
 explicit
 ClassStatement
 (
@@ -2340,6 +2345,11 @@ return
 scriptId_
 ;
 }
+bool
+isInNestedClassBody
+(
+)
+;
 bool
 computeAnnexBAppliesToLexicalFunctionInInnermostScope
 (

@@ -1133,6 +1133,11 @@ checkAndMarkSuperScope
 (
 )
 ;
+void
+recordSuperCallUseCounters
+(
+)
+;
 bool
 leaveInnerFunction
 (
