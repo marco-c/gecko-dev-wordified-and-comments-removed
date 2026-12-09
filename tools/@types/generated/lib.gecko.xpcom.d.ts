@@ -25898,11 +25898,9 @@ string
 ]
 ;
 readonly
-regionalPrefsLocales
+regionalPrefsLocale
 :
 string
-[
-]
 ;
 readonly
 webExposedLocales

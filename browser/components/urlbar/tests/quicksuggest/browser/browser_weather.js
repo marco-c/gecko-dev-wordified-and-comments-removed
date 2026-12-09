@@ -1470,10 +1470,7 @@ Services
 .
 locale
 .
-regionalPrefsLocales
-[
-0
-]
+regionalPrefsLocale
 =
 =
 "
