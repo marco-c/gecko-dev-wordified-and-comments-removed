@@ -3302,15 +3302,8 @@ nsGkAtoms
 :
 _template
 kNameSpaceID_XHTML
-{
-nsContentUtils
-:
-:
-FragmentParseFlag
-:
-:
-PreventScriptExecution
-}
+false
+true
 sanitizationFlags
 mozilla
 :

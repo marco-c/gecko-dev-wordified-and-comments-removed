@@ -477,15 +477,6 @@ return
 mComments
 ;
 }
-bool
-ShouldAllowProcessingInstruction
-(
-nsAtom
-*
-aTarget
-)
-const
-;
 void
 RecordSanitizeUse
 (
