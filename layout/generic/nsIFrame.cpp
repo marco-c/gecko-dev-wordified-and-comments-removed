@@ -31698,10 +31698,10 @@ mSkipWhitespace
 =
 false
 ;
-AddToCurrentLineSize
-(
+mCurrentLine
++
+=
 aISize
-)
 ;
 mAtStartOfLine
 =
@@ -31731,8 +31731,11 @@ nscoord
 aISize
 )
 {
-AddToCurrentLineSize
+mCurrentLine
+=
+NSCoordSaturatingAdd
 (
+mCurrentLine
 aISize
 )
 ;
