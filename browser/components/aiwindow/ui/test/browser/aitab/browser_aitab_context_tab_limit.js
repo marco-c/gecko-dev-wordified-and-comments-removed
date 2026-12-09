@@ -167,7 +167,7 @@ selectedTab
 )
 ;
 return
-activateAndWaitForAITab
+activateAndWaitForAITabCreation
 (
 gWin
 (
@@ -304,7 +304,7 @@ async
 >
 {
 const
-aiTab
+tab
 =
 await
 createAITabFromAllTabs
@@ -312,9 +312,9 @@ createAITabFromAllTabs
 )
 ;
 await
-assertAITabCreationPrompt
+assertAITabCreatedFrom
 (
-aiTab
+tab
 gUrlsNewestFirst
 .
 slice
@@ -374,7 +374,7 @@ smartPageUrl
 )
 ;
 const
-aiTab
+tab
 =
 await
 createAITabFromAllTabs
@@ -382,9 +382,9 @@ createAITabFromAllTabs
 )
 ;
 await
-assertAITabCreationPrompt
+assertAITabCreatedFrom
 (
-aiTab
+tab
 [
 smartPageUrl
 .
