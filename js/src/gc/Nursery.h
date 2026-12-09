@@ -723,9 +723,6 @@ nodiscard
 bool
 init
 (
-AutoLockGCBgAlloc
-&
-lock
 )
 ;
 void
@@ -3710,6 +3707,8 @@ decommitTask
 ;
 bool
 tenuredEverything
+=
+true
 ;
 friend
 class

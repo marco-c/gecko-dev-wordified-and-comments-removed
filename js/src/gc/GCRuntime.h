@@ -2463,6 +2463,11 @@ bool
 enabled
 )
 ;
+void
+maybeEnableNursery
+(
+)
+;
 bool
 isIncrementalGCEnabled
 (
