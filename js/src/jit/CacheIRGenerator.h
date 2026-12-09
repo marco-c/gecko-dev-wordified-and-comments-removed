@@ -189,6 +189,9 @@ class
 ObjectFuse
 ;
 class
+PlainObject
+;
+class
 PropertyResult
 ;
 class
@@ -5518,7 +5521,17 @@ tryAttachStub
 )
 ;
 AttachDecision
+tryAttachNullOrUndefined
+(
+)
+;
+AttachDecision
 tryAttachCopyShape
+(
+)
+;
+AttachDecision
+tryAttachCopyProperties
 (
 )
 ;
