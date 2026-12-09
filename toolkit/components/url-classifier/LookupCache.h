@@ -14,6 +14,13 @@ h
 #
 include
 "
+FullHashCache
+.
+h
+"
+#
+include
+"
 nsString
 .
 h
@@ -824,7 +831,7 @@ const
 return
 mFullHashCache
 .
-Get
+Contains
 (
 key
 )
@@ -1208,7 +1215,7 @@ friend
 class
 PerProviderDirectoryTestUtils
 ;
-FullHashResponseMap
+FullHashCache
 mFullHashCache
 ;
 RefPtr
