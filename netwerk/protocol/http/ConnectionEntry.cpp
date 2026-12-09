@@ -402,6 +402,9 @@ ConnectionEntry
 :
 CloseAllConnectionAttempts
 (
+HttpConnectionBase
+*
+aExcept
 )
 {
 mConnectionAttemptPool
@@ -409,6 +412,7 @@ mConnectionAttemptPool
 >
 CloseAllConnectionAttempts
 (
+aExcept
 )
 ;
 }
@@ -3523,6 +3527,7 @@ GetFallbackConnection
 {
 CloseAllConnectionAttempts
 (
+conn
 )
 ;
 }

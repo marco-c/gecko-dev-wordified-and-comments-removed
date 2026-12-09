@@ -445,6 +445,11 @@ abandon
 void
 CloseAllConnectionAttempts
 (
+HttpConnectionBase
+*
+aExcept
+=
+nullptr
 )
 ;
 void
