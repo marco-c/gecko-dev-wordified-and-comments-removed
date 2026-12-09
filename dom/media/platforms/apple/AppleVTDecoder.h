@@ -224,6 +224,11 @@ byte_offset
 bool
 is_sync_point
 ;
+bool
+is_reference_only
+=
+false
+;
 explicit
 AppleFrameRef
 (
