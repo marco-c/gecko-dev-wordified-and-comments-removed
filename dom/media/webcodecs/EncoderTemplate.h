@@ -1084,6 +1084,8 @@ MediaRawData
 &
 &
 aData
+uint64_t
+aResetGeneration
 )
 ;
 CodecState
@@ -1307,6 +1309,8 @@ MediaRawData
 &
 &
 aData
+uint64_t
+aResetGeneration
 )
 ;
 MOZ_CAN_RUN_SCRIPT
@@ -1324,6 +1328,8 @@ MediaRawData
 &
 &
 aData
+uint64_t
+aResetGeneration
 )
 ;
 void
@@ -1580,6 +1586,11 @@ mEncodeCounter
 ;
 size_t
 mFlushCounter
+;
+uint64_t
+mResetGeneration
+=
+0
 ;
 RefPtr
 <

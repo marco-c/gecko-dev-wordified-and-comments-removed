@@ -864,6 +864,8 @@ const
 ConfigTypeInternal
 &
 aConfig
+uint64_t
+aResetGeneration
 )
 ;
 void
@@ -956,10 +958,12 @@ DecoderAgent
 :
 Id
 aId
-already_AddRefed
+RefPtr
 <
 ConfigTypeInternal
 >
+&
+&
 aConfig
 UniquePtr
 <
@@ -1038,6 +1042,11 @@ mDecodeCounter
 ;
 size_t
 mFlushCounter
+;
+uint64_t
+mResetGeneration
+=
+0
 ;
 RefPtr
 <
