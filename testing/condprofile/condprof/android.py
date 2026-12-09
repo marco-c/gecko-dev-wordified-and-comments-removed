@@ -14,13 +14,15 @@ contextlib
 import
 logging
 import
-os
-import
 posixpath
 import
 tempfile
 import
 time
+from
+pathlib
+import
+Path
 import
 attr
 from
@@ -2141,11 +2143,7 @@ logcat
                 
 logfile
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .

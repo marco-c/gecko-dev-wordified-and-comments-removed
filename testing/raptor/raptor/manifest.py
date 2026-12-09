@@ -3,9 +3,11 @@ json
 import
 os
 import
+re
+from
 pathlib
 import
-re
+Path
 from
 urllib
 .
@@ -78,11 +80,7 @@ __file__
 )
 raptor_toml
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -93,11 +91,7 @@ toml
 )
 tests_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -316,7 +310,10 @@ LOG
 .
 info
 (
+str
+(
 raptor_toml
+)
 )
     
 test_manifest
@@ -324,7 +321,10 @@ test_manifest
 TestManifest
 (
 [
+str
+(
 raptor_toml
+)
 ]
 strict
 =
@@ -1946,17 +1946,11 @@ False
     
 jsons_dir
 =
-os
-.
-path
-.
-join
-(
 tests_dir
+/
 "
 json
 "
-)
     
 if
 not
@@ -1974,28 +1968,14 @@ os
 .
 mkdir
 (
-os
-.
-path
-.
-join
-(
-tests_dir
-"
-json
-"
-)
+jsons_dir
 )
     
 settings_file
 =
-os
-.
-path
-.
-join
-(
 jsons_dir
+/
+(
 test_details
 [
 "
@@ -4090,8 +4070,6 @@ support_class
 import_support_class
 (
                 
-pathlib
-.
 Path
 (
                     

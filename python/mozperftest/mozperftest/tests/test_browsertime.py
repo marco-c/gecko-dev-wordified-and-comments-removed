@@ -205,11 +205,11 @@ url
 :
     
 return
-os
+str
+(
+pathlib
 .
-path
-.
-join
+Path
 (
 HERE
 "
@@ -217,6 +217,7 @@ fetched_artifact
 .
 zip
 "
+)
 )
 def
 mocked_jsonload

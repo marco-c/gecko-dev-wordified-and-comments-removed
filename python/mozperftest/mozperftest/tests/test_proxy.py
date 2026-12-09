@@ -7,6 +7,10 @@ shutil
 import
 tempfile
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -61,11 +65,9 @@ __file__
 )
 example_dump
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -80,6 +82,7 @@ example
 .
 zip
 "
+)
 )
 class
 FakeOutputHandler
@@ -389,11 +392,9 @@ tmpdir
         
 recording
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tmpdir
 "
@@ -401,6 +402,7 @@ recording
 .
 zip
 "
+)
 )
         
 env
@@ -564,11 +566,9 @@ tmpdir
         
 recording
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tmpdir
 "
@@ -576,6 +576,7 @@ recording
 .
 zip
 "
+)
 )
         
 env
@@ -1480,11 +1481,9 @@ tmpdir
         
 recording
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 tmpdir
 "
@@ -1492,6 +1491,7 @@ recording
 .
 zip
 "
+)
 )
         
 env

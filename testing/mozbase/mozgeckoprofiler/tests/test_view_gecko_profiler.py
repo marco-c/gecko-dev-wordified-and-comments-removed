@@ -1,6 +1,4 @@
 import
-os
-import
 re
 import
 shutil
@@ -12,6 +10,10 @@ import
 time
 import
 unittest
+from
+pathlib
+import
+Path
 from
 unittest
 import
@@ -217,11 +219,9 @@ mkdtemp
         
 profile_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 temp_dir
 "
@@ -229,6 +229,7 @@ fakeprofile
 .
 json
 "
+)
 )
         
 with

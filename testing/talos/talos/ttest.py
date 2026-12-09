@@ -77,6 +77,10 @@ import
 sys
 import
 time
+from
+pathlib
+import
+Path
 import
 mozcrash
 import
@@ -359,11 +363,9 @@ None
         
 minidump_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 setup
 .
@@ -371,6 +373,7 @@ profile_dir
 "
 minidumps
 "
+)
 )
         
 counters
@@ -432,11 +435,7 @@ mainthread
             
 mainthread_io
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -455,7 +454,10 @@ MOZ_MAIN_THREAD_IO_LOG
 "
 ]
 =
+str
+(
 mainthread_io
+)
         
 if
 test_config
@@ -760,11 +762,7 @@ reinstall
                     
 origin
 =
-os
-.
-path
-.
-join
+Path
 (
 test_config
 [
@@ -777,11 +775,7 @@ keep
                     
 dest
 =
-os
-.
-path
-.
-join
+Path
 (
 setup
 .
@@ -1105,11 +1099,7 @@ mainthread
                     
 rawlog
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -1132,11 +1122,7 @@ rawlog
                         
 processedlog
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -1164,11 +1150,7 @@ browser_path
                         
 mtio_py
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -1181,13 +1163,28 @@ py
 command
 =
 [
+                            
 "
 python
 "
+                            
+str
+(
 mtio_py
+)
+                            
+str
+(
 rawlog
+)
+                            
+str
+(
 processedlog
+)
+                            
 xre_path
+                        
 ]
                         
 mtio
@@ -1268,7 +1265,10 @@ mozfile
 .
 remove
 (
+str
+(
 rawlog
+)
 )
                 
 if
@@ -1343,16 +1343,15 @@ mozfile
 .
 remove
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 setup
 .
 profile_dir
 fname
+)
 )
 )
                 

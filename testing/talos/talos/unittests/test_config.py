@@ -438,7 +438,7 @@ tpmozafterpaint
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -446,7 +446,7 @@ firstpaint
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -454,7 +454,7 @@ userready
 "
 :
 "
-overriden
+overridden
 "
         
 "
@@ -462,7 +462,7 @@ fnbpaint
 "
 :
 "
-overriden
+overridden
 "
     
 }
@@ -602,7 +602,7 @@ tpmozafterpaint
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -615,7 +615,7 @@ firstpaint
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -628,7 +628,7 @@ userready
 =
 =
 "
-overriden
+overridden
 "
         
 assert
@@ -641,7 +641,7 @@ fnbpaint
 =
 =
 "
-overriden
+overridden
 "
     
 mock
@@ -4392,13 +4392,13 @@ tabswitch
 urlfile
 "
 :
-os
-.
-path
-.
-join
+str
 (
                 
+pathlib
+.
+Path
+(
 "
 {
 talos
@@ -4412,6 +4412,7 @@ tp5o
 .
 html
 "
+)
             
 )
             

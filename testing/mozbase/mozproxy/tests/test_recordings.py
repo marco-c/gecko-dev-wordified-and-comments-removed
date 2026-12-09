@@ -1,5 +1,9 @@
 import
 os
+from
+pathlib
+import
+Path
 import
 mozunit
 from
@@ -27,16 +31,15 @@ MOZPROXY_DIR
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 files
 "
+)
 )
 def
 test_recording_generation
@@ -48,11 +51,9 @@ args
     
 test_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -63,6 +64,7 @@ new_file
 .
 zip
 "
+)
 )
     
 file
@@ -158,11 +160,9 @@ args
     
 test_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -173,6 +173,7 @@ recording
 .
 zip
 "
+)
 )
     
 file

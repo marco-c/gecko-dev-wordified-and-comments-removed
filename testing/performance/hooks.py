@@ -1,6 +1,10 @@
 import
 os
 from
+pathlib
+import
+Path
+from
 mozperftest
 .
 test
@@ -11,11 +15,7 @@ add_option
 add_options
 sites
 =
-os
-.
-path
-.
-join
+Path
 (
 os
 .

@@ -6,6 +6,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozinfo
 from
@@ -109,11 +113,7 @@ setup_awsy_argument_parser
     
 awsy_source_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 command_context
 .
@@ -162,16 +162,14 @@ py
 tests
 =
 [
-os
-.
-path
-.
-join
+str
 (
 awsy_source_dir
+/
 "
 awsy
 "
+/
 filename
 )
 ]
@@ -322,11 +320,7 @@ runtime_testvars
         
 awsy_tests_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 command_context
 .
@@ -341,17 +335,11 @@ awsy
         
 web_root_dir
 =
-os
-.
-path
-.
-join
-(
 awsy_tests_dir
+/
 "
 html
 "
-)
         
 runtime_testvars
 [
@@ -360,7 +348,10 @@ webRootDir
 "
 ]
 =
+str
+(
 web_root_dir
+)
     
 else
 :
@@ -376,6 +367,8 @@ webRootDir
         
 awsy_tests_dir
 =
+Path
+(
 os
 .
 path
@@ -383,6 +376,7 @@ path
 dirname
 (
 web_root_dir
+)
 )
     
 if
@@ -401,13 +395,10 @@ resultsDir
 "
 ]
 =
-os
-.
-path
-.
-join
+str
 (
 awsy_tests_dir
+/
 "
 results
 "
@@ -462,13 +453,10 @@ resultsDir
     
 runtime_testvars_path
 =
-os
-.
-path
-.
-join
+str
 (
 awsy_tests_dir
+/
 "
 runtime
 -
@@ -521,16 +509,14 @@ testvars
 ]
 =
 [
-os
-.
-path
-.
-join
+str
 (
 awsy_source_dir
+/
 "
 conf
 "
+/
 testvars_file
 )
 ]
@@ -621,16 +607,14 @@ prefs_files
 ]
 =
 [
-os
-.
-path
-.
-join
+str
 (
 awsy_source_dir
+/
 "
 conf
 "
+/
 prefs_file
 )
 ]
@@ -760,11 +744,9 @@ mac
             
 bin_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 bin_dir
 "
@@ -772,8 +754,8 @@ bin_dir
 .
 /
 Resources
-/
 "
+)
 )
         
 if

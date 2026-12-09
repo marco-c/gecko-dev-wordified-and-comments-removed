@@ -22,6 +22,10 @@ import
 shutil
 import
 tempfile
+from
+pathlib
+import
+Path
 import
 mozfile
 import
@@ -305,11 +309,9 @@ self
 .
 _tmp_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -322,6 +324,7 @@ TASK_WORKDIR
 "
 temp
 "
+)
 )
         
 else
@@ -341,11 +344,9 @@ self
 .
 profile_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -353,6 +354,7 @@ _tmp_dir
 "
 profile
 "
+)
 )
         
 self
@@ -390,13 +392,8 @@ environ
 :
             
 return
-os
-.
-path
-.
-join
+Path
 (
-                
 os
 .
 environ
@@ -411,15 +408,10 @@ testing
 "
 profiles
 "
-            
 )
         
 return
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -809,21 +801,15 @@ webserver
 with
 open
 (
-os
-.
-path
-.
-join
-(
 self
 .
 profile_data_dir
+/
 "
 profiles
 .
 json
 "
-)
 )
 as
 fh
@@ -851,17 +837,11 @@ base_profiles
             
 path
 =
-os
-.
-path
-.
-join
-(
 self
 .
 profile_data_dir
+/
 name
-)
             
 LOG
 .
@@ -882,7 +862,10 @@ profile
 .
 merge
 (
+str
+(
 path
+)
 interpolation
 =
 interpolation
@@ -1101,14 +1084,13 @@ webextensions_to_install
 .
 append
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 folder
 file
+)
 )
 )
         
@@ -1799,14 +1781,13 @@ _gcda_files_found
 append
 (
                                             
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 root
 next_file
+)
 )
                                         
 )
@@ -1936,11 +1917,7 @@ else
                 
 gcda_archive_top
 =
-os
-.
-path
-.
-join
+Path
 (
                     
 gcov_prefix
@@ -2040,11 +2017,7 @@ _gcda_files_found
                     
 gcda_archive_file
 =
-os
-.
-path
-.
-join
+Path
 (
                         
 gcov_prefix

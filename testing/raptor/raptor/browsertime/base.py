@@ -220,13 +220,14 @@ config
             
 root_results_dir
 =
-os
-.
-path
-.
-join
+str
 (
                 
+pathlib
+.
+Path
+(
+                    
 os
 .
 environ
@@ -247,6 +248,8 @@ browsertime
 -
 results
 "
+                
+)
             
 )
             
@@ -558,11 +561,9 @@ profile
         
 userjspath
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 self
 .
@@ -1685,11 +1686,9 @@ settings
         
 browsertime_path
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
             
 os
@@ -1734,22 +1733,13 @@ scenario
             
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                
 browsertime_path
-                
+/
 "
 browsertime_scenario
 .
 js
 "
-            
-)
         
 elif
 (
@@ -1788,22 +1778,13 @@ None
             
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                
 browsertime_path
-                
+/
 "
 browsertime_benchmark
 .
 js
 "
-            
-)
         
 elif
 (
@@ -1945,21 +1926,13 @@ pageload
                 
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                    
 browsertime_path
+/
 "
 browsertime_pageload
 .
 js
 "
-                
-)
             
 elif
 browsertime_script
@@ -1972,21 +1945,13 @@ interactive
                 
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                    
 browsertime_path
+/
 "
 browsertime_interactive
 .
 js
 "
-                
-)
         
 elif
 test
@@ -2002,41 +1967,26 @@ False
             
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                
 browsertime_path
-                
+/
 "
 browsertime_interactive
 .
 js
 "
-            
-)
         
 else
 :
             
 browsertime_script
 =
-os
-.
-path
-.
-join
-(
-                
 browsertime_path
-                
+/
 test
 .
 get
 (
+                
 "
 test_script
 "
@@ -2045,7 +1995,6 @@ browsertime_pageload
 .
 js
 "
-)
             
 )
         
@@ -3968,7 +3917,10 @@ driver_paths
             
 +
 [
+str
+(
 browsertime_script
+)
 ]
             
 +
@@ -4958,11 +4910,9 @@ MOZ_AUTOMATION
             
 PAGELOAD_SITES
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
                 
 os
@@ -5023,11 +4973,9 @@ json
             
 PAGELOAD_SITES
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 base_dir
 pageload_subpath
@@ -5789,11 +5737,9 @@ else
                 
 utility_path
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 obj_dir
 "
@@ -6809,11 +6755,9 @@ PATH
         
 browsertime_log_path
 =
-os
+pathlib
 .
-path
-.
-join
+Path
 (
             
 os

@@ -2,6 +2,10 @@ import
 glob
 import
 os
+from
+pathlib
+import
+Path
 config
 =
 {
@@ -461,13 +465,11 @@ os
 .
 pathsep
 +
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 _fetches_dir
 config
 [
@@ -480,6 +482,7 @@ platform
 -
 tools
 "
+)
     
 )
     
@@ -491,11 +494,9 @@ glob
 glob
 (
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 _fetches_dir
 config
@@ -515,6 +516,7 @@ tools
 "
 bin
 "
+)
 )
     
 )
@@ -543,12 +545,9 @@ glob
 .
 glob
 (
-        
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 _fetches_dir
 "
@@ -564,7 +563,7 @@ Contents
 Home
 "
 )
-    
+)
 )
 :
         
@@ -593,14 +592,13 @@ os
 .
 pathsep
 +
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 _jdk_home
 "
 bin
 "
+)
 )

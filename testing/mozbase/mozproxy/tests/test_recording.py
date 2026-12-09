@@ -6,6 +6,10 @@ from
 builtins
 import
 Exception
+from
+pathlib
+import
+Path
 import
 mozinfo
 import
@@ -40,16 +44,15 @@ MOZPROXY_DIR
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 files
 "
+)
 )
 def
 get_status_code
@@ -163,11 +166,9 @@ suffix
     
 recording_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -185,6 +186,7 @@ filename
 zip
 "
 ]
+)
 )
 )
     

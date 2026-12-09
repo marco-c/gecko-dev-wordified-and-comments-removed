@@ -56,6 +56,10 @@ import
 urllib
 .
 request
+from
+pathlib
+import
+Path
 try
 :
     
@@ -156,11 +160,7 @@ path
 .
 isfile
 (
-os
-.
-path
-.
-join
+Path
 (
 dir
 path
@@ -169,14 +169,13 @@ path
 :
             
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dir
 path
+)
 )
         
 if
@@ -186,11 +185,7 @@ path
 .
 isfile
 (
-os
-.
-path
-.
-join
+Path
 (
 dir
 path
@@ -204,11 +199,9 @@ exe
 :
             
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dir
 path
@@ -217,6 +210,7 @@ path
 .
 exe
 "
+)
 )
 def
 main
@@ -235,11 +229,7 @@ argv
     
 setup_py
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -381,11 +371,7 @@ Scripts
         
 bindir
 =
-os
-.
-path
-.
-join
+Path
 (
 here
 i
@@ -436,11 +422,7 @@ exe
         
 virtualenv_python
 =
-os
-.
-path
-.
-join
+Path
 (
 bindir
 i

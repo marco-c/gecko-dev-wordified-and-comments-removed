@@ -18,6 +18,10 @@ import
 sys
 import
 traceback
+from
+pathlib
+import
+Path
 if
 __name__
 =
@@ -33,11 +37,9 @@ path
 .
 append
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -51,6 +53,7 @@ __file__
 .
 .
 "
+)
 )
 )
 from

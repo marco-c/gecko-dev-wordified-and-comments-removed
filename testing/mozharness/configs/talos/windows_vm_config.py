@@ -4,6 +4,10 @@ import
 socket
 import
 sys
+from
+pathlib
+import
+Path
 PYTHON
 =
 sys
@@ -11,11 +15,9 @@ sys
 executable
 VENV_PATH
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -27,6 +29,7 @@ build
 /
 venv
 "
+)
 )
 config
 =
@@ -72,11 +75,9 @@ PYTHON
 hg
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -92,6 +93,7 @@ Mercurial
 "
 hg
 "
+)
 )
     
 }
@@ -162,11 +164,9 @@ tests
 tooltool_cache
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 c
@@ -180,5 +180,6 @@ build
 "
 tooltool_cache
 "
+)
 )
 }

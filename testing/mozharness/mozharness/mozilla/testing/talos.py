@@ -29,6 +29,10 @@ subprocess
 import
 sys
 from
+pathlib
+import
+Path
+from
 mozsystemmonitor
 .
 resourcemonitor
@@ -2539,13 +2543,11 @@ abs_blob_upload_dir
 "
 ]
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 abs_dirs
 [
 "
@@ -2555,6 +2557,7 @@ abs_work_dir
 "
 blobber_upload_dir
 "
+)
         
 )
         
@@ -2565,13 +2568,10 @@ abs_test_install_dir
 "
 ]
 =
-os
-.
-path
-.
-join
+str
 (
-            
+Path
+(
 abs_dirs
 [
 "
@@ -2581,7 +2581,7 @@ abs_work_dir
 "
 tests
 "
-        
+)
 )
         
 self
@@ -2637,11 +2637,9 @@ self
 .
 talos_json
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -2651,6 +2649,7 @@ talos
 .
 json
 "
+)
 )
         
 self
@@ -2918,11 +2917,7 @@ directory_pieces
         
 path
 =
-os
-.
-path
-.
-join
+Path
 (
 directory
 filename
@@ -4407,13 +4402,11 @@ self
 .
 talos_path
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 self
 .
 query_abs_dirs
@@ -4427,6 +4420,7 @@ abs_test_install_dir
 "
 talos
 "
+)
         
 )
         
@@ -4631,11 +4625,9 @@ tooltool_artifacts
         
 src_talos_pageset_dest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -4647,16 +4639,14 @@ talos
 tests
 "
 )
+)
         
 src_talos_pageset_multidomain_dest
 =
-os
-.
-path
-.
-join
+str
 (
-            
+Path
+(
 self
 .
 talos_path
@@ -4666,16 +4656,14 @@ talos
 "
 fis
 "
-        
+)
 )
         
 webextension_dest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -4686,6 +4674,7 @@ talos
 "
 webextensions
 "
+)
 )
         
 if
@@ -4922,11 +4911,7 @@ tooltool
                 
 archive
 =
-os
-.
-path
-.
-join
+Path
 (
 artifact
 [
@@ -4956,7 +4941,10 @@ zip
 "
 "
 "
+str
+(
 archive
+)
 )
                 
 if
@@ -4973,11 +4961,9 @@ archive
                     
 manifest_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -4988,6 +4974,7 @@ artifact
 manifest
 "
 ]
+)
 )
                     
 self
@@ -5025,7 +5012,10 @@ self
 .
 unzip
 (
+str
+(
 archive
+)
 artifact
 [
 "
@@ -5164,11 +5154,7 @@ self
         
 src
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -5186,13 +5172,8 @@ PerformanceTests
         
 dest
 =
-os
-.
-path
-.
-join
+Path
 (
-            
 self
 .
 talos_path
@@ -5208,7 +5189,6 @@ webkit
 "
 PerformanceTests
 "
-        
 )
         
 if
@@ -5373,13 +5353,8 @@ path
 abspath
 (
                 
-os
-.
-path
-.
-join
+Path
 (
-                    
 self
 .
 talos_path
@@ -5397,7 +5372,6 @@ mozbase
 .
 txt
 "
-                
 )
             
 )
@@ -5552,11 +5526,9 @@ platform_name
                 
 _path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 _virtualenv_path
 "
@@ -5568,25 +5540,25 @@ site
 packages
 "
 )
+)
             
 else
 :
                 
 _path
 =
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
+                        
 _virtualenv_path
-                    
+                        
 "
 lib
 "
-                    
+                        
 os
 .
 path
@@ -5595,12 +5567,14 @@ basename
 (
 _python_interp
 )
-                    
+                        
 "
 site
 -
 packages
 "
+                    
+)
                 
 )
             
@@ -5624,13 +5598,12 @@ run_local
             
 mozbase_requirements
 =
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
+                    
 self
 .
 query_abs_dirs
@@ -5641,26 +5614,26 @@ query_abs_dirs
 abs_test_install_dir
 "
 ]
-                
+                    
 "
 config
 "
-                
+                    
 "
 mozbase_requirements
 .
 txt
 "
+                
+)
             
 )
             
 talos_requirements
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -5671,19 +5644,19 @@ requirements
 txt
 "
 )
+)
         
 else
 :
             
 mozbase_requirements
 =
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
+                    
 os
 .
 path
@@ -5694,28 +5667,27 @@ self
 .
 talos_path
 )
-                
+                    
 "
 config
 "
-                
+                    
 "
 mozbase_source_requirements
 .
 txt
 "
+                
+)
             
 )
             
 talos_requirements
 =
-os
-.
-path
-.
-join
+str
 (
-                
+Path
+(
 self
 .
 talos_path
@@ -5724,7 +5696,7 @@ source_requirements
 .
 txt
 "
-            
+)
 )
         
 self
@@ -5921,11 +5893,7 @@ dest
         
 src
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -6319,11 +6287,9 @@ talos_output_timeout
         
 run_tests
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -6336,6 +6302,7 @@ run_tests
 .
 py
 "
+)
 )
         
 mozlog_opts
@@ -6400,26 +6367,9 @@ s
 log
 "
             
-mozlog_opts
-.
-append
-(
-                
-"
--
--
-log
--
 errorsummary
 =
-"
-                
-+
-os
-.
-path
-.
-join
+Path
 (
 env
 [
@@ -6434,6 +6384,22 @@ errorsummary
 "
 )
             
+mozlog_opts
+.
+append
+(
+f
+"
+-
+-
+log
+-
+errorsummary
+=
+{
+errorsummary
+}
+"
 )
         
 def
@@ -6709,11 +6675,9 @@ run_local
                     
 dest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 env
 [
@@ -6728,6 +6692,7 @@ data
 .
 json
 "
+)
 )
                     
 self

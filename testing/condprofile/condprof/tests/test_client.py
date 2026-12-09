@@ -12,6 +12,10 @@ import
 tempfile
 import
 unittest
+from
+pathlib
+import
+Path
 import
 responses
 from
@@ -54,11 +58,9 @@ tgz
 )
 PROFILE_FOR_TESTS
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -71,6 +73,7 @@ __file__
 "
 profile
 "
+)
 )
 SECRETS
 =
@@ -133,11 +136,7 @@ mkdtemp
         
 profile_tgz
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -652,11 +651,9 @@ calls
         
 prefs_js
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -666,6 +663,7 @@ prefs
 .
 js
 "
+)
 )
         
 prefs
@@ -724,11 +722,9 @@ startupScanScopes
         
 user_js
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -738,6 +734,7 @@ user
 .
 js
 "
+)
 )
         
 for

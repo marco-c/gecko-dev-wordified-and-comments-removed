@@ -3,6 +3,10 @@ os
 import
 shutil
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -51,11 +55,7 @@ shutil
 .
 copyfile
 (
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -109,11 +109,9 @@ dest_dir
         
 dest
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 dest_dir
 "
@@ -123,6 +121,7 @@ tar
 .
 gz
 "
+)
 )
         
 download_file_from_url
@@ -155,11 +154,7 @@ path
 .
 exists
 (
-os
-.
-path
-.
-join
+Path
 (
 dest_dir
 "
