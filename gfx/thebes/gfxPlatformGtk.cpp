@@ -1361,7 +1361,7 @@ bool
 gfxPlatformGtk
 :
 :
-RequiresWaylandAndDmabuf
+CheckWaylandAndDmabuf
 (
 FeatureState
 &
@@ -1580,7 +1580,7 @@ false
 if
 (
 !
-RequiresWaylandAndDmabuf
+CheckWaylandAndDmabuf
 (
 featureHDR
 )
@@ -1795,8 +1795,13 @@ GPU_PROCESS
 ;
 if
 (
+GdkIsWaylandDisplay
+(
+)
+&
+&
 !
-RequiresWaylandAndDmabuf
+CheckWaylandAndDmabuf
 (
 feature
 )
