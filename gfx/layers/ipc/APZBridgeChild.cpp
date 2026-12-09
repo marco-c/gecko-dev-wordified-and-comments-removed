@@ -312,6 +312,15 @@ RemoteCompositorSession
 aSession
 )
 {
+MOZ_RELEASE_ASSERT
+(
+!
+mCompositorSession
+^
+!
+aSession
+)
+;
 mCompositorSession
 =
 aSession
