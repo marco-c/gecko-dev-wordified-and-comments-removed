@@ -100,9 +100,6 @@ class
 LayersIPCChannel
 ;
 class
-SharedSurfaceTextureClient
-;
-class
 SurfaceDescriptor
 ;
 class

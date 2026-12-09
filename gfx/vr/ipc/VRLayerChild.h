@@ -58,13 +58,6 @@ HTMLCanvasElement
 ;
 }
 namespace
-layers
-{
-class
-SharedSurfaceTextureClient
-;
-}
-namespace
 gl
 {
 class

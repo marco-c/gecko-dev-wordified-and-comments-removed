@@ -326,17 +326,6 @@ mozilla
 /
 layers
 /
-OOPCanvasRenderer
-.
-h
-"
-#
-include
-"
-mozilla
-/
-layers
-/
 TextureClientSharedSurface
 .
 h

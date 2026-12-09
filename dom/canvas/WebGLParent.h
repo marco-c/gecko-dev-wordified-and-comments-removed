@@ -62,9 +62,6 @@ class
 SharedSurfacesHolder
 ;
 class
-SharedSurfaceTextureClient
-;
-class
 SurfaceDescriptor
 ;
 }
