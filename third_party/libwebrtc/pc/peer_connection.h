@@ -2562,13 +2562,16 @@ error
 )
 override
 ;
-RTCError
+void
 StartSctpTransport
 (
 const
 SctpOptions
 &
 options
+ScopedOperationsBatcher
+&
+network_tasks
 )
 override
 ;

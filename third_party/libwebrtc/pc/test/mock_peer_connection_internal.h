@@ -1949,11 +1949,13 @@ override
 ;
 MOCK_METHOD
 (
-RTCError
+void
 StartSctpTransport
 (
 const
 SctpOptions
+&
+ScopedOperationsBatcher
 &
 )
 (
