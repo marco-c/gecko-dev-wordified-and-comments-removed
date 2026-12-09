@@ -12,6 +12,10 @@ guid_win
 ;
 extern
 crate
+log
+;
+extern
+crate
 thiserror
 ;
 pub
