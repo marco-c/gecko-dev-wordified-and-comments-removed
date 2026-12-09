@@ -284,11 +284,6 @@ mSuppressForScreenSharing
 =
 false
 ;
-bool
-mDeliveringWhileClosed
-=
-false
-;
 }
 ;
 }

@@ -54976,12 +54976,6 @@ onAlertDisable
 :
 void
 ;
-onAlertDisableWhenClosed
-(
-)
-:
-void
-;
 }
 interface
 nsIAlertsService

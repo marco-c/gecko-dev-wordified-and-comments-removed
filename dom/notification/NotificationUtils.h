@@ -424,14 +424,6 @@ nsIPrincipal
 aPrincipal
 )
 ;
-nsresult
-DisableWhenClosed
-(
-nsIPrincipal
-*
-aPrincipal
-)
-;
 enum
 class
 NotificationStatusChange
