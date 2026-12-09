@@ -4776,7 +4776,7 @@ configs
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -5085,7 +5085,7 @@ session
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 {
 .
@@ -5369,7 +5369,7 @@ configs
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -5785,7 +5785,7 @@ configs
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -6207,7 +6207,7 @@ does
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -6459,7 +6459,7 @@ abort
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -6776,7 +6776,7 @@ up
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -7088,7 +7088,7 @@ failure
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )
@@ -7456,7 +7456,7 @@ configs
 await
 modelHub
 .
-notifyModelDownloadComplete
+endDownloadSession
 (
 config
 )

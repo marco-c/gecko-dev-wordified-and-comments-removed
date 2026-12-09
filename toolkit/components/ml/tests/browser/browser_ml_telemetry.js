@@ -4563,7 +4563,7 @@ ModelHub
 .
 prototype
 "
-notifyModelDownloadComplete
+endDownloadSession
 "
 )
 .
