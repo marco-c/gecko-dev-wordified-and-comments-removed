@@ -297,6 +297,15 @@ RTC_GUARDED_BY
 capture_checker_
 )
 ;
+int
+lost_connections_at_init_
+RTC_GUARDED_BY
+(
+capture_checker_
+)
+=
+0
+;
 VideoCaptureCapability
 configured_capability_
 RTC_GUARDED_BY
