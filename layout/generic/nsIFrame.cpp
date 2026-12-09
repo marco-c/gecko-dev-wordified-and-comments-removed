@@ -5318,12 +5318,12 @@ if
 handleStickyChange
 &
 &
-!
-HasAnyStateBits
+StickyScrollContainer
+:
+:
+CanBeStickyPositioned
 (
-NS_FRAME_IS_NONDISPLAY
-|
-NS_FRAME_SVG_LAYOUT
+this
 )
 )
 {

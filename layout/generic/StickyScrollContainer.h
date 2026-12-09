@@ -93,6 +93,16 @@ nsIFrame
 *
 )
 ;
+static
+bool
+CanBeStickyPositioned
+(
+const
+nsIFrame
+*
+aFrame
+)
+;
 void
 AddFrame
 (
