@@ -2372,7 +2372,7 @@ selected
 :
 "
 "
-subtitle
+legend
 :
 {
 string_id

@@ -16476,6 +16476,9 @@ carousel
 pill_nav_label
 :
 localizableThingPropTypes
+legend
+:
+localizableThingPropTypes
 data
 :
 prop_types_prop_types__WEBPACK_IMPORTED_MODULE_13___default
@@ -38710,6 +38713,14 @@ Localized
 {
 text
 :
+content
+.
+tiles
+?
+.
+legend
+|
+|
 content
 .
 tiles

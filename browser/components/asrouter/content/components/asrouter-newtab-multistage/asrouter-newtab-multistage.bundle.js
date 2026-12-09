@@ -17854,6 +17854,14 @@ content
 tiles
 ?
 .
+legend
+|
+|
+content
+.
+tiles
+?
+.
 subtitle
 |
 |
@@ -36455,6 +36463,9 @@ carousel
 ]
 )
 pill_nav_label
+:
+localizableThingPropTypes
+legend
 :
 localizableThingPropTypes
 data
