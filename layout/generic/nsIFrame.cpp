@@ -9787,14 +9787,6 @@ HasOpacityInternal
 (
 float
 aThreshold
-const
-nsStyleDisplay
-*
-aStyleDisplay
-const
-nsStyleEffects
-*
-aStyleEffects
 EffectSet
 *
 aEffectSet
@@ -9825,7 +9817,9 @@ argument
 ;
 if
 (
-aStyleEffects
+StyleEffects
+(
+)
 -
 >
 mOpacity
@@ -9833,7 +9827,9 @@ mOpacity
 aThreshold
 |
 |
-aStyleDisplay
+StyleDisplay
+(
+)
 -
 >
 mWillChange
@@ -9970,8 +9966,6 @@ if
 (
 HasOpacity
 (
-disp
-effects
 aEffectSetForOpacity
 )
 )
@@ -16816,8 +16810,6 @@ useOpacity
 =
 HasVisualOpacity
 (
-disp
-effects
 effectSetForOpacity
 )
 &
@@ -60222,9 +60214,6 @@ if
 (
 HasOpacity
 (
-disp
-effects
-nullptr
 )
 )
 {
