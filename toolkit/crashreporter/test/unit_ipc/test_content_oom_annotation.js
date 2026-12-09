@@ -152,17 +152,6 @@ Assert
 ok
 (
 "
-AvailableVirtualMemory
-"
-in
-extra
-)
-;
-Assert
-.
-ok
-(
-"
 TotalPageFile
 "
 in

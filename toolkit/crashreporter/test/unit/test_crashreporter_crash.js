@@ -280,9 +280,6 @@ SystemMemoryUsePercentage
 TotalVirtualMemory
 "
 "
-AvailableVirtualMemory
-"
-"
 AvailablePageFile
 "
 "

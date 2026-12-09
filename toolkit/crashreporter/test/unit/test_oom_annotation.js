@@ -165,12 +165,6 @@ true
 ]
 [
 "
-AvailableVirtualMemory
-"
-false
-]
-[
-"
 TotalPageFile
 "
 false
