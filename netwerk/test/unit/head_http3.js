@@ -662,6 +662,9 @@ h3Route
 http3version
 )
 ;
+return
+h3Port
+;
 }
 function
 makeChan
