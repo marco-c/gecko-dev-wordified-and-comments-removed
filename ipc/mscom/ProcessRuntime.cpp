@@ -977,7 +977,15 @@ ProcessCategory
 GeckoBrowserParent
 :
 return
+static_cast
+<
+COINIT
+>
+(
 COINIT_APARTMENTTHREADED
+|
+COINIT_DISABLE_OLE1DDE
+)
 ;
 case
 ProcessCategory
