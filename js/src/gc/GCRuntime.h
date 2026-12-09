@@ -5295,6 +5295,11 @@ resetDelayedMarking
 (
 )
 ;
+void
+resetMarkingWork
+(
+)
+;
 template
 <
 typename
