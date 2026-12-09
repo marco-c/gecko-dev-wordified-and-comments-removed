@@ -936,6 +936,9 @@ document
 >
 InsertAnonymousContent
 (
+AnonymousContentOptions
+{
+}
 aRv
 )
 ;

@@ -879,6 +879,9 @@ namespace
 dom
 {
 class
+AnonymousContentOptions
+;
+class
 BooleanOrImportNodeOptions
 ;
 class
@@ -4410,6 +4413,10 @@ AnonymousContent
 >
 InsertAnonymousContent
 (
+const
+AnonymousContentOptions
+&
+aOptions
 ErrorResult
 &
 )
