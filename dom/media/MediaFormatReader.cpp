@@ -11243,8 +11243,18 @@ mIsHardwareAccelerated
 ;
 }
 }
+}
 if
 (
+aTrack
+=
+=
+TrackInfo
+:
+:
+kVideoTrack
+&
+&
 decoder
 .
 mNumSamplesOutput
@@ -11272,7 +11282,6 @@ LoadDecodeProperties
 (
 )
 ;
-}
 }
 decoder
 .
