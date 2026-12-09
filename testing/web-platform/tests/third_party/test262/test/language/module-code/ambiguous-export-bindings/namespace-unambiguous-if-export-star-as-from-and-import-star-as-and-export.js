@@ -56,6 +56,16 @@ unambiguous
 -
 if
 -
+export
+-
+star
+-
+as
+-
+from
+-
+and
+-
 import
 -
 star
