@@ -3110,6 +3110,13 @@ timeout_factor
 is
 not
 None
+and
+category
+=
+=
+"
+xpcshell
+"
 :
             
 cmd
