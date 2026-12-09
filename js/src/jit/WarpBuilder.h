@@ -194,6 +194,11 @@ DelName
 \
 _
 (
+CloneObject
+)
+\
+_
+(
 SetIntrinsic
 )
 \

@@ -6326,6 +6326,12 @@ case
 JSOp
 :
 :
+AwaitThenYield
+:
+case
+JSOp
+:
+:
 Await
 :
 case
@@ -6840,6 +6846,12 @@ JSOp
 :
 :
 NewObject
+:
+case
+JSOp
+:
+:
+CloneObject
 :
 case
 JSOp

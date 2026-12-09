@@ -2641,6 +2641,17 @@ pc
 ;
 JSObject
 *
+CloneObjectOperation
+(
+JSContext
+*
+cx
+HandleValue
+val
+)
+;
+JSObject
+*
 NewPlainObjectBaselineFallback
 (
 JSContext
