@@ -2634,10 +2634,8 @@ self
 .
 interest
 .
-map_or_else
+map_or
 (
-|
-|
 Interest
 :
 :
