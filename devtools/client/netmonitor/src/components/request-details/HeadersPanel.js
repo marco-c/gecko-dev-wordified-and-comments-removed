@@ -3815,6 +3815,13 @@ type
 "
 filter
 "
+initialValue
+:
+this
+.
+state
+.
+filterText
 onChange
 :
 text
