@@ -2964,6 +2964,7 @@ aCreator
 nsINode
 *
 aIntendedParent
+const
 mozilla
 :
 :
@@ -2980,6 +2981,7 @@ dom
 CustomElementRegistry
 >
 >
+&
 aContextRegistry
 )
 ;
