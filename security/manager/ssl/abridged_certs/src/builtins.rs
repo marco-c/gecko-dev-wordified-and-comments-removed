@@ -76,6 +76,7 @@ trace
 Parsed
 identifier
 {
+id
 :
 #
 02X
@@ -84,10 +85,9 @@ identifier
 as
 index
 {
+index
 }
 "
-id
-index
 )
 ;
 ABRIDGED_CERTS_BUILTINS_HASHES
