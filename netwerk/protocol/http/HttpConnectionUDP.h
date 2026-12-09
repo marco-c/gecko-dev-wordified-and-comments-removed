@@ -355,6 +355,16 @@ NotifyDataWrite
 (
 )
 ;
+[
+[
+nodiscard
+]
+]
+nsresult
+ForceSendNow
+(
+)
+;
 Http3Stats
 GetStats
 (
@@ -371,7 +381,7 @@ aHttpTransaction
 void
 HandleTunnelResponse
 (
-nsHttpTransaction
+nsAHttpTransaction
 *
 aHttpTransaction
 const
