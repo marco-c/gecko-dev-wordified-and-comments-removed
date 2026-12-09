@@ -397,13 +397,6 @@ mutable
 nsCString
 mEmulatorContextId
 ;
-mutable
-JSContext
-*
-mEmulatorTempJSContext
-=
-nullptr
-;
 ContextType
 mContextType
 ;
