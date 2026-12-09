@@ -267,6 +267,7 @@ ChannelListener
 (
 checkRequest
 request
+CL_IGNORE_DELAYS
 )
 ;
 this
