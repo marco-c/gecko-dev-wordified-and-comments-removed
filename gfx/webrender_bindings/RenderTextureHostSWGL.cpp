@@ -855,11 +855,6 @@ empty
 )
 )
 {
-wr_swgl_make_current
-(
-mContext
-)
-;
 for
 (
 const
@@ -1348,7 +1343,7 @@ Get
 )
 -
 >
-GetRenderTexture
+GetRenderTextureForUnlock
 (
 aId
 )
