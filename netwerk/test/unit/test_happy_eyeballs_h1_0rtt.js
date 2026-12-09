@@ -713,7 +713,9 @@ https
 host
 }
 :
-8443
+{
+gTLSServerPort
+}
 /
 ;
 resetCounts
@@ -1227,7 +1229,9 @@ net
 .
 connect
 (
-8443
+{
+gTLSServerPort
+}
 "
 127
 .

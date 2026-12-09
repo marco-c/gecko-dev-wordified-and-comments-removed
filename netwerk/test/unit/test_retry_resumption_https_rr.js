@@ -56,11 +56,6 @@ mjs
 )
 ;
 const
-kAltPort
-=
-8443
-;
-const
 kIllegalParameterHost
 =
 "
@@ -216,7 +211,7 @@ port
 "
 value
 :
-kAltPort
+gTLSServerPort
 }
 ]
 }
