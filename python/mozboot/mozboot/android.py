@@ -1790,7 +1790,7 @@ Path
 Path
 :
     
-sdkmanager
+avdmanager
 =
 "
 avdmanager
@@ -1830,7 +1830,7 @@ CMDLINE_TOOLS_VERSION_STRING
 bin
 "
 /
-sdkmanager
+avdmanager
     
 )
 def
@@ -2732,23 +2732,25 @@ None
 "
 "
     
-Use
+Create
 the
-given
-sdkmanager
-tool
-(
-like
-'
-sdkmanager
-'
-)
-to
-install
-required
+AVD
+described
+by
+|
+avd_manifest
+|
+with
+avdmanager
+apply
+its
+extra
     
-Android
-packages
+config
+and
+optionally
+prewarm
+it
 .
     
 "
@@ -2981,23 +2983,6 @@ emulator_package
     
 ]
     
-if
-not
-no_interactive
-:
-        
-subprocess
-.
-check_call
-(
-args
-env
-=
-env
-)
-        
-return
-    
 sys
 .
 stdout
@@ -3006,66 +2991,30 @@ flush
 (
 )
     
-proc
-=
 subprocess
 .
-Popen
+run
 (
 args
-stdin
+input
 =
-subprocess
-.
-PIPE
-env
-=
-env
-)
-    
-proc
-.
-communicate
-(
 b
 "
 no
 \
 n
 "
-)
-    
-retcode
-=
-proc
-.
-poll
-(
-)
-    
 if
-retcode
-:
-        
-cmd
+no_interactive
+else
+None
+env
 =
-args
-[
-0
-]
-        
-e
+env
+check
 =
-subprocess
-.
-CalledProcessError
-(
-retcode
-cmd
+True
 )
-        
-raise
-e
     
 avd_path
 =
@@ -3186,8 +3135,6 @@ wrong
 )
     
 if
-avd_manifest
-and
 "
 emulator_prewarm
 "
