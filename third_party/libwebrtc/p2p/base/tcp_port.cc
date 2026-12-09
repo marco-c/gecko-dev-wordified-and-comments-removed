@@ -471,12 +471,10 @@ tcptype
 TCPTYPE_ACTIVE_STR
 &
 &
+origin
 !
-address
-.
-is_prflx
-(
-)
+=
+ORIGIN_THIS_PORT
 )
 |
 |
