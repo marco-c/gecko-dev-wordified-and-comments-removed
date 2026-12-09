@@ -2107,6 +2107,16 @@ aReflowInput
 )
 const
 ;
+bool
+CanBreakBefore
+(
+const
+ReflowInput
+&
+aReflowInput
+)
+const
+;
 void
 DisplaySelectionOverlay
 (
