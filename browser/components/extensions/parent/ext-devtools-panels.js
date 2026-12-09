@@ -2420,6 +2420,7 @@ cb
 }
 setExpressionResult
 (
+targetFront
 expressionResult
 rootTitle
 )
@@ -2451,6 +2452,7 @@ extensionSidebar
 .
 setExpressionResult
 (
+targetFront
 expressionResult
 rootTitle
 )
@@ -2473,6 +2475,7 @@ extensionSidebar
 .
 setExpressionResult
 (
+targetFront
 expressionResult
 rootTitle
 )
@@ -2964,6 +2967,7 @@ sidebar
 .
 setExpressionResult
 (
+target
 evalResult
 rootTitle
 )

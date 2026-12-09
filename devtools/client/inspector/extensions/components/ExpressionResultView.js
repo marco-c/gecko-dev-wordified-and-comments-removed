@@ -254,6 +254,11 @@ rootTitle
 PropTypes
 .
 string
+targetFront
+:
+PropTypes
+.
+object
 expressionResult
 :
 PropTypes
@@ -295,6 +300,7 @@ render
 {
 const
 {
+targetFront
 expressionResult
 serviceContainer
 rootTitle
@@ -344,6 +350,7 @@ SHORT
 disabledFocus
 :
 true
+targetFront
 roots
 :
 [
