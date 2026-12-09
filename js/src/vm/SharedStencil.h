@@ -93,9 +93,9 @@ h
 #
 include
 "
-ds
+frontend
 /
-TypedIndex
+SourceNotes
 .
 h
 "
@@ -104,7 +104,7 @@ include
 "
 frontend
 /
-SourceNotes
+TypedIndex
 .
 h
 "
@@ -209,6 +209,9 @@ class
 GCThingIndex
 :
 public
+frontend
+:
+:
 TypedIndex
 <
 GCThingIndexType
@@ -217,6 +220,9 @@ GCThingIndexType
 using
 Base
 =
+frontend
+:
+:
 TypedIndex
 <
 GCThingIndexType

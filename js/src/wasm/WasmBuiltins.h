@@ -229,7 +229,6 @@ FailOnNegI32
 FailOnMaxI32
 FailOnNullPtr
 FailOnInvalidRef
-FailOnInstanceFlag
 }
 ;
 static
