@@ -750,6 +750,15 @@ RTC_RUN_ON
 network_thread_
 )
 ;
+void
+ApplyFrameTransformer
+(
+)
+RTC_RUN_ON
+(
+network_thread_
+)
+;
 const
 scoped_refptr
 <
