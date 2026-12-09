@@ -1791,12 +1791,18 @@ def
 ReadUrlContent
 (
 url
+                   
 retry_limit
 =
-3
+7
+                   
 retry_delay_seconds
 =
 5
+                   
+max_retry_delay_seconds
+=
+60
 )
 :
     
@@ -1814,6 +1820,28 @@ the
 contents
 with
 retries
+.
+    
+Retries
+use
+exponential
+backoff
+because
+a
+freshly
+landed
+commit
+can
+    
+briefly
+404
+on
+Gitiles
+while
+it
+replicates
+across
+GoB
 .
     
 Args
@@ -1837,11 +1865,23 @@ attempts
       
 retry_delay_seconds
 :
-Delay
+Initial
+delay
 between
 retries
 in
 seconds
+.
+      
+max_retry_delay_seconds
+:
+Upper
+bound
+for
+the
+delay
+between
+retries
 .
     
 Returns
@@ -1857,8 +1897,12 @@ lines
 "
 "
     
+delay
+=
+retry_delay_seconds
+    
 for
-_
+attempt
 in
 range
 (
@@ -1923,11 +1967,29 @@ url
 e
 )
             
+if
+attempt
+<
+retry_limit
+-
+1
+:
+                
 time
 .
 sleep
 (
-retry_delay_seconds
+delay
+)
+                
+delay
+=
+min
+(
+delay
+*
+2
+max_retry_delay_seconds
 )
         
 finally
