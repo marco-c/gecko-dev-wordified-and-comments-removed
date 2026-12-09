@@ -216,11 +216,6 @@ GeneralPattern
 ;
 }
 }
-bool
-NS_SVGNewGetBBoxEnabled
-(
-)
-;
 namespace
 mozilla
 {
