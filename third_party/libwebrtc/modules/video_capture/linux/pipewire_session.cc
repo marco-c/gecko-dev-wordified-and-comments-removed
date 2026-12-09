@@ -2170,6 +2170,7 @@ InitializePipeWire
 (
 )
 )
+{
 Finish
 (
 VideoCaptureOptions
@@ -2181,6 +2182,9 @@ Status
 UNAVAILABLE
 )
 ;
+return
+;
+}
 if
 (
 !
