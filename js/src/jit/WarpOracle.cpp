@@ -5659,6 +5659,12 @@ JSOp
 :
 CreateSuppressedError
 :
+case
+JSOp
+:
+:
+CloneObject
+:
 break
 ;
 #
