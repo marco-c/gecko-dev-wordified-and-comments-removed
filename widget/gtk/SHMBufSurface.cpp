@@ -8,6 +8,15 @@ h
 #
 include
 <
+libdrm
+/
+drm_fourcc
+.
+h
+>
+#
+include
+<
 string
 .
 h
@@ -2483,7 +2492,7 @@ colorDepth
 ;
 mFOURCCFormat
 =
-VA_FOURCC_I420
+DRM_FORMAT_YUV420
 ;
 mBufferPlaneCount
 =

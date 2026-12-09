@@ -12,6 +12,11 @@ h
 #
 include
 <
+algorithm
+>
+#
+include
+<
 dlfcn
 .
 h
@@ -19,7 +24,11 @@ h
 #
 include
 <
-algorithm
+libdrm
+/
+drm_fourcc
+.
+h
 >
 #
 include
@@ -936,7 +945,7 @@ formats
 >
 GetFormat
 (
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 true
 )
 )
@@ -969,7 +978,7 @@ formats
 >
 GetFormat
 (
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 false
 )
 ;
@@ -1005,7 +1014,7 @@ format
 new
 DRMFormat
 (
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 )
 ;
 }
@@ -1415,7 +1424,7 @@ aFormats
 >
 GetFormat
 (
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 true
 )
 )
@@ -1457,7 +1466,7 @@ aFormats
 >
 GetFormat
 (
-GBM_FORMAT_ARGB8888
+DRM_FORMAT_ARGB8888
 false
 )
 )
