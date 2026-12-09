@@ -78547,10 +78547,6 @@ backend
 ?
 :
 string
-backend_source_revision
-?
-:
-string
 cached_input_tokens
 ?
 :
