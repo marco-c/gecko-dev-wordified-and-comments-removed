@@ -1242,7 +1242,7 @@ mThread
 ;
 }
 void
-ResetMainThread
+SetThread
 (
 nsIThread
 *
