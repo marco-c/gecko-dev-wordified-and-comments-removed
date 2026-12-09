@@ -1820,9 +1820,6 @@ useANGLE
 useDComp
 useLayerCompositor
 useCompositorWnd
-false
-false
-false
 supportsD3D11NV12
 syncHandle
 )
