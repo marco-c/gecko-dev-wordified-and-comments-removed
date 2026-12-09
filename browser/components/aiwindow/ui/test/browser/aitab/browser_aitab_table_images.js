@@ -10,8 +10,7 @@ new
 URL
 (
 "
-.
-.
+page
 /
 test_aitab_table_page
 .
