@@ -997,6 +997,13 @@ ABINonArgReg3
 static
 constexpr
 Register
+WasmTailCallSecondScratchReg
+=
+r8
+;
+static
+constexpr
+Register
 WasmJitEntryReturnScratch
 =
 r5
