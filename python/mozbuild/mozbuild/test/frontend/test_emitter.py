@@ -5019,21 +5019,6 @@ zlib
 path
 "
 ]
-                
-"
-MOZ_PIXMAN_CFLAGS
-"
-:
-[
-"
--
-I
-/
-pixman
-/
-path
-"
-]
             
 }
         
@@ -5148,15 +5133,6 @@ path
 I
 /
 zlib
-/
-path
-"
-                
-"
--
-I
-/
-pixman
 /
 path
 "

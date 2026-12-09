@@ -1447,10 +1447,6 @@ MOZ_PNG_CFLAGS
 "
 MOZ_ZLIB_CFLAGS
 "
-                
-"
-MOZ_PIXMAN_CFLAGS
-"
             
 )
 :
