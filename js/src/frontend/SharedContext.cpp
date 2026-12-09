@@ -221,6 +221,10 @@ inNestedClassBody_
 (
 false
 )
+inNestedClassHeritage_
+(
+false
+)
 localStrict
 (
 false
@@ -888,6 +892,15 @@ enclosing
 -
 >
 isInNestedClassBody
+(
+)
+;
+inNestedClassHeritage_
+=
+enclosing
+-
+>
+isInNestedClassHeritage
 (
 )
 ;

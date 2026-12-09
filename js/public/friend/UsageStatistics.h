@@ -478,7 +478,14 @@ OptimizePromiseLookupFuse
 _
 (
 SUPER_CALL_IN_NESTED_CLASS_COMPUTED_KEY
+\
 SuperCallInNestedClassComputedKey
+)
+\
+_
+(
+SUPER_CALL_IN_NESTED_CLASS_HERITAGE
+SuperCallInNestedClassHeritage
 )
 #
 define

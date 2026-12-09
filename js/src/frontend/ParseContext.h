@@ -2351,6 +2351,11 @@ isInNestedClassBody
 )
 ;
 bool
+isInNestedClassHeritage
+(
+)
+;
+bool
 computeAnnexBAppliesToLexicalFunctionInInnermostScope
 (
 FunctionBox
