@@ -546,10 +546,6 @@ artifact
 "
         
 "
-browsertime
-"
-        
-"
 build
 -
 car
