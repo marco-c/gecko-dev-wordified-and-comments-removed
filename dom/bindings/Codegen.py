@@ -117837,6 +117837,8 @@ h
 ]
 =
 hasCode
+or
+unionStructs
         
 bindingHeaders
 [
