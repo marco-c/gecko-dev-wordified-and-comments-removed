@@ -98,6 +98,7 @@ package
 device
 log
 remoteLogFile
+selectedProcess
 )
 :
         
@@ -129,8 +130,35 @@ self
 .
 selectedProcess
 =
--
-1
+selectedProcess
+        
+self
+.
+process_name
+=
+f
+"
+{
+self
+.
+package
+}
+:
+xpcshell
+{
+selectedProcess
+}
+"
+        
+self
+.
+killed
+=
+threading
+.
+Event
+(
+)
     
 classmethod
     
@@ -207,6 +235,41 @@ self
 )
 :
         
+"
+"
+"
+Kill
+the
+process
+and
+end
+wait
+(
+)
+:
+the
+slot
+may
+already
+belong
+to
+the
+        
+next
+test
+.
+"
+"
+"
+        
+self
+.
+killed
+.
+set
+(
+)
+        
 self
 .
 device
@@ -230,7 +293,6 @@ launch_service
 self
 extra_args
 env
-selectedProcess
 test_name
 =
 None
@@ -377,25 +439,6 @@ retries
 =
 1
         
-self
-.
-process_name
-=
-self
-.
-package
-+
-(
-"
-:
-xpcshell
-%
-d
-"
-%
-selectedProcess
-)
-        
 retries
 =
 20
@@ -455,8 +498,19 @@ process_name
             
 self
 .
-kill
+device
+.
+pkill
 (
+self
+.
+process_name
+sig
+=
+9
+attempts
+=
+1
 )
             
 time
@@ -513,6 +567,32 @@ pid
             
 )
         
+if
+self
+.
+killed
+.
+is_set
+(
+)
+:
+            
+raise
+Exception
+(
+f
+"
+{
+test_name
+}
+|
+timed
+out
+before
+launch
+"
+)
+        
 self
 .
 device
@@ -526,16 +606,16 @@ package
             
 activity_name
 =
-(
+f
 "
 XpcshellTestRunnerService
 i
-%
-d
-"
-%
+{
+self
+.
 selectedProcess
-)
+}
+"
             
 moz_env
 =
@@ -615,14 +695,29 @@ retries
 =
 1
             
-time
+if
+self
 .
-sleep
+killed
+.
+wait
 (
 interval
 )
+:
+                
+break
         
 if
+not
+self
+.
+killed
+.
+is_set
+(
+)
+and
 not
 self
 .
@@ -682,12 +777,18 @@ process_name
 )
 :
             
-time
+if
+self
 .
-sleep
+killed
+.
+wait
 (
 interval
 )
+:
+                
+break
             
 timer
 +
@@ -766,6 +867,15 @@ break
         
 return
 status
+and
+not
+self
+.
+killed
+.
+is_set
+(
+)
     
 property
     
@@ -2002,6 +2112,56 @@ return
 xpcsCmd
     
 def
+run
+(
+self
+)
+:
+        
+self
+.
+rpm
+=
+RemoteProcessMonitor
+(
+            
+"
+org
+.
+mozilla
+.
+geckoview
+.
+test_runner
+"
+            
+self
+.
+device
+            
+self
+.
+log
+            
+self
+.
+remoteLogFile
+            
+self
+.
+selectedProcess
+        
+)
+        
+super
+(
+)
+.
+run
+(
+)
+    
+def
 killTimeout
 (
 self
@@ -2036,35 +2196,6 @@ None
 )
 :
         
-rpm
-=
-RemoteProcessMonitor
-(
-            
-"
-org
-.
-mozilla
-.
-geckoview
-.
-test_runner
-"
-            
-self
-.
-device
-            
-self
-.
-log
-            
-self
-.
-remoteLogFile
-        
-)
-        
 startTime
 =
 datetime
@@ -2080,11 +2211,12 @@ try
             
 pid
 =
+self
+.
 rpm
 .
 launch_service
 (
-                
 cmd
 [
 1
@@ -2093,13 +2225,9 @@ cmd
 self
 .
 env
-self
-.
-selectedProcess
 test_name
 =
 test_name
-            
 )
         
 except
@@ -2181,6 +2309,8 @@ pid
 )
         
 if
+self
+.
 rpm
 .
 wait
@@ -2460,16 +2590,12 @@ proc
 )
 :
         
-return
 self
 .
-device
+rpm
 .
-pkill
+kill
 (
-"
-xpcshell
-"
 )
     
 def
