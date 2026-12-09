@@ -439,7 +439,6 @@ virtual
 bool
 IsUsefulData
 (
-const
 RefPtr
 <
 MediaData
