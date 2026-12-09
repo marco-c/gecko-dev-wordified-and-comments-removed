@@ -79,11 +79,7 @@ import
 call
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -94,6 +90,8 @@ abspath
 __file__
 )
 )
+.
+parent
 VIRTUALENV
 =
 "
@@ -291,7 +289,10 @@ site
 -
 packages
 "
+str
+(
 here
+)
 ]
 )
     
@@ -321,8 +322,12 @@ site
 -
 packages
 "
+str
+(
 here
+)
 ]
+            
 stdin
 =
 subprocess

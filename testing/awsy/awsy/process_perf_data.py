@@ -14,11 +14,9 @@ import
 Path
 AWSY_PATH
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -28,6 +26,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 if
 AWSY_PATH

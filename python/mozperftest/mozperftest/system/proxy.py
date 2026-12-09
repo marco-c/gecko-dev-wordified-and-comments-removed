@@ -57,14 +57,14 @@ proxy
 )
 HERE
 =
-os
+pathlib
 .
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 class
 OutputHandler
 :
@@ -533,7 +533,7 @@ it
 s
 a
 zip
-fle
+file
 .
 "
         

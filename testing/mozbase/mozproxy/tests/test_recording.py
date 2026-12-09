@@ -27,14 +27,12 @@ firefox_binary
 tempdir
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 os
 .
 environ
@@ -46,13 +44,11 @@ MOZPROXY_DIR
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
-)
 )
 def
 get_status_code
@@ -168,12 +164,12 @@ recording_file
 =
 str
 (
-Path
-(
 here
+/
 "
 files
 "
+/
 "
 .
 "
@@ -186,7 +182,6 @@ filename
 zip
 "
 ]
-)
 )
 )
     

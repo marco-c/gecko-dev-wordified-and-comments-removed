@@ -4449,15 +4449,16 @@ self
 .
 talos_path
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 self
 .
 talos_json
+)
+.
+parent
 )
             
 if
@@ -5657,16 +5658,14 @@ str
 Path
 (
                     
-os
-.
-path
-.
-dirname
+Path
 (
 self
 .
 talos_path
 )
+.
+parent
                     
 "
 config

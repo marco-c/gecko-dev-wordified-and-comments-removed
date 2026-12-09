@@ -67,21 +67,15 @@ transform_platform
 )
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 __file__
 )
+.
+parent
 mitm_folder
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -92,6 +86,8 @@ realpath
 __file__
 )
 )
+.
+parent
 MITMDUMP_COMMAND_TIMEOUT
 =
 30
@@ -1620,15 +1616,14 @@ manifest
 str
 (
             
-Path
-(
-                
 here
-                
+            
+/
 "
 manifests
 "
-                
+            
+/
 f
 "
 mitmproxy
@@ -1656,8 +1651,6 @@ platform
 .
 manifest
 "
-            
-)
         
 )
         
@@ -2923,12 +2916,12 @@ scripts
                     
 str
 (
-Path
-(
 mitm_folder
+/
 "
 scripts
 "
+/
 "
 inject
 -
@@ -2936,7 +2929,6 @@ deterministic
 .
 py
 "
-)
 )
                 
 ]
@@ -3275,13 +3267,12 @@ path
 .
 normpath
 (
-                        
-Path
-(
 mitm_folder
+/
 "
 scripts
 "
+/
 "
 nav
 -
@@ -3289,8 +3280,6 @@ serverplayback
 .
 py
 "
-)
-                    
 )
                 
 ]
@@ -3462,13 +3451,12 @@ path
 .
 normpath
 (
-                        
-Path
-(
 mitm_folder
+/
 "
 scripts
 "
+/
 "
 alt
 -
@@ -3476,8 +3464,6 @@ serverplayback
 .
 py
 "
-)
-                    
 )
                 
 ]
@@ -3633,12 +3619,12 @@ path
 normpath
 (
                         
-Path
-(
 mitm_folder
+/
 "
 scripts
 "
+/
 "
 alternate
 -
@@ -3648,7 +3634,6 @@ replay
 .
 py
 "
-)
                     
 )
                 

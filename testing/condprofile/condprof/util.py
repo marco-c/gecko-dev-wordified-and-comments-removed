@@ -173,26 +173,22 @@ DEFAULT_CUSTOMIZATION
 =
 str
 (
-    
 Path
-(
-os
-.
-path
-.
-dirname
 (
 __file__
 )
+.
+parent
+/
 "
 customization
 "
+/
 "
 default
 .
 json
 "
-)
 )
 STRUCTLOG_PAD_SIZE
 =
@@ -1411,13 +1407,14 @@ try
             
 archivedir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 target
+)
+.
+parent
 )
             
 logger
@@ -1513,14 +1510,12 @@ length
     
 target_dir
 =
-os
-.
-path
-.
-dirname
+Path
 (
 target
 )
+.
+parent
     
 if
 target_dir

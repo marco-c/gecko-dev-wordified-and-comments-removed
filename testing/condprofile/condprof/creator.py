@@ -866,13 +866,14 @@ name
             
 dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 archive_name
+)
+.
+parent
 )
             
 if

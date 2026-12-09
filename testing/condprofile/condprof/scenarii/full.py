@@ -1,8 +1,6 @@
 import
 asyncio
 import
-os
-import
 random
 from
 pathlib
@@ -345,16 +343,12 @@ path
 =
 Path
 (
-os
-.
-path
-.
-dirname
-(
 __file__
 )
+.
+parent
+/
 filename
-)
         
 with
 open

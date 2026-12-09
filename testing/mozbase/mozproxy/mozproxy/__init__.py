@@ -33,11 +33,9 @@ path
 )
 mozproxy_src_dir
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 os
 .
@@ -47,6 +45,9 @@ realpath
 (
 __file__
 )
+)
+.
+parent
 )
 mozproxy_dir
 =

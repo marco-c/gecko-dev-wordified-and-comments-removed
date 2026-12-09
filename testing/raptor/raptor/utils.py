@@ -46,11 +46,7 @@ utils
 )
 here
 =
-os
-.
-path
-.
-dirname
+Path
 (
 os
 .
@@ -61,6 +57,8 @@ realpath
 __file__
 )
 )
+.
+parent
 external_tools_path
 =
 os
