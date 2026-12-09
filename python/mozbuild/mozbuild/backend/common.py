@@ -5960,6 +5960,15 @@ as
 f
 :
             
+if
+len
+(
+source_filenames
+)
+>
+1
+:
+                
 f
 .
 write
