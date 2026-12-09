@@ -765,6 +765,9 @@ frame
 full_policy
 params
 )
+{
+expected
+}
 )
 ;
 assert_result
