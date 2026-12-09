@@ -349,14 +349,6 @@ MacIOSurface
 >
 mSurface
 ;
-protected
-:
-RefPtr
-<
-GLTextureSource
->
-mTextureSource
-;
 }
 ;
 }

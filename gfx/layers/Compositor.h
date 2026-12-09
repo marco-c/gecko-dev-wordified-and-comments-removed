@@ -682,12 +682,6 @@ mRecordFrames
 =
 false
 ;
-private
-:
-static
-LayersBackend
-sBackend
-;
 }
 ;
 typedef
