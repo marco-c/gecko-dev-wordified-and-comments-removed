@@ -43,6 +43,17 @@ common_audio
 /
 signal_processing
 /
+downsample_fast
+.
+h
+"
+#
+include
+"
+common_audio
+/
+signal_processing
+/
 include
 /
 signal_processing_library

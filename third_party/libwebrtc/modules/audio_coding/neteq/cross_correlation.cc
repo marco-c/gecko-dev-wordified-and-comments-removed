@@ -28,9 +28,7 @@ common_audio
 /
 signal_processing
 /
-include
-/
-signal_processing_library
+cross_correlation
 .
 h
 "
