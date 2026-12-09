@@ -17402,6 +17402,12 @@ info
 "
 )
                     
+failCount
+=
+self
+.
+failCount
+                    
 status
 =
 step
@@ -17409,10 +17415,16 @@ step
 )
                     
 if
-status
-is
+self
+.
+failCount
+>
+failCount
+and
 not
-True
+self
+.
+runFailures
 :
                         
 stepResults
