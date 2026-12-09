@@ -679,12 +679,21 @@ gyp_dir_attrs
 .
 no_unified
     
-for
-target
-in
-sorted
-(
+if
+gyp_dir_attrs
+.
+root_targets
+:
         
+selected
+=
+flat_list
+    
+else
+:
+        
+selected
+=
 gyp
 .
 common
@@ -706,6 +715,12 @@ sep
 )
 )
     
+for
+target
+in
+sorted
+(
+selected
 )
 :
         
@@ -2820,7 +2835,9 @@ path
 root_targets
 "
 :
-None
+gyp_dir_attrs
+.
+root_targets
         
 }
         
