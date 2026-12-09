@@ -2170,6 +2170,10 @@ if
 rtx_ssrc
 (
 )
+.
+has_value
+(
+)
 &
 &
 rtx_receive_stream_
@@ -2185,6 +2189,7 @@ receiver_controller
 >
 CreateReceiver
 (
+*
 rtx_ssrc
 (
 )
@@ -4026,6 +4031,10 @@ if
 rtx_ssrc
 (
 )
+.
+has_value
+(
+)
 )
 {
 StreamStatistician
@@ -4037,6 +4046,7 @@ rtp_receive_statistics_
 >
 GetStatistician
 (
+*
 rtx_ssrc
 (
 )
@@ -4308,6 +4318,10 @@ if
 rtx_ssrc
 (
 )
+.
+has_value
+(
+)
 )
 {
 StreamStatistician
@@ -4319,6 +4333,7 @@ rtp_receive_statistics_
 >
 GetStatistician
 (
+*
 rtx_ssrc
 (
 )
@@ -7417,6 +7432,7 @@ receiver_controller_
 >
 CreateReceiver
 (
+*
 rtx_ssrc
 (
 )

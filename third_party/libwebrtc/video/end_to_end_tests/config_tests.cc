@@ -6,6 +6,11 @@ map
 #
 include
 <
+optional
+>
+#
+include
+<
 vector
 >
 #
@@ -540,7 +545,10 @@ negotiated
 ;
 EXPECT_EQ
 (
-0U
+std
+:
+:
+nullopt
 default_receive_config
 .
 rtp

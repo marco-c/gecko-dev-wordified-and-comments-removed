@@ -1505,6 +1505,15 @@ red_type
 <
 red_payload_type
 ;
+if
+(
+rtx_ssrc
+.
+has_value
+(
+)
+)
+{
 ss
 <
 <
@@ -1514,8 +1523,10 @@ rtx_ssrc
 "
 <
 <
+*
 rtx_ssrc
 ;
+}
 ss
 <
 <

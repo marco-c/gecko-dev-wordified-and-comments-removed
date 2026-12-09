@@ -1081,10 +1081,14 @@ red_payload_type
 -
 1
 ;
+std
+:
+:
+optional
+<
 uint32_t
+>
 rtx_ssrc
-=
-0
 ;
 bool
 protected_by_flexfec
