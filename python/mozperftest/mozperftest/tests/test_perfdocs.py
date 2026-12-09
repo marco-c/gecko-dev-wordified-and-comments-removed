@@ -5104,9 +5104,23 @@ yaml_content
 =
 read_yaml
 (
+        
 pathlib
 .
 Path
+(
+            
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+join
 (
 perfdocs_tree
 [
@@ -5121,6 +5135,10 @@ yml
 "
 ]
 )
+)
+        
+)
+    
 )
     
 suites

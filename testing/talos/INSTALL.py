@@ -56,10 +56,6 @@ import
 urllib
 .
 request
-from
-pathlib
-import
-Path
 try
 :
     
@@ -79,16 +75,21 @@ import
 call
 here
 =
-Path
+os
+.
+path
+.
+dirname
+(
+os
+.
+path
+.
+abspath
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 VIRTUALENV
 =
 "
@@ -155,7 +156,11 @@ path
 .
 isfile
 (
-Path
+os
+.
+path
+.
+join
 (
 dir
 path
@@ -164,13 +169,14 @@ path
 :
             
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dir
 path
-)
 )
         
 if
@@ -180,7 +186,11 @@ path
 .
 isfile
 (
-Path
+os
+.
+path
+.
+join
 (
 dir
 path
@@ -194,9 +204,11 @@ exe
 :
             
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dir
 path
@@ -205,7 +217,6 @@ path
 .
 exe
 "
-)
 )
 def
 main
@@ -224,7 +235,11 @@ argv
     
 setup_py
 =
-Path
+os
+.
+path
+.
+join
 (
 here
 "
@@ -235,10 +250,13 @@ py
 )
     
 assert
-setup_py
+os
+.
+path
 .
 exists
 (
+setup_py
 )
 "
 setup
@@ -283,10 +301,7 @@ site
 -
 packages
 "
-str
-(
 here
-)
 ]
 )
     
@@ -316,12 +331,8 @@ site
 -
 packages
 "
-str
-(
 here
-)
 ]
-            
 stdin
 =
 subprocess
@@ -370,17 +381,24 @@ Scripts
         
 bindir
 =
-Path
+os
+.
+path
+.
+join
 (
 here
 i
 )
         
 if
-bindir
+os
+.
+path
 .
 exists
 (
+bindir
 )
 :
             
@@ -418,17 +436,24 @@ exe
         
 virtualenv_python
 =
-Path
+os
+.
+path
+.
+join
 (
 bindir
 i
 )
         
 if
-virtualenv_python
+os
+.
+path
 .
 exists
 (
+virtualenv_python
 )
 :
             
@@ -451,13 +476,13 @@ found
 call
 (
 [
-str
+os
+.
+path
+.
+abspath
 (
 virtualenv_python
-.
-absolute
-(
-)
 )
 "
 setup

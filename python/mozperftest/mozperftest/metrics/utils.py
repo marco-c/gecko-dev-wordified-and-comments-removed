@@ -475,15 +475,14 @@ output
     
 path
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 path
 file
-)
 )
     
 with

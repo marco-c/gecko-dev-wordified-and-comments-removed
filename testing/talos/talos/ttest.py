@@ -77,10 +77,6 @@ import
 sys
 import
 time
-from
-pathlib
-import
-Path
 import
 mozcrash
 import
@@ -363,9 +359,11 @@ None
         
 minidump_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 setup
 .
@@ -373,7 +371,6 @@ profile_dir
 "
 minidumps
 "
-)
 )
         
 counters
@@ -408,7 +405,11 @@ resolution
         
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -419,8 +420,6 @@ realpath
 __file__
 )
 )
-.
-parent
         
 if
 test_config
@@ -433,13 +432,19 @@ mainthread
             
 mainthread_io
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 mainthread_io
 .
 log
 "
+)
             
 setup
 .
@@ -450,10 +455,7 @@ MOZ_MAIN_THREAD_IO_LOG
 "
 ]
 =
-str
-(
 mainthread_io
-)
         
 if
 test_config
@@ -758,7 +760,11 @@ reinstall
                     
 origin
 =
-Path
+os
+.
+path
+.
+join
 (
 test_config
 [
@@ -771,7 +777,11 @@ keep
                     
 dest
 =
-Path
+os
+.
+path
+.
+join
 (
 setup
 .
@@ -1095,35 +1105,54 @@ mainthread
                     
 rawlog
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 mainthread_io
 .
 log
 "
+)
                     
 if
-rawlog
+os
+.
+path
 .
 exists
 (
+rawlog
 )
 :
                         
 processedlog
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 mainthread_io
 .
 json
 "
+)
                         
 xre_path
 =
-Path
+os
+.
+path
+.
+dirname
 (
 browser_config
 [
@@ -1132,47 +1161,33 @@ browser_path
 "
 ]
 )
-.
-parent
                         
 mtio_py
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 mainthreadio
 .
 py
 "
+)
                         
 command
 =
 [
-                            
 "
 python
 "
-                            
-str
-(
 mtio_py
-)
-                            
-str
-(
 rawlog
-)
-                            
-str
-(
 processedlog
-)
-                            
-str
-(
 xre_path
-)
-                        
 ]
                         
 mtio
@@ -1253,10 +1268,7 @@ mozfile
 .
 remove
 (
-str
-(
 rawlog
-)
 )
                 
 if
@@ -1331,9 +1343,11 @@ mozfile
 .
 remove
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 setup
 .
@@ -1341,38 +1355,30 @@ profile_dir
 fname
 )
 )
-)
                 
 if
 (
                     
-browser_config
-[
-"
-error_filename
-"
-]
-                    
-and
-Path
-(
-browser_config
-[
-"
-error_filename
-"
-]
-)
+os
+.
+path
 .
 exists
 (
+browser_config
+[
+"
+error_filename
+"
+]
 )
-                
-)
+                    
 or
 mainthread_error_count
 >
 0
+                
+)
 :
                     
 raise

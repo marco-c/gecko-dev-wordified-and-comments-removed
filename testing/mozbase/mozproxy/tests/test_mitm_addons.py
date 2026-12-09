@@ -3,10 +3,6 @@ json
 import
 os
 from
-pathlib
-import
-Path
-from
 unittest
 import
 mock
@@ -14,12 +10,14 @@ import
 mozunit
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 os
 .
 environ
@@ -29,10 +27,13 @@ MOZPROXY_DIR
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
@@ -115,11 +116,13 @@ options
 .
 save_stream_file
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
 os
 .
 environ
@@ -133,7 +136,6 @@ http_protocol_recording_done
 .
 mp
 "
-)
     
 )
     
@@ -211,8 +213,13 @@ done
     
 json_path
 =
-Path
+os
+.
+path
+.
+join
 (
+        
 os
 .
 environ
@@ -226,13 +233,17 @@ http_protocol_recording_done
 .
 json
 "
+    
 )
     
 assert
-json_path
+os
+.
+path
 .
 exists
 (
+json_path
 )
     
 with
@@ -341,11 +352,13 @@ options
 .
 save_stream_file
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
 os
 .
 environ
@@ -359,7 +372,6 @@ http_protocol_recording_done
 .
 mp
 "
-)
     
 )
     

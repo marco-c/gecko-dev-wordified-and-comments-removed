@@ -43,7 +43,11 @@ import
 source_path_mapping_args
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -54,8 +58,6 @@ realpath
 __file__
 )
 )
-.
-parent
 LOG
 =
 RaptorLogger
@@ -337,13 +339,14 @@ iteration
 )
     
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 folder_name
 profile_name
-)
 )
 def
 _profile_archive_paths
@@ -474,14 +477,15 @@ name
             
 path_in_zip
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 folder_name
 alias
 profile_name
-)
 )
             
 dedup_index
@@ -496,11 +500,13 @@ used_archive_paths
                 
 path_in_zip
 =
-str
+os
+.
+path
+.
+join
 (
                     
-Path
-(
 folder_name
 f
 "
@@ -513,7 +519,6 @@ dedup_index
 }
 "
 profile_name
-)
                 
 )
                 
@@ -977,7 +982,11 @@ None
             
 profiling_dir
 =
-Path
+os
+.
+path
+.
+join
 (
 topdir
 "
@@ -1055,13 +1064,14 @@ main
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 result_dir
 filename
-)
 )
                 
 elif
@@ -1084,13 +1094,14 @@ cold
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 result_dir
 filename
-)
 )
                 
 elif
@@ -1113,13 +1124,14 @@ warm
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 result_dir
 filename
-)
 )
                 
 if
@@ -1427,12 +1439,14 @@ f
                 
 results_dir
 =
-Path
+os
+.
+path
+.
+dirname
 (
 results_json
 )
-.
-parent
                 
 for
 entry
@@ -1471,13 +1485,14 @@ append
 path
 "
 :
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 results_dir
 rel_profile_path
-)
 )
                                 
 "
@@ -1558,15 +1573,16 @@ append
 path
 "
 :
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 temp_profile_dir
 profile
-)
 )
                     
 "

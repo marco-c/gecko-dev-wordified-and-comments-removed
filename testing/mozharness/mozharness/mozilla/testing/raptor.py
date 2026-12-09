@@ -140,54 +140,58 @@ TestingMixin
 testing_config_options
 scripts_path
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
+(
+os
+.
+path
+.
+dirname
 (
 mozharness
 .
 __file__
 )
-.
-parent
-.
-parent
-.
-absolute
-(
 )
 )
 external_tools_path
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 scripts_path
 "
 external_tools
 "
 )
-)
 here
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
-)
-.
-parent
-.
-absolute
-(
 )
 )
 RaptorErrorList
@@ -5761,13 +5765,13 @@ abs_blob_upload_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
             
-pathlib
-.
-Path
-(
 abs_dirs
 [
 "
@@ -5777,7 +5781,6 @@ abs_work_dir
 "
 blobber_upload_dir
 "
-)
         
 )
         
@@ -5788,13 +5791,13 @@ abs_test_install_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
             
-pathlib
-.
-Path
-(
 abs_dirs
 [
 "
@@ -5804,7 +5807,6 @@ abs_work_dir
 "
 tests
 "
-)
         
 )
         
@@ -5815,21 +5817,20 @@ abs_app_install_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
             
-pathlib
-.
-Path
-(
-                
 abs_dirs
 [
 "
 abs_work_dir
 "
 ]
-                
+            
 self
 .
 config
@@ -5844,8 +5845,6 @@ or
 "
 application
 "
-            
-)
         
 )
         
@@ -5882,14 +5881,13 @@ abs_sdk_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 work_dir
 self
 .
@@ -5908,8 +5906,6 @@ sdk
 linux
 "
 )
-                
-)
             
 )
             
@@ -5920,14 +5916,13 @@ abs_avds_dir
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 work_dir
 self
 .
@@ -5943,8 +5938,6 @@ android
 -
 device
 "
-)
-                
 )
             
 )
@@ -6873,17 +6866,15 @@ Progra
                 
 if
 not
-pathlib
+os
 .
-Path
+path
+.
+exists
 (
 self
 .
 chromium_dist_path
-)
-.
-exists
-(
 )
 :
                     
@@ -6990,17 +6981,15 @@ yet
 )
             
 if
-pathlib
+os
 .
-Path
+path
+.
+exists
 (
 self
 .
 chromium_dist_path
-)
-.
-exists
-(
 )
 :
                 
@@ -7116,9 +7105,11 @@ path
 normpath
 (
             
-pathlib
+os
 .
-Path
+path
+.
+abspath
 (
 os
 .
@@ -7128,10 +7119,6 @@ environ
 MOZ_FETCHES_DIR
 "
 ]
-)
-.
-absolute
-(
 )
         
 )
@@ -7150,14 +7137,13 @@ self
 .
 chromium_dist_path
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 self
 .
 chromium_dist_dest
@@ -7169,8 +7155,6 @@ chromium_dist
 [
 mac
 ]
-                
-)
             
 )
         
@@ -7188,14 +7172,13 @@ self
 .
 chromium_dist_path
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 self
 .
 chromium_dist_dest
@@ -7207,8 +7190,6 @@ chromium_dist
 [
 linux
 ]
-                
-)
             
 )
         
@@ -7219,14 +7200,13 @@ self
 .
 chromium_dist_path
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 self
 .
 chromium_dist_dest
@@ -7238,8 +7218,6 @@ chromium_dist
 [
 win
 ]
-                
-)
             
 )
         
@@ -7284,17 +7262,15 @@ chromium_dist_path
 )
         
 if
-pathlib
+os
 .
-Path
+path
+.
+exists
 (
 self
 .
 chromium_dist_path
-)
-.
-exists
-(
 )
 :
             
@@ -9294,13 +9270,13 @@ self
 .
 raptor_path
 =
-str
+os
+.
+path
+.
+join
 (
             
-pathlib
-.
-Path
-(
 self
 .
 query_abs_dirs
@@ -9314,7 +9290,6 @@ abs_test_install_dir
 "
 raptor
 "
-)
         
 )
         
@@ -9335,11 +9310,11 @@ self
 .
 raptor_path
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -9350,7 +9325,6 @@ testing
 "
 raptor
 "
-)
 )
     
 def
@@ -9531,30 +9505,30 @@ self
 return
 [
             
-str
+os
+.
+path
+.
+abspath
 (
                 
-pathlib
+os
 .
-Path
+path
+.
+join
 (
+                    
 self
 .
 raptor_path
-)
+"
 .
-parent
 .
-absolute
-(
-)
-                
-/
+"
 "
 config
 "
-                
-/
 "
 requirements
 -
@@ -9562,6 +9536,8 @@ raptor
 .
 txt
 "
+                
+)
             
 )
         
@@ -9671,15 +9647,13 @@ platform_name
 (
 )
 and
-pathlib
+os
 .
-Path
-(
-_python_interp
-)
+path
 .
 exists
 (
+_python_interp
 )
 :
             
@@ -9695,15 +9669,13 @@ self
 .
 run_local
 and
-pathlib
+os
 .
-Path
-(
-_virtualenv_path
-)
+path
 .
 exists
 (
+_virtualenv_path
 )
 :
             
@@ -9740,11 +9712,11 @@ platform_name
                 
 _path
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 _virtualenv_path
 "
@@ -9756,27 +9728,25 @@ site
 packages
 "
 )
-)
             
 else
 :
                 
 _path
 =
-str
+os
+.
+path
+.
+join
 (
                     
-pathlib
-.
-Path
-(
-                        
 _virtualenv_path
-                        
+                    
 "
 lib
 "
-                        
+                    
 os
 .
 path
@@ -9785,14 +9755,12 @@ basename
 (
 _python_interp
 )
-                        
+                    
 "
 site
 -
 packages
 "
-                    
-)
                 
 )
             
@@ -9831,27 +9799,25 @@ txt
         
 raptor_requirements
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
 raptor_path
 requirements_file
 )
-)
         
 common_requirements
 =
-str
-(
-            
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -9863,8 +9829,6 @@ common
 .
 txt
 "
-)
-        
 )
         
 self
@@ -10141,9 +10105,11 @@ platform_name
         
 btime_cache
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -10168,14 +10134,23 @@ platform
             
 path_to_ffmpeg
 =
+os
+.
+path
+.
+join
+(
+                
 btime_cache
-/
+                
 FFMPEG_LOCAL_CACHE
 [
 "
 mac
 "
 ]
+            
+)
         
 elif
 "
@@ -10187,14 +10162,23 @@ platform
             
 path_to_ffmpeg
 =
+os
+.
+path
+.
+join
+(
+                
 btime_cache
-/
+                
 FFMPEG_LOCAL_CACHE
 [
 "
 linux
 "
 ]
+            
+)
         
 elif
 "
@@ -10206,24 +10190,36 @@ platform
             
 path_to_ffmpeg
 =
+os
+.
+path
+.
+join
+(
+                
 btime_cache
-/
+                
 FFMPEG_LOCAL_CACHE
 [
 "
 win
 "
 ]
-/
+                
 "
 bin
 "
+            
+)
         
 if
-path_to_ffmpeg
+os
+.
+path
 .
 exists
 (
+path_to_ffmpeg
 )
 :
             
@@ -10241,19 +10237,13 @@ os
 .
 pathsep
 +
-str
-(
 path_to_ffmpeg
-)
             
 self
 .
 browsertime_ffmpeg
 =
-str
-(
 path_to_ffmpeg
-)
             
 self
 .
@@ -10542,17 +10532,6 @@ dest
 )
 :
         
-dest_dir
-=
-pathlib
-.
-Path
-(
-dest
-)
-.
-parent
-        
 if
 not
 os
@@ -10561,7 +10540,14 @@ path
 .
 isdir
 (
-dest_dir
+os
+.
+path
+.
+dirname
+(
+dest
+)
 )
 :
             
@@ -10575,7 +10561,14 @@ Creating
 dir
 :
 {
-dest_dir
+os
+.
+path
+.
+dirname
+(
+dest
+)
 }
 "
 )
@@ -10584,7 +10577,14 @@ os
 .
 makedirs
 (
-dest_dir
+os
+.
+path
+.
+dirname
+(
+dest
+)
 )
         
 self
@@ -10952,14 +10952,13 @@ XPCSHELL_PATH
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
             
-pathlib
-.
-Path
-(
-                
 self
 .
 query_abs_dirs
@@ -10978,15 +10977,15 @@ xpcshell
 .
 exe
 "
-            
-)
         
 )
         
 if
-pathlib
+os
 .
-Path
+path
+.
+exists
 (
 env
 [
@@ -10994,10 +10993,6 @@ env
 XPCSHELL_PATH
 "
 ]
-)
-.
-exists
-(
 )
 and
 not
@@ -11008,14 +11003,13 @@ run_local
             
 dest
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
-                    
 self
 .
 query_abs_dirs
@@ -11026,18 +11020,16 @@ query_abs_dirs
 abs_app_install_dir
 "
 ]
-                    
+                
 "
 firefox
 "
-                    
+                
 "
 xpcshell
 .
 exe
 "
-                
-)
             
 )
             
@@ -11078,13 +11070,13 @@ XPCSHELL_PATH
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
                 
-pathlib
-.
-Path
-(
 self
 .
 obj_path
@@ -11099,7 +11091,6 @@ xpcshell
 .
 exe
 "
-)
             
 )
         
@@ -11110,13 +11101,25 @@ self
 run_local
 :
             
-internal_upload_dir
+env
+[
+"
+MOZ_INTERNAL_UPLOAD_DIR
+"
+]
 =
+os
+.
+path
+.
+join
 (
                 
-pathlib
+os
 .
-Path
+path
+.
+dirname
 (
 env
 [
@@ -11125,43 +11128,39 @@ MOZ_UPLOAD_DIR
 "
 ]
 )
-.
-parent
-/
 "
 perftest
 "
             
 )
             
+if
+not
+os
+.
+path
+.
+exists
+(
 env
 [
 "
 MOZ_INTERNAL_UPLOAD_DIR
 "
 ]
-=
-str
-(
-internal_upload_dir
-)
-            
-if
-not
-internal_upload_dir
-.
-exists
-(
 )
 :
                 
-internal_upload_dir
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
+env
+[
+"
+MOZ_INTERNAL_UPLOAD_DIR
+"
+]
 )
         
 if
@@ -11257,11 +11256,11 @@ raptor_output_timeout
         
 run_tests
 =
-str
-(
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -11274,7 +11273,6 @@ raptor
 .
 py
 "
-)
 )
         
 mozlog_opts
@@ -11353,9 +11351,11 @@ log
 errorsummary
 =
 {
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 env
 [
@@ -11769,11 +11769,13 @@ dir
 "
 )
             
-abs_work_dir
+src
 =
-pathlib
+os
 .
-Path
+path
+.
+join
 (
 self
 .
@@ -11785,28 +11787,6 @@ query_abs_dirs
 abs_work_dir
 "
 ]
-)
-            
-upload_dir
-=
-pathlib
-.
-Path
-(
-env
-[
-"
-MOZ_UPLOAD_DIR
-"
-]
-)
-            
-src
-=
-str
-(
-abs_work_dir
-/
 "
 raptor
 .
@@ -11816,10 +11796,18 @@ json
             
 dest
 =
-str
+os
+.
+path
+.
+join
 (
-upload_dir
-/
+env
+[
+"
+MOZ_UPLOAD_DIR
+"
+]
 "
 perfherder
 -
@@ -11854,14 +11842,28 @@ glob
 .
 glob
 (
-str
+                
+os
+.
+path
+.
+join
 (
+self
+.
+query_abs_dirs
+(
+)
+[
+"
 abs_work_dir
-/
+"
+]
 "
 *
 "
 )
+            
 )
 :
                 
@@ -11943,10 +11945,19 @@ file
                 
 dest
 =
-str
+os
+.
+path
+.
+join
 (
-upload_dir
-/
+                    
+env
+[
+"
+MOZ_UPLOAD_DIR
+"
+]
 f
 "
 perfherder
@@ -11959,6 +11970,7 @@ data_name
 .
 json
 "
+                
 )
                 
 self
@@ -11971,28 +11983,56 @@ dest
             
 src
 =
+os
+.
+path
+.
+join
+(
+                
+self
+.
+query_abs_dirs
+(
+)
+[
+"
 abs_work_dir
-/
+"
+]
 "
 screenshots
 .
 html
 "
             
+)
+            
 if
-src
+os
+.
+path
 .
 exists
 (
+src
 )
 :
                 
 dest
 =
-str
+os
+.
+path
+.
+join
 (
-upload_dir
-/
+env
+[
+"
+MOZ_UPLOAD_DIR
+"
+]
 "
 screenshots
 .

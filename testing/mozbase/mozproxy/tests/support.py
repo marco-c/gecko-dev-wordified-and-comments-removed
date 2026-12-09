@@ -1,13 +1,11 @@
 import
 contextlib
 import
+os
+import
 shutil
 import
 tempfile
-from
-pathlib
-import
-Path
 contextlib
 .
 contextmanager
@@ -69,9 +67,11 @@ platform
 "
     
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dest_dir
 "
@@ -80,5 +80,4 @@ MacOS
 "
 firefox
 "
-)
 )

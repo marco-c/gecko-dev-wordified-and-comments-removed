@@ -13,10 +13,6 @@ tempfile
 import
 time
 from
-pathlib
-import
-Path
-from
 subprocess
 import
 PIPE
@@ -171,19 +167,24 @@ True
 }
 DEFAULT_CUSTOMIZATION
 =
-str
+os
+.
+path
+.
+join
 (
-Path
+    
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
-/
 "
 customization
 "
-/
 "
 default
 .
@@ -1112,25 +1113,26 @@ None
     
 fetches_target
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 fetches
 mozfetches_subdir
 target
 )
-)
     
 if
 not
-Path
-(
-fetches_target
-)
+os
+.
+path
 .
 exists
 (
+fetches_target
 )
 :
         
@@ -1281,13 +1283,13 @@ target
 )
     
 if
-Path
-(
-target
-)
+os
+.
+path
 .
 exists
 (
+target
 )
 :
         
@@ -1297,7 +1299,11 @@ is
 None
 or
 not
-Path
+os
+.
+path
+.
+exists
 (
 target
 +
@@ -1305,10 +1311,6 @@ target
 .
 etag
 "
-)
-.
-exists
-(
 )
 :
             
@@ -1407,14 +1409,13 @@ try
             
 archivedir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 target
-)
-.
-parent
 )
             
 logger
@@ -1510,19 +1511,30 @@ length
     
 target_dir
 =
-Path
+os
+.
+path
+.
+dirname
 (
 target
 )
-.
-parent
     
 if
-not
 target_dir
+!
+=
+"
+"
+and
+not
+os
+.
+path
 .
 exists
 (
+target_dir
 )
 :
         
@@ -1540,13 +1552,11 @@ target_dir
 "
 )
         
-target_dir
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
+target_dir
 )
     
 with
@@ -1759,13 +1769,14 @@ continue
             
 app
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 mount
 f
-)
 )
             
 shutil
@@ -2356,9 +2367,11 @@ self
 .
 profile
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 tempfile
 .
@@ -2368,7 +2381,6 @@ mkdtemp
 "
 profile
 "
-)
 )
         
 else

@@ -29,10 +29,6 @@ collections
 abc
 import
 Iterable
-from
-pathlib
-import
-Path
 import
 filters
 from
@@ -1359,10 +1355,15 @@ MOZ_UPLOAD_DIR
 )
 :
             
-upload_parent
+results_path
 =
-Path
+os
+.
+path
+.
+join
 (
+                
 os
 .
 path
@@ -1378,58 +1379,88 @@ MOZ_UPLOAD_DIR
 "
 ]
 )
-)
-            
-results_path
-=
-upload_parent
-/
 "
 raptor
 .
 json
 "
             
+)
+            
 screenshot_path
 =
-upload_parent
-/
+os
+.
+path
+.
+join
+(
+                
+os
+.
+path
+.
+dirname
+(
+os
+.
+environ
+[
+"
+MOZ_UPLOAD_DIR
+"
+]
+)
 "
 screenshots
 .
 html
 "
+            
+)
         
 else
 :
             
 results_path
 =
-Path
+os
 .
-cwd
+path
+.
+join
+(
+os
+.
+getcwd
 (
 )
-/
 "
 raptor
 .
 json
 "
+)
             
 screenshot_path
 =
-Path
+os
 .
-cwd
+path
+.
+join
+(
+os
+.
+getcwd
 (
 )
-/
 "
 screenshots
 .
 html
 "
+)
         
 success
 =
@@ -2255,10 +2286,13 @@ MOZ_UPLOAD_DIR
                 
 results_path
 =
+os
+.
+path
+.
+join
 (
                     
-Path
-(
 os
 .
 path
@@ -2274,9 +2308,7 @@ MOZ_UPLOAD_DIR
 "
 ]
 )
-)
                     
-/
 f
 "
 raptor
@@ -2295,12 +2327,17 @@ else
                 
 results_path
 =
-Path
+os
 .
-cwd
+path
+.
+join
+(
+os
+.
+getcwd
 (
 )
-/
 f
 "
 raptor
@@ -2311,6 +2348,7 @@ data_type
 .
 json
 "
+)
             
 json
 .

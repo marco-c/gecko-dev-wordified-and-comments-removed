@@ -454,7 +454,11 @@ profiles
             
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 profile_info
 [
@@ -462,10 +466,6 @@ profile_info
 path
 "
 ]
-)
-.
-exists
-(
 )
 :
                 

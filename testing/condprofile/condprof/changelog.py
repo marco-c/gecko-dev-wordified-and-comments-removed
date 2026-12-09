@@ -24,10 +24,6 @@ from
 datetime
 import
 datetime
-from
-pathlib
-import
-Path
 class
 Changelog
 :
@@ -50,9 +46,11 @@ self
 .
 location
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 archives_dir
 "
@@ -61,18 +59,17 @@ changelog
 json
 "
 )
-)
         
 if
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 location
-)
-.
-exists
-(
 )
 :
             
@@ -287,9 +284,11 @@ self
 .
 location
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 archives_dir
 "
@@ -297,7 +296,6 @@ changelog
 .
 json
 "
-)
 )
         
 with

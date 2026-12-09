@@ -1,9 +1,5 @@
 import
 os
-from
-pathlib
-import
-Path
 import
 mozunit
 from
@@ -14,12 +10,14 @@ import
 RecordingFile
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 os
 .
 environ
@@ -29,10 +27,13 @@ MOZPROXY_DIR
 "
 ]
 =
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
@@ -47,14 +48,16 @@ args
     
 test_file
 =
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 new_file
 .
@@ -112,13 +115,13 @@ generate_zip_file
 )
     
 assert
-Path
-(
-test_file
-)
+os
+.
+path
 .
 exists
 (
+test_file
 )
     
 os
@@ -155,14 +158,16 @@ args
     
 test_file
 =
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 recording
 .
@@ -190,15 +195,15 @@ is
 True
     
 assert
-Path
+os
+.
+path
+.
+exists
 (
 file
 .
 recording_path
-)
-.
-exists
-(
 )
     
 os

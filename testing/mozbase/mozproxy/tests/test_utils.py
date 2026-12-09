@@ -1,9 +1,7 @@
 import
-shutil
-from
-pathlib
+os
 import
-Path
+shutil
 from
 unittest
 import
@@ -22,12 +20,14 @@ import
 tempdir
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 def
 urlretrieve
 (
@@ -51,8 +51,13 @@ shutil
 .
 copyfile
 (
+os
+.
+path
+.
+join
+(
 here
-/
 "
 archive
 .
@@ -60,6 +65,7 @@ tar
 .
 gz
 "
+)
 local_dest
 )
         
@@ -103,9 +109,11 @@ dest_dir
         
 dest
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 dest_dir
 "
@@ -115,7 +123,6 @@ tar
 .
 gz
 "
-)
 )
         
 download_file_from_url
@@ -142,7 +149,17 @@ True
 )
         
 assert
-Path
+os
+.
+path
+.
+exists
+(
+os
+.
+path
+.
+join
 (
 dest_dir
 "
@@ -151,9 +168,6 @@ hey
 txt
 "
 )
-.
-exists
-(
 )
 if
 __name__

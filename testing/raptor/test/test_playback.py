@@ -2,10 +2,6 @@ import
 os
 import
 time
-from
-pathlib
-import
-Path
 import
 mozinfo
 import
@@ -19,16 +15,21 @@ StructuredLogger
 set_default_logger
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 set_default_logger
 (
 StructuredLogger
@@ -120,9 +121,11 @@ obj_path
 "
 ]
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 get_binary
 (
@@ -130,9 +133,6 @@ get_binary
 firefox
 "
 )
-)
-.
-parent
 )
     
 config
@@ -170,31 +170,50 @@ playback_files
 =
 [
         
-str
+os
+.
+path
+.
+join
 (
             
-here
+os
 .
-parent
+path
+.
+dirname
+(
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
+(
+__file__
+)
+)
+)
             
-/
 "
 raptor
 "
             
-/
 "
 tooltool
 -
 manifests
 "
             
-/
 "
 playback
 "
             
-/
 "
 mitm8
 -

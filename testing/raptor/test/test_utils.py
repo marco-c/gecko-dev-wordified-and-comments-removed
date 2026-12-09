@@ -1,11 +1,9 @@
 import
+os
+import
 sys
 import
 tempfile
-from
-pathlib
-import
-Path
 from
 unittest
 .
@@ -20,24 +18,37 @@ import
 yaml
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 raptor_dir
 =
-str
+os
+.
+path
+.
+join
+(
+os
+.
+path
+.
+dirname
 (
 here
-.
-parent
-/
+)
 "
 raptor
 "
@@ -513,7 +524,11 @@ mock_info
     
 yml_file
 =
-Path
+os
+.
+path
+.
+join
 (
 tempfile
 .
@@ -563,10 +578,13 @@ LOG_VERBOSE
     
 assert
 not
-yml_file
+os
+.
+path
 .
 exists
 (
+yml_file
 )
     
 write_yml_file
@@ -576,10 +594,13 @@ yml_data
 )
     
 assert
-yml_file
+os
+.
+path
 .
 exists
 (
+yml_file
 )
     
 with

@@ -28,10 +28,6 @@ sys
 import
 tempfile
 from
-pathlib
-import
-Path
-from
 subprocess
 import
 PIPE
@@ -60,11 +56,13 @@ try
     
 DEFAULT_CERT_PATH
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
 os
 .
 getenv
@@ -86,7 +84,6 @@ cert
 .
 cer
 "
-)
     
 )
 except
@@ -95,12 +92,13 @@ Exception
     
 DEFAULT_CERT_PATH
 =
-str
+os
+.
+path
+.
+join
 (
         
-Path
-(
-            
 os
 .
 getenv
@@ -109,7 +107,7 @@ getenv
 HOMEDRIVE
 "
 )
-            
+        
 os
 .
 getenv
@@ -118,12 +116,12 @@ getenv
 HOMEPATH
 "
 )
-            
+        
 "
 .
 mitmproxy
 "
-            
+        
 "
 mitmproxy
 -
@@ -133,8 +131,6 @@ cert
 .
 cer
 "
-        
-)
     
 )
 if
@@ -294,9 +290,11 @@ self
 .
 certutil_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -309,7 +307,6 @@ MOZ_HOST_BIN
 "
 certutil
 "
-)
 )
             
 if
@@ -485,13 +482,12 @@ None
                 
 manifest_url
 =
-"
-/
-"
+os
+.
+path
 .
 join
 (
-[
                     
 os
 .
@@ -501,13 +497,6 @@ environ
 GECKO_HEAD_REPOSITORY
 "
 ]
-.
-rstrip
-(
-"
-/
-"
-)
                     
 "
 raw
@@ -533,7 +522,6 @@ HOSTUTILS_MANIFEST_PATH
 "
 ]
                 
-]
 )
             
 else
@@ -555,9 +543,11 @@ HOSTUTILS_MANIFEST_PATH
             
 _dest
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -567,7 +557,6 @@ hostutils
 .
 manifest
 "
-)
 )
             
 have_manifest
@@ -662,15 +651,16 @@ glob
 glob
 (
                 
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 mozproxy_dir
 hostutils_glob
-)
 )
             
 )
@@ -710,9 +700,11 @@ self
 .
 certutil_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -722,7 +714,6 @@ certutil
 "
 +
 bin_suffix
-)
 )
         
 if

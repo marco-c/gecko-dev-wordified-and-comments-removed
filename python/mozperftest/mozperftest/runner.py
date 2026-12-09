@@ -234,10 +234,13 @@ path
 =
 [
         
-str
+os
+.
+path
+.
+join
 (
 SRC_ROOT
-/
 module
 )
         
@@ -246,7 +249,11 @@ module
 in
 (
             
-Path
+os
+.
+path
+.
+join
 (
 "
 python
@@ -256,7 +263,11 @@ mach
 "
 )
             
-Path
+os
+.
+path
+.
+join
 (
 "
 testing
@@ -269,7 +280,11 @@ mozfile
 "
 )
             
-Path
+os
+.
+path
+.
+join
 (
 "
 third_party
@@ -585,9 +600,16 @@ artifacts
 with
 open
 (
-Path
+os
+.
+path
+.
+join
+(
+str
 (
 artifacts
+)
 "
 side
 -

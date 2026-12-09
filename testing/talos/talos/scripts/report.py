@@ -3,6 +3,8 @@ argparse
 import
 csv
 import
+os
+import
 sys
 from
 calendar
@@ -12,10 +14,6 @@ from
 datetime
 import
 datetime
-from
-pathlib
-import
-Path
 import
 compare
 import
@@ -27,9 +25,11 @@ path
 insert
 (
 1
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 sys
 .
@@ -41,7 +41,6 @@ path
 .
 .
 "
-)
 )
 )
 def

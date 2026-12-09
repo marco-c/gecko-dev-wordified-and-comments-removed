@@ -167,10 +167,6 @@ shutil
 import
 tempfile
 from
-pathlib
-import
-Path
-from
 arsenic
 import
 get_session
@@ -361,10 +357,13 @@ self
 .
 tmp_dir
 =
-str
+os
+.
+path
+.
+join
 (
-Path
-(
+                    
 os
 .
 environ
@@ -378,7 +377,7 @@ MOZ_UPLOAD_DIR
 "
 condprof
 "
-)
+                
 )
                 
 os
@@ -443,9 +442,11 @@ log
 "
         
 return
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -455,7 +456,6 @@ self
 .
 tmp_dir
 filename
-)
 )
     
 async
@@ -792,7 +792,11 @@ shutil
 .
 rmtree
 (
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -812,7 +816,11 @@ shutil
 .
 rmtree
 (
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -853,42 +861,46 @@ metadata
             
 archive_name
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
 archive
 name
 )
-)
             
 dir
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 archive_name
 )
-.
-parent
-)
             
-Path
+if
+not
+os
+.
+path
+.
+exists
 (
 dir
 )
+:
+                
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
-exist_ok
-=
-True
+dir
 )
             
 archiver
@@ -1003,7 +1015,11 @@ content
 with
 open
 (
-Path
+os
+.
+path
+.
+join
 (
 dir
 prefix
@@ -1602,13 +1618,13 @@ geckodriver_logs
 :
                 
 if
-Path
-(
-logfile
-)
+os
+.
+path
 .
 exists
 (
+logfile
 )
 :
                     

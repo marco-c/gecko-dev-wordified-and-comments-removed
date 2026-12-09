@@ -22,10 +22,6 @@ import
 shutil
 import
 tempfile
-from
-pathlib
-import
-Path
 import
 mozfile
 import
@@ -62,16 +58,21 @@ TalosError
 run_in_debug_mode
 here
 =
-Path
+os
+.
+path
+.
+abspath
+(
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-absolute
-(
 )
-.
-parent
 LOG
 =
 get_proxy_logger
@@ -304,9 +305,11 @@ self
 .
 _tmp_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 os
 .
@@ -319,7 +322,6 @@ TASK_WORKDIR
 "
 temp
 "
-)
 )
         
 else
@@ -339,9 +341,11 @@ self
 .
 profile_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -349,7 +353,6 @@ _tmp_dir
 "
 profile
 "
-)
 )
         
 self
@@ -387,8 +390,13 @@ environ
 :
             
 return
-Path
+os
+.
+path
+.
+join
 (
+                
 os
 .
 environ
@@ -403,14 +411,21 @@ testing
 "
 profiles
 "
+            
 )
         
 return
+os
+.
+path
+.
+join
+(
 here
-/
 "
 profile_data
 "
+)
     
 def
 _init_env
@@ -535,11 +550,13 @@ LD_LIBRARY_PATH
 "
 ]
 =
-str
+os
+.
+path
+.
+dirname
 (
             
-Path
-(
 self
 .
 browser_config
@@ -548,9 +565,6 @@ browser_config
 browser_path
 "
 ]
-)
-.
-parent
         
 )
     
@@ -795,15 +809,21 @@ webserver
 with
 open
 (
+os
+.
+path
+.
+join
+(
 self
 .
 profile_data_dir
-/
 "
 profiles
 .
 json
 "
+)
 )
 as
 fh
@@ -831,11 +851,17 @@ base_profiles
             
 path
 =
+os
+.
+path
+.
+join
+(
 self
 .
 profile_data_dir
-/
 name
+)
             
 LOG
 .
@@ -856,10 +882,7 @@ profile
 .
 merge
 (
-str
-(
 path
-)
 interpolation
 =
 interpolation
@@ -1078,13 +1101,14 @@ webextensions_to_install
 .
 append
 (
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 folder
 file
-)
 )
 )
         
@@ -1193,13 +1217,13 @@ continue
                 
 if
 not
-Path
-(
-filename
-)
+os
+.
+path
 .
 exists
 (
+filename
 )
 :
                     
@@ -1687,20 +1711,23 @@ None
                     
 _ccov_path
 =
-Path
+os
+.
+path
+.
+abspath
 (
 _ccov_env
 )
-.
-absolute
-(
-)
                     
 if
-_ccov_path
+os
+.
+path
 .
 exists
 (
+_ccov_path
 )
 :
                         
@@ -1772,13 +1799,14 @@ _gcda_files_found
 append
 (
                                             
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 root
 next_file
-)
 )
                                         
 )
@@ -1908,7 +1936,11 @@ else
                 
 gcda_archive_top
 =
-Path
+os
+.
+path
+.
+join
 (
                     
 gcov_prefix
@@ -1956,10 +1988,13 @@ gcda_archive_top
                 
 if
 not
-gcda_archive_top
+os
+.
+path
 .
 exists
 (
+gcda_archive_top
 )
 :
                     
@@ -2005,7 +2040,11 @@ _gcda_files_found
                     
 gcda_archive_file
 =
-Path
+os
+.
+path
+.
+join
 (
                         
 gcov_prefix
@@ -2037,16 +2076,24 @@ gcov_prefix
                     
 gcda_archive_dest
 =
-gcda_archive_file
+os
 .
-parent
+path
+.
+dirname
+(
+gcda_archive_file
+)
                     
 if
 not
-gcda_archive_dest
+os
+.
+path
 .
 exists
 (
+gcda_archive_dest
 )
 :
                         

@@ -13,10 +13,6 @@ tempfile
 import
 time
 from
-pathlib
-import
-Path
-from
 mozprofile
 .
 prefs
@@ -505,13 +501,14 @@ name
         
 js_file
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 profile_dir
 name
-)
 )
         
 prefs
@@ -1039,30 +1036,35 @@ expanduser
 CONDPROF_CACHE
 )
         
-Path
+if
+not
+os
+.
+path
+.
+exists
 (
 download_dir
 )
+:
+            
+os
 .
-mkdir
+makedirs
 (
-parents
-=
-True
-exist_ok
-=
-True
+download_dir
 )
     
 downloaded_archive
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 download_dir
 filename
-)
 )
     
 logger
@@ -1276,13 +1278,13 @@ tarball
 if
 download_cache
 and
-Path
-(
-archive
-)
+os
+.
+path
 .
 exists
 (
+archive
 )
 :
                 
@@ -1379,13 +1381,13 @@ profile
 )
         
 if
-Path
-(
-downloaded_archive
-)
+os
+.
+path
 .
 exists
 (
+downloaded_archive
 )
 :
             
@@ -1533,9 +1535,11 @@ mkdtemp
     
 downloaded_changelog
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 download_dir
 "
@@ -1543,7 +1547,6 @@ changelog
 .
 json
 "
-)
 )
     
 def

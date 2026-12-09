@@ -11,10 +11,6 @@ subprocess
 import
 sys
 from
-pathlib
-import
-Path
-from
 mach
 .
 decorators
@@ -43,9 +39,11 @@ as
 Conditions
 HERE
 =
-str
-(
-Path
+os
+.
+path
+.
+dirname
 (
 os
 .
@@ -55,9 +53,6 @@ realpath
 (
 __file__
 )
-)
-.
-parent
 )
 ANDROID_BROWSERS
 =
@@ -585,9 +580,11 @@ self
 .
 raptor_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -599,15 +596,16 @@ testing
 raptor
 "
 )
-)
         
 self
 .
 mozharness_dir
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -619,17 +617,18 @@ testing
 mozharness
 "
 )
-)
         
 self
 .
 config_file_path
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 self
 .
 _topobjdir
@@ -643,7 +642,6 @@ in_tree_conf
 .
 json
 "
-)
         
 )
         
@@ -651,11 +649,13 @@ self
 .
 virtualenv_script
 =
-str
+os
+.
+path
+.
+join
 (
             
-Path
-(
 self
 .
 topsrcdir
@@ -673,7 +673,6 @@ virtualenv
 .
 py
 "
-)
         
 )
         
@@ -681,9 +680,11 @@ self
 .
 virtualenv_path
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -696,7 +697,6 @@ raptor
 -
 venv
 "
-)
 )
     
 def
@@ -980,9 +980,11 @@ path
 insert
 (
 0
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -993,7 +995,6 @@ tools
 "
 browsertime
 "
-)
 )
 )
         
@@ -1049,7 +1050,11 @@ with
 open
 (
                     
-Path
+os
+.
+path
+.
+join
 (
                         
 self
@@ -1106,7 +1111,11 @@ with
 open
 (
                         
-Path
+os
+.
+path
+.
+join
 (
                             
 self
@@ -1190,7 +1199,11 @@ _should_install
                 
 btime_cache
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1207,10 +1220,13 @@ browsertime
                 
 if
 not
-btime_cache
+os
+.
+path
 .
 exists
 (
+btime_cache
 )
 or
 not
@@ -1241,11 +1257,14 @@ return
 True
                 
 if
+not
+os
+.
+path
+.
+exists
 (
                     
-not
-Path
-(
 self
 .
 config
@@ -1254,15 +1273,15 @@ config
 browsertime_browsertimejs
 "
 ]
+                
 )
-.
-exists
-(
-)
-                    
 or
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
@@ -1273,12 +1292,6 @@ browsertime_vismet_script
 "
 ]
 )
-.
-exists
-(
-)
-                
-)
 :
                     
 return
@@ -1288,7 +1301,11 @@ with
 open
 (
                     
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1395,9 +1412,11 @@ check_output
                     
 [
                         
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -1405,7 +1424,6 @@ topsrcdir
 "
 mach
 "
-)
 )
                         
 "
@@ -1875,7 +1893,11 @@ get_state_dir
     
 cache_path
 =
-Path
+os
+.
+path
+.
+join
 (
 state_dir
 "
@@ -1940,10 +1962,13 @@ node_exe
         
 if
 not
-cache_path
+os
+.
+path
 .
 exists
 (
+cache_path
 )
 :
             
@@ -1979,39 +2004,59 @@ exe
             
 node_exe_path
 =
+os
+.
+path
+.
+join
+(
 cache_path
-/
 "
 node
 "
+)
         
 else
 :
             
 node_exe_path
 =
+os
+.
+path
+.
+join
+(
 cache_path
-/
 "
 node
 "
-/
 "
 bin
 "
+)
         
 node_exe
 =
+os
+.
+path
+.
+join
+(
 node_exe_path
-/
 node_name
+)
         
 if
 not
-node_exe
+os
+.
+path
 .
 exists
 (
+node_exe
 )
 :
             
@@ -2019,10 +2064,7 @@ return
 None
         
 return
-str
-(
 node_exe
-)
     
 node_exe
 =
@@ -2059,13 +2101,23 @@ toolchain_job
         
 )
         
-cache_path
+if
+not
+os
 .
-mkdir
+path
+.
+exists
 (
-parents
-=
-True
+cache_path
+)
+:
+            
+os
+.
+makedirs
+(
+cache_path
 exist_ok
 =
 True
@@ -2111,10 +2163,7 @@ retry
             
 cache_dir
 =
-str
-(
 cache_path
-)
         
 )
         

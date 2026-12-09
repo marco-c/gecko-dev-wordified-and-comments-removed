@@ -794,17 +794,24 @@ output_dir
             
 full_path
 =
-Path
+os
+.
+path
+.
+join
 (
 output_dir
 recording_file
 )
             
 if
-full_path
+os
+.
+path
 .
 exists
 (
+full_path
 )
 :
                 
@@ -1313,7 +1320,11 @@ output_dir
         
 failure_log
 =
-Path
+os
+.
+path
+.
+join
 (
 output_dir
 "

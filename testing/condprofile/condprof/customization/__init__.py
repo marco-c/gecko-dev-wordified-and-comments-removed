@@ -2,18 +2,16 @@ import
 json
 import
 os
-from
-pathlib
-import
-Path
 HERE
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 def
 get_customizations
 (
@@ -46,10 +44,13 @@ json
 continue
         
 yield
-str
+os
+.
+path
+.
+join
 (
 HERE
-/
 f
 )
 def
@@ -82,28 +83,37 @@ json
     
 if
 not
-Path
-(
-path_or_name
-)
+os
+.
+path
 .
 exists
 (
+path_or_name
 )
 :
         
 rpath
 =
+os
+.
+path
+.
+join
+(
 HERE
-/
 path_or_name
+)
         
 if
 not
-rpath
+os
+.
+path
 .
 exists
 (
+rpath
 )
 :
             
@@ -112,10 +122,7 @@ None
         
 path_or_name
 =
-str
-(
 rpath
-)
     
 return
 path_or_name

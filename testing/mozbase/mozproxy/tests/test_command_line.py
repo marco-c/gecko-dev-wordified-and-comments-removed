@@ -14,10 +14,6 @@ import
 threading
 import
 time
-from
-pathlib
-import
-Path
 import
 mozunit
 from
@@ -31,12 +27,14 @@ import
 firefox_binary
 here
 =
-Path
+os
+.
+path
+.
+dirname
 (
 __file__
 )
-.
-parent
 if
 os
 .
@@ -698,14 +696,16 @@ objdir
 +
 topobjdir
             
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 new_record
 .
@@ -713,14 +713,16 @@ zip
 "
 )
             
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 new_record2
 .
@@ -908,14 +910,16 @@ objdir
 +
 topobjdir
             
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 record
 .
@@ -1031,23 +1035,31 @@ finally
         
 record_file
 =
+os
+.
+path
+.
+join
+(
 here
-/
 "
 files
 "
-/
 "
 record
 .
 zip
 "
+)
         
 if
-record_file
+os
+.
+path
 .
 exists
 (
+record_file
 )
 :
             
@@ -1131,14 +1143,16 @@ objdir
 +
 topobjdir
             
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 mitm5
 -
@@ -1291,14 +1305,16 @@ mozproxy
 local
 "
             
-str
+os
+.
+path
+.
+join
 (
 here
-/
 "
 files
 "
-/
 "
 mitm5
 -

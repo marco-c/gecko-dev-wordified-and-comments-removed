@@ -9,10 +9,6 @@ datetime
 import
 datetime
 from
-pathlib
-import
-Path
-from
 shutil
 import
 copyfile
@@ -158,7 +154,11 @@ self
 .
 _tempdir
 =
-Path
+os
+.
+path
+.
+join
 (
 self
 .
@@ -169,12 +169,15 @@ _base_name
 )
         
 if
-self
+os
 .
-_tempdir
+path
 .
 exists
 (
+self
+.
+_tempdir
 )
 :
             
@@ -250,13 +253,13 @@ mp
 )
         
 if
-Path
-(
-path_to_zip_file
-)
+os
+.
+path
 .
 exists
 (
+path_to_zip_file
 )
 :
             
@@ -283,15 +286,15 @@ _tempdir
             
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 _recording
-)
-.
-exists
-(
 )
 :
                 
@@ -303,15 +306,15 @@ _convert_to_new_format
             
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 _metadata_path
-)
-.
-exists
-(
 )
 :
                 
@@ -753,12 +756,15 @@ file_name
 :
         
 return
-str
+os
+.
+path
+.
+join
 (
 self
 .
 _tempdir
-/
 file_name
 )
     
@@ -771,15 +777,15 @@ self
         
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 _recording
-)
-.
-exists
-(
 )
 :
             
@@ -810,15 +816,15 @@ missing
         
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
 _metadata_path
-)
-.
-exists
-(
 )
 :
             
@@ -872,7 +878,11 @@ content
                 
 if
 not
-Path
+os
+.
+path
+.
+exists
 (
 self
 .
@@ -880,10 +890,6 @@ _get_temp_path
 (
 content_file
 )
-)
-.
-exists
-(
 )
 :
                     
@@ -1009,13 +1015,13 @@ path
 :
         
 if
-Path
-(
+os
+.
 path
-)
 .
 exists
 (
+path
 )
 :
             
@@ -1105,13 +1111,13 @@ json
 )
         
 if
-Path
-(
-dump_file
-)
+os
+.
+path
 .
 exists
 (
+dump_file
 )
 :
             

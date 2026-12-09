@@ -16,10 +16,6 @@ collections
 import
 deque
 from
-pathlib
-import
-Path
-from
 uuid
 import
 UUID
@@ -5933,7 +5929,11 @@ path_entries
             
 full
 =
-Path
+os
+.
+path
+.
+join
 (
 entry
 leaf_name
@@ -5953,13 +5953,13 @@ self
 .
 xperf_path
 =
-str
+os
+.
+path
+.
+abspath
 (
 full
-.
-absolute
-(
-)
 )
                 
 return
@@ -6035,9 +6035,11 @@ user
         
 merged
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 base
 "
@@ -6045,7 +6047,6 @@ merged
 .
 etl
 "
-)
 )
         
 xperf_cmd
@@ -6153,9 +6154,11 @@ leaf
             
 abs_csv_name
 =
-str
-(
-Path
+os
+.
+path
+.
+join
 (
 base
 f
@@ -6166,7 +6169,6 @@ leaf
 .
 csv
 "
-)
 )
         
 xperf_cmd
