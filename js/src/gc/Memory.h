@@ -147,13 +147,6 @@ length
 )
 ;
 void
-MapStack
-(
-size_t
-stackSize
-)
-;
-void
 *
 MapAlignedPagesAsStack
 (
