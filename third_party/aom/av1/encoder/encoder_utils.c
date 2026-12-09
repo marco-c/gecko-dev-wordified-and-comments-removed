@@ -9661,6 +9661,11 @@ seg
 enabled
 )
 {
+av1_reuse_ref_segment_features
+(
+cm
+)
+;
 if
 (
 !

@@ -4787,6 +4787,9 @@ HAVE_SSE2
 &
 &
 AOM_ARCH_X86_64
+&
+&
+HAVE_X86_ASM
 WRAP
 (
 convolve8_horiz_sse2
@@ -4852,6 +4855,9 @@ convolve8_vert_c
 #
 if
 HAVE_AVX2
+&
+&
+HAVE_X86_ASM
 WRAP
 (
 convolve8_horiz_avx2
@@ -5130,6 +5136,9 @@ HAVE_SSE2
 &
 &
 AOM_ARCH_X86_64
+&
+&
+HAVE_X86_ASM
 #
 if
 CONFIG_AV1_HIGHBITDEPTH
@@ -5203,6 +5212,9 @@ endif
 #
 if
 HAVE_SSSE3
+&
+&
+HAVE_X86_ASM
 const
 ConvolveFunctions
 convolve8_ssse3
@@ -5245,6 +5257,9 @@ endif
 #
 if
 HAVE_AVX2
+&
+&
+HAVE_X86_ASM
 #
 if
 CONFIG_AV1_HIGHBITDEPTH

@@ -17,6 +17,15 @@ include
 "
 config
 /
+aom_config
+.
+h
+"
+#
+include
+"
+config
+/
 av1_rtcd
 .
 h
@@ -54,6 +63,9 @@ synonyms
 .
 h
 "
+#
+if
+HAVE_X86_ASM
 static
 const
 uint8_t
@@ -140,6 +152,8 @@ ip_shuffle_f4f5
 13
 }
 ;
+#
+endif
 void
 av1_highbd_convolve_x_sr_ssse3
 (
@@ -1911,6 +1925,9 @@ CONV8_ROUNDING_BITS
 (
 7
 )
+#
+if
+HAVE_X86_ASM
 static
 const
 uint8_t
@@ -8754,3 +8771,5 @@ avx2
 #
 undef
 HIGHBD_FUNC
+#
+endif
