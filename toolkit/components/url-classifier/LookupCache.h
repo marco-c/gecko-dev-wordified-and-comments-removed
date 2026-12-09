@@ -801,11 +801,13 @@ mPrimed
 ;
 }
 ;
+virtual
 void
 InvalidateExpiredCacheEntries
 (
 )
 ;
+virtual
 void
 CopyFullHashCache
 (
@@ -815,6 +817,7 @@ LookupCache
 aSource
 )
 ;
+virtual
 void
 ClearCache
 (
@@ -864,6 +867,7 @@ const
 ;
 #
 endif
+virtual
 void
 GetCacheInfo
 (
@@ -1170,6 +1174,7 @@ const
 uint32_t
 MAX_BUFFER_SIZE
 ;
+virtual
 nsresult
 CheckCache
 (
