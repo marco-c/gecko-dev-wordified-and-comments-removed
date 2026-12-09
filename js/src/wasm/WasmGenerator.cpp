@@ -4616,7 +4616,7 @@ false
 for
 (
 CallFarJump
-farJump
+far
 :
 callFarJumps_
 )
@@ -4625,7 +4625,7 @@ if
 (
 funcIsCompiledInBlock
 (
-farJump
+far
 .
 targetFuncIndex
 )
@@ -4641,13 +4641,13 @@ jit
 :
 CodeOffset
 (
-farJump
+far
 .
 jumpOffset
 )
 funcCodeRangeInBlock
 (
-farJump
+far
 .
 targetFuncIndex
 )
@@ -4669,7 +4669,7 @@ callFarJumps
 .
 append
 (
-farJump
+far
 )
 )
 {

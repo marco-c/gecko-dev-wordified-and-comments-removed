@@ -1,9 +1,9 @@
 #
 ifndef
-ds_TypedIndex_h
+frontend_TypedIndex_h
 #
 define
-ds_TypedIndex_h
+frontend_TypedIndex_h
 #
 include
 <
@@ -23,6 +23,9 @@ h
 >
 namespace
 js
+{
+namespace
+frontend
 {
 template
 <
@@ -104,6 +107,7 @@ default
 ;
 }
 ;
+}
 }
 #
 endif
