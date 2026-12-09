@@ -684,11 +684,6 @@ media_channel_
 SetDepacketizerToDecoderFrameTransformer
 (
 signaled_ssrc_
-.
-value_or
-(
-0
-)
 frame_transformer_
 )
 ;
@@ -954,11 +949,6 @@ media_channel
 SetDepacketizerToDecoderFrameTransformer
 (
 signaled_ssrc_
-.
-value_or
-(
-0
-)
 frame_transformer_
 )
 ;
