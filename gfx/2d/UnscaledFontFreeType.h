@@ -7,12 +7,13 @@ MOZILLA_GFX_UNSCALEDFONTFREETYPE_H_
 #
 include
 <
-cairo
--
-ft
+ft2build
 .
 h
 >
+#
+include
+FT_FREETYPE_H
 #
 include
 "

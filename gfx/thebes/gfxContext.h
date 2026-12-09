@@ -52,11 +52,6 @@ nsTArray
 .
 h
 "
-typedef
-struct
-_cairo
-cairo_t
-;
 class
 GlyphBufferAzure
 ;

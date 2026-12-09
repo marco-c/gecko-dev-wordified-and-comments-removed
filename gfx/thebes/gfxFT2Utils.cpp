@@ -34,6 +34,15 @@ fcfreetype
 h
 >
 #
+include
+<
+fontconfig
+/
+fontconfig
+.
+h
+>
+#
 endif
 #
 include

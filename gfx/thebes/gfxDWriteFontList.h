@@ -12,15 +12,6 @@ algorithm
 #
 include
 "
-cairo
--
-win32
-.
-h
-"
-#
-include
-"
 dwrite_3
 .
 h

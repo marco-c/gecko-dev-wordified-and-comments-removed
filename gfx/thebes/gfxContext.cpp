@@ -27,13 +27,6 @@ h
 #
 include
 "
-cairo
-.
-h
-"
-#
-include
-"
 gfx2DGlue
 .
 h
