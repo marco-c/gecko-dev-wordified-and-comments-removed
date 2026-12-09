@@ -144,7 +144,7 @@ observers
 =
 entry
 .
-GetWeak
+GetRawPtr
 (
 )
 ;
@@ -657,9 +657,6 @@ controller
 nsAutoString
 tValue
 ;
-nsresult
-rv
-=
 GetControllerForCommand
 (
 aCommandName
@@ -690,6 +687,9 @@ do_QueryInterface
 (
 controller
 )
+;
+nsresult
+rv
 ;
 if
 (
@@ -743,9 +743,6 @@ nsIController
 >
 controller
 ;
-nsresult
-rv
-=
 GetControllerForCommand
 (
 aCommandName
@@ -776,6 +773,9 @@ do_QueryInterface
 (
 controller
 )
+;
+nsresult
+rv
 ;
 if
 (
