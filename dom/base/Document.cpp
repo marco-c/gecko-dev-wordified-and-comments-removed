@@ -62756,6 +62756,9 @@ element
 )
 ;
 }
+nsAutoMicroTask
+mt
+;
 }
 void
 Document
@@ -101881,6 +101884,10 @@ InnerWindowID
 ;
 }
 }
+MaybeRecomputePartitionKey
+(
+)
+;
 if
 (
 auto
