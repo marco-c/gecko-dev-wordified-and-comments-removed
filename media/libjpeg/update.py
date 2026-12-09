@@ -4272,10 +4272,8 @@ re
 running
 -
 -
-patch
--
-mode
-only
+stage
+patches
 .
 "
 )
@@ -4335,10 +4333,8 @@ moz
 yaml
 -
 -
-patch
--
-mode
-only
+stage
+patches
 "
         
 )
@@ -4429,10 +4425,8 @@ moz
 yaml
 -
 -
-patch
--
-mode
-only
+stage
+patches
 "
         
 )
