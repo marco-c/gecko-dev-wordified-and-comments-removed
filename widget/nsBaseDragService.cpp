@@ -2218,9 +2218,6 @@ aIsSynthesizedForTests
 mSessionIsAsyncSynthesizedForTests
 =
 aDragEvent
-&
-&
-aDragEvent
 -
 >
 WidgetEventPtr
@@ -2660,9 +2657,6 @@ aIsSynthesizedForTests
 mSessionIsAsyncSynthesizedForTests
 =
 aDragEvent
-&
-&
-aDragEvent
 -
 >
 WidgetEventPtr
@@ -3023,9 +3017,6 @@ aIsSynthesizedForTests
 ;
 mSessionIsAsyncSynthesizedForTests
 =
-aDragEvent
-&
-&
 aDragEvent
 -
 >
