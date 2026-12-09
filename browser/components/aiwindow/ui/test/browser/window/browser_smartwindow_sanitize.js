@@ -5,7 +5,6 @@ strict
 ;
 const
 {
-ChatStore
 ChatConversation
 }
 =

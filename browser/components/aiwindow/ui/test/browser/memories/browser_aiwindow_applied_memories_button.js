@@ -90,6 +90,11 @@ BrowserTestUtils
 removeTab
 (
 tab
+{
+skipSessionStore
+:
+true
+}
 )
 )
 ;
