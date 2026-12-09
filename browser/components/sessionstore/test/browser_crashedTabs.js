@@ -2294,6 +2294,7 @@ promiseBrowserLoaded
 browser
 )
 ;
+await
 FullZoom
 .
 enlarge
