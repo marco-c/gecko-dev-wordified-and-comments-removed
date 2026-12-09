@@ -123,6 +123,16 @@ true
 pref
 (
 "
+network
+.
+ssl_tokens_cache_persistence
+"
+false
+)
+;
+pref
+(
+"
 toolkit
 .
 shutdown
