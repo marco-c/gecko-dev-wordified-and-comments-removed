@@ -367,17 +367,6 @@ if
 path
 in
 (
-            
-"
-chrome
-/
-accessibility
-/
-AccessFu
-.
-properties
-"
-            
 "
 chrome
 /
@@ -387,7 +376,6 @@ dom
 .
 properties
 "
-        
 )
 :
             

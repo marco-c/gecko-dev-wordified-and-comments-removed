@@ -84,12 +84,11 @@ en
 -
 US
 /
-chrome
+dom
 /
-accessibility
-/
-*
-*
+accessible
+.
+ftl
 "
 )
 :
