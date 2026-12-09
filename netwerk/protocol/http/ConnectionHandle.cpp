@@ -383,7 +383,7 @@ id
 )
 {
 }
-PRIntervalTime
+TimeStamp
 ConnectionHandle
 :
 :

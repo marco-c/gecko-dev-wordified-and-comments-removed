@@ -23869,7 +23869,7 @@ ExtendedCONNECTSupport
 NO_SUPPORT
 ;
 }
-PRIntervalTime
+TimeStamp
 Http2Session
 :
 :

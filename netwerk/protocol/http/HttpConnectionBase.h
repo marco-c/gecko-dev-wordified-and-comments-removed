@@ -39,6 +39,15 @@ include
 "
 mozilla
 /
+TimeStamp
+.
+h
+"
+#
+include
+"
+mozilla
+/
 WeakPtr
 .
 h
@@ -880,7 +889,7 @@ GetEchConfigUsed
 0
 ;
 virtual
-PRIntervalTime
+TimeStamp
 LastWriteTime
 (
 )
@@ -1541,7 +1550,7 @@ Transaction
 override
 ;
 \
-PRIntervalTime
+TimeStamp
 LastWriteTime
 (
 )

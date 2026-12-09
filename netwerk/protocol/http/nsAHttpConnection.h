@@ -23,6 +23,15 @@ include
 "
 mozilla
 /
+TimeStamp
+.
+h
+"
+#
+include
+"
+mozilla
+/
 net
 /
 DNS
@@ -491,7 +500,7 @@ GetEchConfigUsed
 0
 ;
 virtual
-PRIntervalTime
+TimeStamp
 LastWriteTime
 (
 )
@@ -1390,7 +1399,7 @@ aReason
 \
 }
 \
-PRIntervalTime
+TimeStamp
 LastWriteTime
 (
 )

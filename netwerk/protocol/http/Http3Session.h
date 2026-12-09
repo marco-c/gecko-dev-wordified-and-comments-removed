@@ -2002,10 +2002,8 @@ mTotalBytesWritten
 =
 0
 ;
-PRIntervalTime
+TimeStamp
 mLastWriteTime
-=
-0
 ;
 nsCString
 mServer

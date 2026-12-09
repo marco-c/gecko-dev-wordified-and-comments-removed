@@ -8408,7 +8408,10 @@ self
 >
 mLastWriteTime
 =
-PR_IntervalNow
+TimeStamp
+:
+:
+Now
 (
 )
 ;
@@ -8512,7 +8515,10 @@ bytes_written
 ;
 mLastWriteTime
 =
-PR_IntervalNow
+TimeStamp
+:
+:
+Now
 (
 )
 ;
@@ -9471,7 +9477,10 @@ OnActivated
 ;
 mLastWriteTime
 =
-PR_IntervalNow
+TimeStamp
+:
+:
+Now
 (
 )
 ;
@@ -19316,7 +19325,7 @@ return
 NS_OK
 ;
 }
-PRIntervalTime
+TimeStamp
 Http3Session
 :
 :
