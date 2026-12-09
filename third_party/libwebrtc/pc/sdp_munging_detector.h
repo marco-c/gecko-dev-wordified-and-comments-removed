@@ -57,7 +57,7 @@ sdesc
 const
 SessionDescriptionInterface
 *
-last_created_desc
+reference_desc
 )
 ;
 bool
