@@ -6029,14 +6029,11 @@ dirpath
 =
 Path
 (
-os
-.
-path
-.
-abspath
-(
 result_json_path
 )
+.
+absolute
+(
 )
 .
 parent

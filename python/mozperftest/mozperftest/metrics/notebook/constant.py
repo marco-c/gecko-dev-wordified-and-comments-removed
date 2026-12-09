@@ -1,6 +1,4 @@
 import
-os
-import
 pathlib
 from
 types
@@ -90,14 +88,11 @@ pathlib
 .
 Path
 (
-os
-.
-path
-.
-abspath
-(
 __file__
 )
+.
+absolute
+(
 )
 .
 parent

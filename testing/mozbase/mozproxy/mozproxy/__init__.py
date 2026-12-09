@@ -14,14 +14,6 @@ args
 )
 :
     
-path
-=
-Path
-(
-*
-args
-)
-    
 return
 os
 .
@@ -29,7 +21,11 @@ path
 .
 abspath
 (
-path
+Path
+(
+*
+args
+)
 )
 mozproxy_src_dir
 =

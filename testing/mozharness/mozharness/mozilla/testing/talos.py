@@ -5341,11 +5341,7 @@ self
 return
 [
             
-os
-.
-path
-.
-abspath
+str
 (
                 
 Path
@@ -5353,13 +5349,20 @@ Path
 self
 .
 talos_path
-"
+)
 .
+parent
 .
-"
+absolute
+(
+)
+                
+/
 "
 config
 "
+                
+/
 "
 requirements
 -
@@ -5367,7 +5370,6 @@ mozbase
 .
 txt
 "
-)
             
 )
         

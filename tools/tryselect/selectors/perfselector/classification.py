@@ -25,12 +25,6 @@ MissingFieldError
 ScriptInfo
 here
 =
-os
-.
-path
-.
-abspath
-(
 pathlib
 .
 Path
@@ -38,8 +32,11 @@ Path
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 build
 =
 MozbuildObject
@@ -48,7 +45,10 @@ from_environment
 (
 cwd
 =
+str
+(
 here
+)
 )
 RAPTOR_TEST_MATCHER
 =

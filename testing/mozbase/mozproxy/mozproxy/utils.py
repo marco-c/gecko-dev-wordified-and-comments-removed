@@ -836,24 +836,24 @@ directory
     
 path
 =
-os
-.
-path
-.
-abspath
+Path
 (
 path
+)
+.
+absolute
+(
 )
     
 dest_dir
 =
-os
-.
-path
-.
-abspath
+Path
 (
 dest_dir
+)
+.
+absolute
+(
 )
     
 suffix
