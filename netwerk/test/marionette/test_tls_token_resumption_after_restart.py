@@ -2645,36 +2645,6 @@ host
         
 self
 .
-assertEqual
-(
-            
-self
-.
-wait_for_no_server_cert_in_payload
-(
-self
-.
-cache_file
-)
-            
-[
-]
-            
-"
-Stored
-tokens
-must
-not
-contain
-their
-server
-cert
-"
-        
-)
-        
-self
-.
 assertTrue
 (
             

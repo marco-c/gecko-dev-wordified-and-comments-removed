@@ -27,15 +27,6 @@ include
 "
 mozilla
 /
-Array
-.
-h
-"
-#
-include
-"
-mozilla
-/
 Maybe
 .
 h
@@ -362,10 +353,9 @@ stats
 using
 SSLTokensCacheCertHash
 =
-Array
+CopyableTArray
 <
 uint8_t
-32
 >
 ;
 using
@@ -420,7 +410,7 @@ CopyableTArray
 <
 uint8_t
 >
-payload
+compressedPayload
 ;
 }
 ;

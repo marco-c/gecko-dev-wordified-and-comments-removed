@@ -231,7 +231,7 @@ conn
 .
 schemaVersion
 =
-5
+3
 ;
 conn
 .
@@ -394,6 +394,10 @@ bindBlobByName
 payload
 "
 [
+4
+0
+0
+0
 0xde
 0xad
 0xbe
