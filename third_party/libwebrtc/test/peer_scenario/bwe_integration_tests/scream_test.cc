@@ -3059,7 +3059,7 @@ DataRate
 :
 KilobitsPerSec
 (
-650
+680
 )
 )
 )
@@ -3849,7 +3849,7 @@ DataRate
 :
 KilobitsPerSec
 (
-950
+1050
 )
 )
 )
@@ -4633,7 +4633,7 @@ DataRate
 :
 KilobitsPerSec
 (
-2200
+2400
 )
 )
 )
@@ -5113,7 +5113,7 @@ DataRate
 :
 KilobitsPerSec
 (
-2650
+2700
 )
 )
 )
@@ -7075,7 +7075,7 @@ DataRate
 :
 KilobitsPerSec
 (
-150
+160
 )
 )
 )

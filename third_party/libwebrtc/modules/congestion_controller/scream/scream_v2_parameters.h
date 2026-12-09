@@ -422,6 +422,12 @@ allow_large_pacing_bursts_after_congestion_time
 ;
 FieldTrialParameter
 <
+TimeDelta
+>
+burst_size
+;
+FieldTrialParameter
+<
 bool
 >
 enable_alr
