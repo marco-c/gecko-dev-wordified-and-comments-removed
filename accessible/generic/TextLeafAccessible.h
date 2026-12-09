@@ -84,6 +84,14 @@ aName
 const
 override
 ;
+virtual
+bool
+HasPrimaryAction
+(
+)
+const
+override
+;
 void
 SetText
 (

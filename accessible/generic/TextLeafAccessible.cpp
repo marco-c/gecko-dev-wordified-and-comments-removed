@@ -179,3 +179,16 @@ return
 eNameOK
 ;
 }
+bool
+TextLeafAccessible
+:
+:
+HasPrimaryAction
+(
+)
+const
+{
+return
+false
+;
+}
