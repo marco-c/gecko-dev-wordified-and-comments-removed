@@ -1922,6 +1922,21 @@ self
 )
 :
         
+unified_build
+=
+self
+.
+config
+.
+substs
+.
+get
+(
+"
+ENABLE_UNIFIED_BUILD
+"
+)
+        
 return
 list
 (
@@ -1953,6 +1968,10 @@ cpp
 files_per_unified_file
 =
 32
+if
+unified_build
+else
+1
             
 )
         
