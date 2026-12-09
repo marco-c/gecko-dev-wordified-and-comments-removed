@@ -37594,13 +37594,8 @@ addFunc
 ComponentLiftedFuncDesc
 (
 typeIndex
-std
-:
-:
-move
-(
+coreFuncIndex
 opts
-)
 )
 )
 )
@@ -37945,6 +37940,7 @@ ComponentCoreFuncDesc
 lowered
 (
 funcIndex
+opts
 std
 :
 :
@@ -40784,6 +40780,7 @@ move
 (
 exportName
 )
+exported
 externDesc
 )
 )
