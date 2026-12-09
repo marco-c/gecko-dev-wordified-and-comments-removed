@@ -1764,9 +1764,6 @@ network_thread
 if
 (
 data_channel_transport_
-&
-&
-data_channel_transport_
 !
 =
 new_data_channel_transport
