@@ -1069,6 +1069,16 @@ RtpVideoSenderInterface
 const
 rtp_video_sender_
 ;
+const
+std
+:
+:
+vector
+<
+uint32_t
+>
+rtp_timestamp_offsets_
+;
 bool
 running_
 RTC_GUARDED_BY
