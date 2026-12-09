@@ -114,6 +114,7 @@ InsertResult
 {
 kNoFrame
 kBufferCleared
+kFrameDropped
 }
 ;
 struct
@@ -211,9 +212,10 @@ private
 std
 :
 :
-optional
+variant
 <
 AssembledFrame
+InsertResult
 >
 FindFrame
 (
