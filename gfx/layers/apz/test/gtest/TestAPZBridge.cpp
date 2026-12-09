@@ -34,7 +34,7 @@ mozilla
 /
 layers
 /
-APZCTreeManagerChild
+APZChild
 .
 h
 "
@@ -80,7 +80,7 @@ public
 :
 DestroyingAPZBridgeChild
 (
-APZCTreeManagerChild
+APZChild
 &
 aManager
 bool
@@ -151,7 +151,7 @@ mIsDestroyed
 true
 ;
 }
-APZCTreeManagerChild
+APZChild
 &
 mManager
 ;
@@ -225,7 +225,7 @@ manager
 =
 MakeRefPtr
 <
-APZCTreeManagerChild
+APZChild
 >
 (
 )

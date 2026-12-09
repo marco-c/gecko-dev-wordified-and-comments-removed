@@ -39,7 +39,7 @@ namespace
 layers
 {
 class
-APZCTreeManagerChild
+APZChild
 ;
 class
 RemoteCompositorSession
@@ -63,7 +63,7 @@ CompositorWidgetDelegate
 aWidgetDelegate
 RefPtr
 <
-APZCTreeManagerChild
+APZChild
 >
 &
 &
@@ -135,7 +135,7 @@ private
 :
 RefPtr
 <
-APZCTreeManagerChild
+APZChild
 >
 mAPZ
 ;

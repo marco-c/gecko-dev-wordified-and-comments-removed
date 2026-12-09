@@ -16144,6 +16144,13 @@ MakeRefPtr
 APZChild
 >
 (
+)
+;
+apzChild
+-
+>
+SetController
+(
 contentController
 )
 ;
