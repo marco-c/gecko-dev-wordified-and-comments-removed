@@ -3056,10 +3056,6 @@ std
 string
 extra_
 ;
-static
-bool
-log_timestamp_
-;
 #
 else
 #
