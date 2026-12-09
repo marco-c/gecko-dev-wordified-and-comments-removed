@@ -225,8 +225,12 @@ CaptureFrameNow
 bool
 CompleteRequest
 (
+const
+RefPtr
+<
 CaptureFrameRequest
-*
+>
+&
 aRequest
 )
 ;
