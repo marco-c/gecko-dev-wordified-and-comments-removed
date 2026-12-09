@@ -2155,6 +2155,11 @@ codec_type
 int
 spatial_idx
 =
+std
+:
+:
+max
+(
 encoded_frame
 .
 SpatialIndex
@@ -2163,6 +2168,8 @@ SpatialIndex
 .
 value_or
 (
+0
+)
 encoded_frame
 .
 SimulcastIndex
@@ -2703,6 +2710,11 @@ RtpTimestamp
 )
 spatial_idx
 =
+std
+:
+:
+max
+(
 encoded_frame
 .
 SpatialIndex
@@ -2711,6 +2723,8 @@ SpatialIndex
 .
 value_or
 (
+0
+)
 encoded_frame
 .
 SimulcastIndex
@@ -2971,6 +2985,11 @@ RtpTimestamp
 )
 spatial_idx
 =
+std
+:
+:
+max
+(
 encoded_frame
 .
 SpatialIndex
@@ -2979,6 +2998,8 @@ SpatialIndex
 .
 value_or
 (
+0
+)
 encoded_frame
 .
 SimulcastIndex
@@ -6223,6 +6244,11 @@ nullopt
 int
 spatial_idx
 =
+std
+:
+:
+max
+(
 encoded_frame
 .
 SpatialIndex
@@ -6231,6 +6257,8 @@ SpatialIndex
 .
 value_or
 (
+0
+)
 encoded_frame
 .
 SimulcastIndex
@@ -11990,6 +12018,11 @@ encoded_frame
 int
 sidx
 =
+std
+:
+:
+max
+(
 encoded_frame
 .
 SpatialIndex
@@ -11998,6 +12031,8 @@ SpatialIndex
 .
 value_or
 (
+0
+)
 encoded_frame
 .
 SimulcastIndex
