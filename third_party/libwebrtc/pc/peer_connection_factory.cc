@@ -778,7 +778,7 @@ signaling_thread
 )
 )
 ;
-worker_thread
+network_thread
 (
 )
 -
@@ -805,7 +805,7 @@ this
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -1210,7 +1210,7 @@ media_engine
 nullptr
 )
 {
-worker_thread
+network_thread
 (
 )
 -
@@ -1270,7 +1270,7 @@ max_size_bytes
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -1392,7 +1392,7 @@ StopAecDump
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -2069,7 +2069,7 @@ Create
 (
 id
 source
-worker_thread
+network_thread
 (
 )
 )
@@ -2083,7 +2083,7 @@ Create
 signaling_thread
 (
 )
-worker_thread
+network_thread
 (
 )
 track

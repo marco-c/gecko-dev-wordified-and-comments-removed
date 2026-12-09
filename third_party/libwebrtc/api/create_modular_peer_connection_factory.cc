@@ -178,7 +178,7 @@ signaling_thread
 pc_factory
 -
 >
-worker_thread
+network_thread
 (
 )
 pc_factory
