@@ -25891,7 +25891,7 @@ lastFallbackLocale
 string
 ;
 readonly
-appLocalesAsBCP47
+appLocales
 :
 string
 [
@@ -25938,7 +25938,7 @@ string
 ]
 ;
 readonly
-appLocaleAsBCP47
+appLocale
 :
 string
 ;

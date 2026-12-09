@@ -2943,7 +2943,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 uiLang
 )

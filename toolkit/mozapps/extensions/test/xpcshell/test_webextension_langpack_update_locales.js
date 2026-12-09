@@ -604,7 +604,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 let
 fired
@@ -819,7 +819,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 appLocales
 "
 App

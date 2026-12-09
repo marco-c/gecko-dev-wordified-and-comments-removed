@@ -1441,7 +1441,7 @@ false
 nsAutoCString
 locale
 ;
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 locale
 )
@@ -2196,7 +2196,7 @@ NS_IMETHODIMP
 LocaleService
 :
 :
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 nsTArray
 <
@@ -2237,7 +2237,7 @@ NS_IMETHODIMP
 LocaleService
 :
 :
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 nsACString
 &
@@ -2330,7 +2330,7 @@ return
 NS_OK
 ;
 }
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 aRetVal
 )
@@ -2357,7 +2357,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocale
 )
@@ -2381,7 +2381,7 @@ regionalPrefsLocales
 )
 )
 {
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 aRetVal
 )
@@ -2417,7 +2417,7 @@ return
 NS_OK
 ;
 }
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 aRetVal
 )

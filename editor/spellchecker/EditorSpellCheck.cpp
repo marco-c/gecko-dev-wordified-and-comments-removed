@@ -4368,7 +4368,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocaleStr
 )
@@ -4743,7 +4743,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 appLocaleStr
 )

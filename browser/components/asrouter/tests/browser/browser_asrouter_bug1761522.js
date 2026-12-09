@@ -1130,7 +1130,7 @@ prop
 =
 =
 "
-appLocaleAsBCP47
+appLocale
 "
 )
 {
@@ -1221,7 +1221,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 ja
 -

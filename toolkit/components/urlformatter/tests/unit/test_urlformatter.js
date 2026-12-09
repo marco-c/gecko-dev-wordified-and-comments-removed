@@ -43,7 +43,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 var
 OSVersion

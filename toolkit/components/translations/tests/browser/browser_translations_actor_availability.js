@@ -76,7 +76,7 @@ test_top_level_child_actor_created_after_translation_request
 {
 const
 {
-appLocaleAsBCP47
+appLocale
 }
 =
 Services
@@ -86,7 +86,7 @@ locale
 if
 (
 !
-appLocaleAsBCP47
+appLocale
 .
 startsWith
 (

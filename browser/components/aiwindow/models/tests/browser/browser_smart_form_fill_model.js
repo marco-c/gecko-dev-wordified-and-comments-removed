@@ -1662,7 +1662,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 \
 n
@@ -2217,7 +2217,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 }
 \
 n

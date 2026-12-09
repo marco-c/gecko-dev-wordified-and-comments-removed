@@ -407,7 +407,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 Got
 expected

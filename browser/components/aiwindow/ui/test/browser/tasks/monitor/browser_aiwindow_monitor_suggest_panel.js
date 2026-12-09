@@ -546,7 +546,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 Assert

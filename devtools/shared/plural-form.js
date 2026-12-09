@@ -215,7 +215,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 switch

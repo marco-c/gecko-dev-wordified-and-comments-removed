@@ -263,7 +263,7 @@ prop
 =
 =
 "
-appLocaleAsBCP47
+appLocale
 "
 )
 {

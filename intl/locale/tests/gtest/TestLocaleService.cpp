@@ -266,7 +266,7 @@ und
 TEST
 (
 Intl_Locale_LocaleService
-GetAppLocalesAsBCP47
+GetAppLocales
 )
 {
 nsTArray
@@ -283,7 +283,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 appLocales
 )
@@ -301,7 +301,7 @@ IsEmpty
 TEST
 (
 Intl_Locale_LocaleService
-GetAppLocalesAsBCP47_lastIsPresent
+GetAppLocales_lastIsPresent
 )
 {
 nsAutoCString
@@ -334,7 +334,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 appLocales
 )
@@ -353,7 +353,7 @@ lastFallbackLocale
 TEST
 (
 Intl_Locale_LocaleService
-GetAppLocaleAsBCP47
+GetAppLocale
 )
 {
 nsTArray
@@ -370,7 +370,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 appLocales
 )
@@ -386,7 +386,7 @@ GetInstance
 )
 -
 >
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 locale
 )

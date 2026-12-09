@@ -6505,7 +6505,7 @@ GetInstance
 )
 -
 >
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 appLocales
 )

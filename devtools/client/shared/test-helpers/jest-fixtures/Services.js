@@ -1917,7 +1917,7 @@ appinfo
 locale
 :
 {
-appLocaleAsBCP47
+appLocale
 :
 "
 en

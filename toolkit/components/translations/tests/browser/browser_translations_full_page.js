@@ -1860,7 +1860,7 @@ test_about_translations_enabled
 {
 const
 {
-appLocaleAsBCP47
+appLocale
 }
 =
 Services
@@ -1870,7 +1870,7 @@ locale
 if
 (
 !
-appLocaleAsBCP47
+appLocale
 .
 startsWith
 (
@@ -1908,7 +1908,7 @@ is
 set
 to
 {
-appLocaleAsBCP47
+appLocale
 }
 .
 Skipping

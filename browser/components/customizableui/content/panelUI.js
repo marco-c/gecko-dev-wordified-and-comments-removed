@@ -7105,7 +7105,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 }
 function

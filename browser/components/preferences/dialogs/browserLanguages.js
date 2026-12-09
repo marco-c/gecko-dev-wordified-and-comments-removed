@@ -1810,7 +1810,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 let
 selectedLocaleSet

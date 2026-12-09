@@ -113,7 +113,7 @@ run_next_test
 add_test
 (
 function
-test_appLocalesAsBCP47
+test_appLocales
 (
 )
 {
@@ -122,7 +122,7 @@ appLocale
 =
 localeService
 .
-appLocaleAsBCP47
+appLocale
 ;
 Assert
 .
@@ -145,7 +145,7 @@ appLocales
 =
 localeService
 .
-appLocalesAsBCP47
+appLocales
 ;
 Assert
 .
@@ -1185,7 +1185,7 @@ appLocales
 =
 localeService
 .
-appLocalesAsBCP47
+appLocales
 ;
 Assert
 .
@@ -1210,7 +1210,7 @@ equal
 (
 localeService
 .
-appLocaleAsBCP47
+appLocale
 "
 ja
 -

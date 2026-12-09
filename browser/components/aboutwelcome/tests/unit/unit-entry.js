@@ -1607,7 +1607,7 @@ locale
 :
 {
 get
-appLocaleAsBCP47
+appLocale
 (
 )
 {

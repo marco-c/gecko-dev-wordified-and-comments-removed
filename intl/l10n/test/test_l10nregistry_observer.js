@@ -431,7 +431,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 ;
 Assert
 .
@@ -590,7 +590,7 @@ Services
 .
 locale
 .
-appLocalesAsBCP47
+appLocales
 appLocales
 "
 App

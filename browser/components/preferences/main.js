@@ -3603,7 +3603,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 }
@@ -4393,7 +4393,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 {
 this
@@ -4501,7 +4501,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 gMainPane
@@ -4527,7 +4527,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 gMainPane
@@ -4791,7 +4791,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 gMainPane
@@ -4817,7 +4817,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 )
 ;
 gMainPane
@@ -4855,7 +4855,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 let
 regionalPrefsLocales

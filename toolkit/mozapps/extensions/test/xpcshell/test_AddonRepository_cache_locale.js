@@ -814,7 +814,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 requestedLocale
 )
 ;
@@ -1097,7 +1097,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 en
 -
@@ -1494,7 +1494,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 "
 en
 -

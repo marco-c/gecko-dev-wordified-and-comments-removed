@@ -23,7 +23,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 setLocale
 (
@@ -114,7 +114,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 ;
 setLocale
 (

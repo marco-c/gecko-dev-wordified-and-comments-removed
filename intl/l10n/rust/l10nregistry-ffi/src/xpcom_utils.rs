@@ -445,7 +445,7 @@ unsafe
 {
 locale_service
 .
-GetAppLocalesAsBCP47
+GetAppLocales
 (
 &
 mut

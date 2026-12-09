@@ -1892,7 +1892,7 @@ unsafe
 {
 locale_service
 .
-GetAppLocaleAsBCP47
+GetAppLocale
 (
 &
 mut

@@ -548,7 +548,7 @@ Services
 .
 locale
 .
-appLocaleAsBCP47
+appLocale
 endianness
 hostname
 os
