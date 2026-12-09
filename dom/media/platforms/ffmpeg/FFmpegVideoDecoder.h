@@ -744,9 +744,17 @@ bool
 MaybeDropFrame
 (
 int64_t
+aOffset
+int64_t
 aPts
 int64_t
 aDuration
+MediaDataDecoder
+:
+:
+DecodedData
+&
+aResults
 )
 ;
 Maybe
