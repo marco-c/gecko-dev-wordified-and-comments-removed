@@ -899,10 +899,6 @@ loopInfo_
 emitLoopEnd
 (
 bce_
-JSOp
-:
-:
-Goto
 TryNoteKind
 :
 :

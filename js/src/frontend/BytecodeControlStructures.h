@@ -521,8 +521,6 @@ emitLoopEnd
 BytecodeEmitter
 *
 bce
-JSOp
-op
 TryNoteKind
 tryNoteKind
 )
