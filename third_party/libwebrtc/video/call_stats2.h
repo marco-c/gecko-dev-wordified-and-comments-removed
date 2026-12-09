@@ -21,17 +21,6 @@ api
 /
 task_queue
 /
-pending_task_safety_flag
-.
-h
-"
-#
-include
-"
-api
-/
-task_queue
-/
 task_queue_base
 .
 h
@@ -398,9 +387,6 @@ TaskQueueBase
 *
 const
 task_queue_
-;
-ScopedTaskSafety
-task_safety_
 ;
 }
 ;
