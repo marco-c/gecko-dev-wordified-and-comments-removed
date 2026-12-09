@@ -535,12 +535,10 @@ android_deps
 NOTIFY_EMAIL
 =
 '
-webrtc
--
-trooper
-grotations
+libwebrtc
+rotations
 .
-appspotmail
+google
 .
 com
 '
