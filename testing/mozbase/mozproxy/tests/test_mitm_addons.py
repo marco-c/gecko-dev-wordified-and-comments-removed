@@ -229,13 +229,10 @@ json
 )
     
 assert
-os
-.
-path
+json_path
 .
 exists
 (
-json_path
 )
     
 with

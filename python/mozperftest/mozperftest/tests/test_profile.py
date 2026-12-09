@@ -1,7 +1,9 @@
 import
-os
-import
 tempfile
+from
+pathlib
+import
+Path
 from
 unittest
 import
@@ -68,24 +70,24 @@ directory
 )
         
 assert
-os
-.
-path
+Path
+(
+profile_dir
+)
 .
 exists
 (
-profile_dir
 )
     
 assert
 not
-os
-.
-path
+Path
+(
+profile_dir
+)
 .
 exists
 (
-profile_dir
 )
 CALLS
 =
@@ -198,24 +200,24 @@ directory
 )
         
 assert
-os
-.
-path
+Path
+(
+profile_dir
+)
 .
 exists
 (
-profile_dir
 )
     
 assert
 not
-os
-.
-path
+Path
+(
+profile_dir
+)
 .
 exists
 (
-profile_dir
 )
 mock
 .

@@ -4,6 +4,10 @@ import
 subprocess
 import
 sys
+from
+pathlib
+import
+Path
 import
 etlparser
 import
@@ -412,11 +416,7 @@ msg
     
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 kwargs
 [
@@ -424,6 +424,10 @@ kwargs
 xperf_path
 "
 ]
+)
+.
+exists
+(
 )
 :
         

@@ -1104,13 +1104,10 @@ log
 "
                     
 if
-os
-.
-path
+rawlog
 .
 exists
 (
-rawlog
 )
 :
                         
@@ -1349,11 +1346,15 @@ fname
 if
 (
                     
-os
-.
-path
-.
-exists
+browser_config
+[
+"
+error_filename
+"
+]
+                    
+and
+Path
 (
 browser_config
 [
@@ -1362,13 +1363,16 @@ error_filename
 "
 ]
 )
-                    
+.
+exists
+(
+)
+                
+)
 or
 mainthread_error_count
 >
 0
-                
-)
 :
                     
 raise

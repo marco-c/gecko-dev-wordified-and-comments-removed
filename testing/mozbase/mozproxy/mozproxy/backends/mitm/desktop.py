@@ -660,15 +660,15 @@ replace
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 policies_dir
+)
+.
+exists
+(
 )
 :
             
@@ -689,13 +689,18 @@ policies_dir
 "
 )
             
-os
-.
-makedirs
+Path
 (
 self
 .
 policies_dir
+)
+.
+mkdir
+(
+parents
+=
+True
 )
         
 else

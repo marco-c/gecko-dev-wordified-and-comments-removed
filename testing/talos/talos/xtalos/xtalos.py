@@ -4,6 +4,10 @@ import
 json
 import
 os
+from
+pathlib
+import
+Path
 DEBUG_CRITICAL
 =
 0
@@ -891,7 +895,7 @@ the
 failures
 detected
 while
-runnning
+running
 the
 test
 "
@@ -957,15 +961,15 @@ xperf_path
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 options
 .
 xperf_path
+)
+.
+exists
+(
 )
 :
             

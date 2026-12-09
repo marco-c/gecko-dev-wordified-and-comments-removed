@@ -238,13 +238,10 @@ py
 )
     
 assert
-os
-.
-path
+setup_py
 .
 exists
 (
-setup_py
 )
 "
 setup
@@ -383,13 +380,10 @@ i
 )
         
 if
-os
-.
-path
+bindir
 .
 exists
 (
-bindir
 )
 :
             
@@ -434,13 +428,10 @@ i
 )
         
 if
-os
-.
-path
+virtualenv_python
 .
 exists
 (
-virtualenv_python
 )
 :
             

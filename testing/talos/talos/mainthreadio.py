@@ -847,16 +847,16 @@ return
     
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 argv
 [
 3
 ]
+)
+.
+exists
+(
 )
 :
         

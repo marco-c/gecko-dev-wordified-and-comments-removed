@@ -1952,21 +1952,17 @@ json
     
 if
 not
-os
-.
-path
+jsons_dir
 .
 exists
 (
-jsons_dir
 )
 :
         
-os
+jsons_dir
 .
 mkdir
 (
-jsons_dir
 )
     
 settings_file

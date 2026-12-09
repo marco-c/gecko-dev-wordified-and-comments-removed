@@ -1065,13 +1065,13 @@ result_dir
 )
         
 if
-os
-.
-path
+Path
+(
+result_dir
+)
 .
 exists
 (
-result_dir
 )
 :
             

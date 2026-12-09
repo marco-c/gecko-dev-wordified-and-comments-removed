@@ -1198,13 +1198,13 @@ continue
                 
 if
 not
-os
-.
-path
+Path
+(
+filename
+)
 .
 exists
 (
-filename
 )
 :
                     
@@ -1702,13 +1702,13 @@ _ccov_env
 )
                     
 if
-os
-.
-path
+Path
+(
+_ccov_path
+)
 .
 exists
 (
-_ccov_path
 )
 :
                         
@@ -1964,13 +1964,10 @@ gcda_archive_top
                 
 if
 not
-os
-.
-path
+gcda_archive_top
 .
 exists
 (
-gcda_archive_top
 )
 :
                     
@@ -2054,13 +2051,10 @@ parent
                     
 if
 not
-os
-.
-path
+gcda_archive_dest
 .
 exists
 (
-gcda_archive_dest
 )
 :
                         

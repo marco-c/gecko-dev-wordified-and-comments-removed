@@ -641,13 +641,10 @@ node_exe
     
 if
 not
-os
-.
-path
+cache_path
 .
 exists
 (
-cache_path
 )
 :
         
@@ -747,13 +744,10 @@ node_name
     
 if
 not
-os
-.
-path
+node_exe
 .
 exists
 (
-node_exe
 )
 :
         
@@ -1556,13 +1550,10 @@ path
                 
 if
 not
-os
-.
 path
 .
 exists
 (
-path
 )
 :
                     
@@ -3388,15 +3379,15 @@ False
     
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 browsertime_path
 (
 )
+)
+.
+exists
+(
 )
 :
         

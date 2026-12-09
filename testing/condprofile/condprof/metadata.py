@@ -13,8 +13,6 @@ import
 datetime
 import
 json
-import
-os
 from
 collections
 .
@@ -104,15 +102,15 @@ metadata_file
         
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 metadata_file
+)
+.
+exists
+(
 )
 :
             

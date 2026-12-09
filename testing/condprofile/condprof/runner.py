@@ -394,15 +394,15 @@ binary
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 firefox
+)
+.
+exists
+(
 )
 :
                 
@@ -437,13 +437,13 @@ firefox
 )
                     
 if
-os
-.
-path
+Path
+(
+target
+)
 .
 exists
 (
-target
 )
 :
                         
@@ -455,15 +455,15 @@ target
             
 if
 not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 firefox
+)
+.
+exists
+(
 )
 :
                 
@@ -538,33 +538,26 @@ archive
 "
 )
             
-if
-not
-os
-.
-path
-.
-exists
+Path
 (
 self
 .
 archive
 )
-:
-                
-os
 .
-makedirs
+mkdir
 (
-self
-.
-archive
+parents
+=
+True
 exist_ok
 =
 True
 )
         
 if
+(
+            
 shutil
 .
 which
@@ -575,18 +568,19 @@ geckodriver
 )
 is
 None
+            
 and
 not
-os
-.
-path
-.
-exists
+Path
 (
-            
 self
 .
 geckodriver
+)
+.
+exists
+(
+)
         
 )
 :

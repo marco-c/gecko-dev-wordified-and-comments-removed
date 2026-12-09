@@ -634,13 +634,13 @@ path
                 
 if
 not
-os
-.
-path
+Path
+(
+profile_path
+)
 .
 exists
 (
-profile_path
 )
 :
                     
