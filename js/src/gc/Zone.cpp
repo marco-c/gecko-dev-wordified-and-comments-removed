@@ -1397,6 +1397,14 @@ bool
 needs
 )
 {
+MOZ_ASSERT_IF
+(
+needs
+isGCMarkingOrVerifyingPreBarriers
+(
+)
+)
+;
 uint32_t
 newState
 =
@@ -1413,6 +1421,11 @@ Incremental
 ;
 if
 (
+isGCMarking
+(
+)
+&
+&
 gc
 -
 >
