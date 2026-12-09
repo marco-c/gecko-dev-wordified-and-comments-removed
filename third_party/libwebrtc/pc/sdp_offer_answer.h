@@ -1868,7 +1868,7 @@ sdesc
 const
 ;
 void
-UpdateTransceiverChannel
+MaybeCreateTransceiverChannel
 (
 scoped_refptr
 <
@@ -1889,9 +1889,6 @@ bundle_group
 ScopedOperationsBatcher
 &
 network_tasks
-ScopedOperationsBatcher
-&
-network_init_tasks
 )
 RTC_RUN_ON
 (

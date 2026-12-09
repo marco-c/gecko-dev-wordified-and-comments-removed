@@ -775,9 +775,6 @@ RtpTransportInternal
 transport_lookup
 ScopedOperationsBatcher
 &
-worker_tasks
-ScopedOperationsBatcher
-&
 network_tasks
 )
 ;
