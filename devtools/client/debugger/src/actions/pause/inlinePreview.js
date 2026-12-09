@@ -452,8 +452,7 @@ line
 name
 client
 selectedFrame
-.
-thread
+getState
 )
 ;
 seenBindings
@@ -487,7 +486,8 @@ bindingData
 pausedOnLine
 name
 client
-thread
+selectedFrame
+getState
 )
 {
 if
@@ -590,6 +590,14 @@ undefined
 continue
 ;
 }
+validateSelectedFrame
+(
+getState
+(
+)
+selectedFrame
+)
+;
 const
 {
 displayName
@@ -605,7 +613,7 @@ bindingData
 value
 ref
 client
-thread
+selectedFrame
 )
 ;
 if
@@ -662,7 +670,7 @@ name
 value
 ref
 client
-thread
+selectedFrame
 )
 {
 let
@@ -716,7 +724,7 @@ contents
 value
 }
 }
-thread
+selectedFrame
 )
 ;
 }

@@ -168,7 +168,7 @@ null
 ;
 }
 const
-trace
+traceResource
 =
 getAllTraces
 (
@@ -182,7 +182,7 @@ selectedTraceIndex
 ;
 if
 (
-trace
+traceResource
 [
 TRACER_FIELDS_INDEXES
 .
@@ -292,7 +292,7 @@ expression
 const
 argumentValues
 =
-trace
+traceResource
 [
 TRACER_FIELDS_INDEXES
 .
@@ -302,7 +302,7 @@ ENTER_ARGS
 const
 argumentNames
 =
-trace
+traceResource
 [
 TRACER_FIELDS_INDEXES
 .
@@ -416,6 +416,11 @@ getBoundingClientRect
 (
 )
 expression
+targetFront
+:
+traceResource
+.
+targetFront
 root
 resultGrip
 }
@@ -771,6 +776,17 @@ getBoundingClientRect
 (
 )
 expression
+targetFront
+:
+selectedFrame
+?
+.
+targetFront
+|
+|
+thread
+.
+targetFront
 root
 resultGrip
 }
@@ -889,6 +905,11 @@ target
 getBoundingClientRect
 (
 )
+targetFront
+:
+exception
+.
+targetFront
 exception
 }
 ;

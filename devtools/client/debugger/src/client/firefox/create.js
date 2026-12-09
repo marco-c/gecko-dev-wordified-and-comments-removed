@@ -140,7 +140,7 @@ async
 function
 createFrame
 (
-thread
+targetFront
 frame
 index
 =
@@ -196,7 +196,14 @@ id
 frame
 .
 actorID
+targetFront
 thread
+:
+targetFront
+.
+threadFront
+.
+actorID
 displayName
 :
 frame
@@ -1113,7 +1120,7 @@ async
 function
 createPause
 (
-threadActorID
+targetFront
 pausedThreadState
 )
 {
@@ -1123,7 +1130,7 @@ frame
 await
 createFrame
 (
-threadActorID
+targetFront
 pausedThreadState
 .
 frame
@@ -1133,7 +1140,11 @@ return
 {
 thread
 :
-threadActorID
+targetFront
+.
+threadFront
+.
+actorID
 frame
 why
 :
@@ -1189,6 +1200,7 @@ targetFront
 targetForm
 .
 threadActor
+targetFront
 url
 :
 targetFront

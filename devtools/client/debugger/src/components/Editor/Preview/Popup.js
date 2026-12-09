@@ -550,6 +550,7 @@ const
 preview
 :
 {
+targetFront
 root
 exception
 previewType
@@ -705,6 +706,7 @@ createElement
 (
 ObjectInspector
 {
+targetFront
 roots
 :
 [

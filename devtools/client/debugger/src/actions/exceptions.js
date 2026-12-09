@@ -65,6 +65,11 @@ const
 exception
 =
 {
+targetFront
+:
+resource
+.
+targetFront
 columnNumber
 lineNumber
 sourceActorId
