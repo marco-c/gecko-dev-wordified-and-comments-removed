@@ -16224,6 +16224,14 @@ StaticPrefs
 media_rdd_process_enabled
 (
 )
+&
+&
+StaticPrefs
+:
+:
+media_rdd_process_eager_launch
+(
+)
 )
 {
 RDDProcessManager
