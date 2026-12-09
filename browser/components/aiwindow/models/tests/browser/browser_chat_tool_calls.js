@@ -1705,7 +1705,7 @@ spy
 (
 GetPageContent
 "
-getPageContentText
+getPageContent
 "
 )
 ;
@@ -5025,7 +5025,7 @@ spy
 (
 GetPageContent
 "
-getPageContentText
+getPageContent
 "
 )
 ;
@@ -6901,7 +6901,7 @@ spy
 (
 GetPageContent
 "
-getPageContentText
+getPageContent
 "
 )
 ;
@@ -7431,7 +7431,7 @@ spy
 (
 GetPageContent
 "
-getPageContentText
+getPageContent
 "
 )
 ;
@@ -12181,7 +12181,7 @@ spy
 (
 GetPageContent
 "
-getPageContentText
+getPageContent
 "
 )
 ;
