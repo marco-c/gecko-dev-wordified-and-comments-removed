@@ -19,19 +19,16 @@ StructuredLogger
 set_default_logger
 here
 =
-os
-.
-path
-.
-abspath
-(
 Path
 (
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 set_default_logger
 (
 StructuredLogger
@@ -176,22 +173,7 @@ playback_files
 str
 (
             
-Path
-(
-os
-.
-path
-.
-abspath
-(
-Path
-(
-__file__
-)
-.
-parent
-)
-)
+here
 .
 parent
             

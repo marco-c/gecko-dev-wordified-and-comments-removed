@@ -91,11 +91,9 @@ self
 .
 node_path
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 find_node_executable
 (
@@ -103,6 +101,11 @@ find_node_executable
 [
 0
 ]
+)
+.
+absolute
+(
+)
 )
     
 def

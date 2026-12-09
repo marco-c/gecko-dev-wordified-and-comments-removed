@@ -1,7 +1,9 @@
 import
 argparse
+from
+pathlib
 import
-os
+Path
 from
 mozlog
 .
@@ -1404,17 +1406,20 @@ error_filename
         
 default
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 "
 browser_failures
 .
 txt
 "
+)
+.
+absolute
+(
+)
 )
         
 help

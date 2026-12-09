@@ -121,11 +121,7 @@ import
 TooltoolMixin
 scripts_path
 =
-os
-.
-path
-.
-abspath
+str
 (
 Path
 (
@@ -137,6 +133,10 @@ __file__
 parent
 .
 parent
+.
+absolute
+(
+)
 )
 external_tools_path
 =

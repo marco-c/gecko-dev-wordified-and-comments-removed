@@ -5,8 +5,6 @@ itertools
 import
 json
 import
-os
-import
 pathlib
 from
 contextlib
@@ -123,12 +121,6 @@ import
 LogProcessor
 here
 =
-os
-.
-path
-.
-abspath
-(
 pathlib
 .
 Path
@@ -136,8 +128,11 @@ Path
 __file__
 )
 .
-parent
+absolute
+(
 )
+.
+parent
 build
 =
 MozbuildObject
@@ -146,7 +141,10 @@ from_environment
 (
 cwd
 =
+str
+(
 here
+)
 )
 vcs
 =
