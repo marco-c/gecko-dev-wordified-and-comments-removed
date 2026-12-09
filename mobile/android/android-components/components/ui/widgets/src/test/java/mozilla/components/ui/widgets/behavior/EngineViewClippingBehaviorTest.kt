@@ -99,6 +99,14 @@ TextView
 import
 androidx
 .
+appcompat
+.
+widget
+.
+AppCompatTextView
+import
+androidx
+.
 coordinatorlayout
 .
 widget
@@ -2010,7 +2018,7 @@ context
 Context
 )
 :
-TextView
+AppCompatTextView
 (
 context
 )
