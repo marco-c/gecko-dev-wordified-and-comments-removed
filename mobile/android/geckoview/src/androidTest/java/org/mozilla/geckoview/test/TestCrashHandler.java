@@ -10,6 +10,13 @@ test
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 app
 .
 Notification
@@ -1785,6 +1792,12 @@ OK
 ;
 }
 Override
+SuppressLint
+(
+"
+ForegroundServiceType
+"
+)
 public
 synchronized
 int
