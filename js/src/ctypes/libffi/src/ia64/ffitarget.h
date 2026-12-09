@@ -32,6 +32,10 @@ instead
 #
 endif
 #
+define
+FFI_SIZEOF_ARG
+8
+#
 ifndef
 LIBFFI_ASM
 typedef
