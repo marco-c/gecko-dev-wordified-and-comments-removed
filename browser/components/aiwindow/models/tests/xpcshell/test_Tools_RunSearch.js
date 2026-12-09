@@ -562,6 +562,17 @@ fakeWin
 closed
 :
 false
+document
+:
+{
+getElementById
+:
+(
+)
+=
+>
+null
+}
 gBrowser
 :
 {
