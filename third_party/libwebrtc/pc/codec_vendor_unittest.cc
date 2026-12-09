@@ -2164,6 +2164,7 @@ RtpTransceiverDirection
 kSendOnly
 current_content
 video_codecs
+false
 pt_suggester
 )
 ;
@@ -2343,6 +2344,7 @@ RtpTransceiverDirection
 kSendOnly
 current_content
 remote_codecs
+false
 pt_suggester
 )
 ;
@@ -5528,6 +5530,7 @@ RtpTransceiverDirection
 kSendRecv
 nullptr
 codecs_from_offer
+false
 pt_suggester
 )
 ;
@@ -5731,6 +5734,7 @@ RtpTransceiverDirection
 kSendRecv
 nullptr
 codecs_from_offer
+false
 pt_suggester
 )
 ;
@@ -6252,6 +6256,7 @@ nullptr
 Vp8AndAv1Offer
 (
 )
+false
 pt_suggester
 )
 ;

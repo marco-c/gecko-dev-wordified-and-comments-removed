@@ -3321,6 +3321,7 @@ offer_result
 value
 (
 )
+false
 pt_suggester_
 )
 ;

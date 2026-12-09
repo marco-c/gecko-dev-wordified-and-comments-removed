@@ -6871,6 +6871,11 @@ offer_content_description
 codecs
 (
 )
+NegotiateSframeUsage
+(
+offer_content_description
+media_description_options
+)
 *
 codec_lookup_helper_
 -

@@ -8764,6 +8764,14 @@ break
 }
 }
 }
+if
+(
+!
+sframe_options_
+.
+required
+)
+{
 for
 (
 size_t
@@ -8822,6 +8830,7 @@ value
 ;
 break
 ;
+}
 }
 }
 if
