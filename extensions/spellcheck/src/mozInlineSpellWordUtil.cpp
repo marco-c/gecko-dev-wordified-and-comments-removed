@@ -573,15 +573,8 @@ rangeBoundaryOffset
 =
 aRangeBoundary
 .
-Offset
+ValidOffset
 (
-RangeBoundary
-:
-:
-OffsetFilter
-:
-:
-kValidOffsets
 )
 ;
 MOZ_ASSERT
