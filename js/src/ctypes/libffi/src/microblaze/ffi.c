@@ -460,7 +460,7 @@ memcpy
 (
 addr
 value
-size
+aligned_size
 )
 ;
 }
