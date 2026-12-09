@@ -25891,13 +25891,6 @@ lastFallbackLocale
 string
 ;
 readonly
-appLocalesAsLangTags
-:
-string
-[
-]
-;
-readonly
 appLocalesAsBCP47
 :
 string
@@ -25943,11 +25936,6 @@ i32
 string
 [
 ]
-;
-readonly
-appLocaleAsLangTag
-:
-string
 ;
 readonly
 appLocaleAsBCP47
