@@ -128,7 +128,6 @@ return
 mScrollContainerFrame
 ;
 }
-static
 void
 ComputeStickyOffsets
 (
@@ -136,6 +135,7 @@ nsIFrame
 *
 aFrame
 )
+const
 ;
 nsPoint
 ComputePosition
@@ -243,14 +243,6 @@ aScrollPosition
 nsIFrame
 *
 aSubtreeRoot
-)
-;
-void
-ScrollPositionDidChange
-(
-const
-nsPoint
-&
 )
 ;
 ~
