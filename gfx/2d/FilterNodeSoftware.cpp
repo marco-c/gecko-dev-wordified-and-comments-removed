@@ -2449,7 +2449,7 @@ const
 IntRect
 &
 aDestRect
-ConvolveMatrixEdgeMode
+EdgeMode
 aEdgeMode
 )
 {
@@ -4204,7 +4204,7 @@ IntRect
 aRect
 FormatHint
 aFormatHint
-ConvolveMatrixEdgeMode
+EdgeMode
 aEdgeMode
 const
 IntRect
@@ -11220,7 +11220,7 @@ tvLength
 int32_t
 val
 =
-int32_t
+NS_lround
 (
 255
 *
@@ -12655,7 +12655,7 @@ mEdgeMode
 =
 static_cast
 <
-ConvolveMatrixEdgeMode
+EdgeMode
 >
 (
 aEdgeMode

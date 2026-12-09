@@ -358,7 +358,7 @@ ATT_CONVOLVE_MATRIX_PRESERVE_ALPHA
 }
 ;
 enum
-ConvolveMatrixEdgeMode
+EdgeMode
 {
 EDGE_MODE_DUPLICATE
 =
