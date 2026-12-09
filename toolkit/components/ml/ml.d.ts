@@ -824,6 +824,11 @@ peakMemorySampleIntervalMs
 :
 number
 ;
+peakMemoryProcess
+?
+:
+string
+;
 }
 export
 interface
