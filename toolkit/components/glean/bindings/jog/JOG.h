@@ -49,7 +49,7 @@ aCategoryName
 )
 ;
 static
-bool
+void
 EnsureRuntimeMetricsRegistered
 (
 bool
