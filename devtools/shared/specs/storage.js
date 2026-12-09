@@ -149,6 +149,11 @@ protocol
 generateActorSpec
 (
 {
+bypassActorIDCheck
+:
+options
+.
+bypassActorIDCheck
 typeName
 :
 options
@@ -422,6 +427,9 @@ storeObjectType
 "
 cookiestoreobject
 "
+bypassActorIDCheck
+:
+true
 methods
 :
 Object
@@ -803,6 +811,9 @@ storeObjectType
 "
 extensionstoreobject
 "
+bypassActorIDCheck
+:
+true
 methods
 :
 Object
@@ -1131,6 +1142,9 @@ storeObjectType
 "
 idbstoreobject
 "
+bypassActorIDCheck
+:
+true
 methods
 :
 {
