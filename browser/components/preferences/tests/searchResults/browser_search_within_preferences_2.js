@@ -14,15 +14,9 @@ let
 l10nId
 =
 "
-confirm
--
-browser
--
 language
 -
-change
--
-button
+header
 "
 ;
 await
@@ -133,7 +127,7 @@ let
 query
 =
 "
-Apply
+Language
 "
 ;
 let
@@ -283,7 +277,7 @@ let
 query
 =
 "
-Apply
+Language
 "
 ;
 let
