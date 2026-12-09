@@ -34515,14 +34515,6 @@ documentHasUserInteracted
 :
 boolean
 ;
-allowListFutureDocumentsCreatedFromThisRedirectChain
-:
-boolean
-;
-needForCheckingAntiTrackingHeuristic
-:
-boolean
-;
 cspNonce
 :
 string
