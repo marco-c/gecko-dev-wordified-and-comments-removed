@@ -1692,7 +1692,7 @@ OnOperationsChainEmpty
 (
 )
 ;
-void
+bool
 SetAssociatedRemoteStreams
 (
 scoped_refptr
