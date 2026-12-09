@@ -1333,6 +1333,9 @@ browser
 useButton
 :
 true
+action
+:
+null
 }
 )
 ;
