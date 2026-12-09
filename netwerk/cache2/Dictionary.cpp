@@ -5720,6 +5720,10 @@ mType
 =
 aType
 ;
+mCreate
+=
+aCreate
+;
 mCallback
 =
 aCallback
@@ -5893,13 +5897,8 @@ result
 ;
 if
 (
-mType
 !
-=
-ExtContentPolicy
-:
-:
-TYPE_OTHER
+mCreate
 )
 {
 nsCString
