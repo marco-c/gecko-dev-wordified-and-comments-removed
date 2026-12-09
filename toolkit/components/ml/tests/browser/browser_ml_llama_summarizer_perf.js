@@ -100,12 +100,6 @@ q8_0
 .
 gguf
 "
-useMmap
-:
-false
-useMlock
-:
-false
 perfModelId
 :
 "
@@ -159,12 +153,6 @@ Q8_0
 .
 gguf
 "
-useMmap
-:
-false
-useMlock
-:
-false
 perfModelId
 :
 "
