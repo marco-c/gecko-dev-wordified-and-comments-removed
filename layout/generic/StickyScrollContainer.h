@@ -123,11 +123,7 @@ ScrollContainer
 (
 )
 const
-{
-return
-mScrollContainerFrame
 ;
-}
 void
 ComputeStickyOffsets
 (
@@ -377,10 +373,10 @@ GetStickyScrollport
 )
 const
 ;
-ScrollContainerFrame
+nsIFrame
 *
 const
-mScrollContainerFrame
+mOwnerFrame
 ;
 DepthOrderedFrameList
 mFrames
