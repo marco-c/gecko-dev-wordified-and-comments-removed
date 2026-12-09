@@ -67089,6 +67089,15 @@ nsITerminatorTest
 extends
 nsISupports
 {
+advancePhaseForTest
+(
+aPhaseName
+:
+string
+)
+:
+void
+;
 getTicksForShutdownPhases
 (
 )
