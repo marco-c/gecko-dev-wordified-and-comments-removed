@@ -3763,6 +3763,22 @@ label
 "
 ]
         
+env
+[
+"
+RAPTOR_TASK_PROJECT
+"
+]
+=
+config
+.
+params
+[
+"
+project
+"
+]
+        
 if
 task
 [
