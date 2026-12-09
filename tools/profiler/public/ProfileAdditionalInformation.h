@@ -358,7 +358,16 @@ DeduplicateEntries
 (
 )
 ;
+DeduplicateJSSourceEntries
+(
+)
+;
 }
+void
+DeduplicateJSSourceEntries
+(
+)
+;
 void
 ToJSValue
 (
