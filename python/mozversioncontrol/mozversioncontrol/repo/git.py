@@ -847,10 +847,13 @@ refs
 -
 1
 ]
-[
-1
-:
-]
+.
+removeprefix
+(
+"
+-
+"
+)
         
 return
 self
