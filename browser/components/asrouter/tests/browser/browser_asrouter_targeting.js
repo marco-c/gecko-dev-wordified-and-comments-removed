@@ -18146,16 +18146,7 @@ found
 true
 backupFileToRestore
 :
-"
-/
-tmp
-/
-profile
--
-backup
-.
-jsonlz4
-"
+true
 multipleBackupsFound
 :
 false
