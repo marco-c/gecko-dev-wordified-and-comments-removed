@@ -114,6 +114,17 @@ h
 #
 include
 "
+mozilla
+/
+dom
+/
+Element
+.
+h
+"
+#
+include
+"
 nsCOMPtr
 .
 h
@@ -221,9 +232,6 @@ dom
 {
 class
 ContentParent
-;
-class
-Element
 ;
 }
 namespace
