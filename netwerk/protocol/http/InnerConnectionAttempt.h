@@ -431,6 +431,12 @@ RefusedConnect
 >
 mRefusedConnect
 ;
+RefPtr
+<
+ProxyConnectResponseHead
+>
+mEstablishedConnect
+;
 TimeStamp
 mStart
 ;
