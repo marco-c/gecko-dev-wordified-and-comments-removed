@@ -1123,6 +1123,13 @@ flags
 -
 s
 "
+"
+-
+n
+"
+"
+auto
+"
 ]
     
 conditions
@@ -1306,14 +1313,12 @@ get
 local
 "
 )
-:
-        
-if
+and
 binary_path
 is
 None
 :
-            
+        
 environ
 [
 "
@@ -1325,21 +1330,6 @@ command_context
 .
 get_binary_path
 (
-)
-        
-flags
-.
-extend
-(
-[
-"
--
-n
-"
-"
-auto
-"
-]
 )
     
 if
