@@ -1347,6 +1347,14 @@ it
 return
 ;
 }
+MOZ_RELEASE_ASSERT
+(
+mInstanceSerialIndex
+!
+=
+UINT64_MAX
+)
+;
 aInstanceTime
 -
 >

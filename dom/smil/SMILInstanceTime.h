@@ -319,7 +319,7 @@ GetBaseTime
 )
 ;
 }
-uint32_t
+uint64_t
 Serial
 (
 )
@@ -332,7 +332,7 @@ mSerial
 void
 SetSerial
 (
-uint32_t
+uint64_t
 aIndex
 )
 {
@@ -373,7 +373,7 @@ nullptr
 SMILTimeValue
 mTime
 ;
-uint32_t
+uint64_t
 mSerial
 =
 0

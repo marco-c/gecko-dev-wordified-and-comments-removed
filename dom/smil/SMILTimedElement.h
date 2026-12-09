@@ -1110,7 +1110,7 @@ mEndInstances
 IntervalList
 mOldIntervals
 ;
-uint32_t
+uint64_t
 mInstanceSerialIndex
 =
 0
