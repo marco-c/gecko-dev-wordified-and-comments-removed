@@ -218,7 +218,7 @@ constexpr
 size_t
 kPoolDataAlignment
 =
-8
+16
 ;
 static_assert
 (
