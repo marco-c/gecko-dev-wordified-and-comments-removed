@@ -9,6 +9,10 @@ os
 import
 sys
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -1504,16 +1508,15 @@ bin
     
 binary
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 bin_dir
 "
 firefox
 "
+)
 )
     
 mach_commands
@@ -1603,11 +1606,9 @@ path
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 bin_dir
 "
@@ -1615,8 +1616,8 @@ bin_dir
 .
 /
 Resources
-/
 "
+)
 )
     
 else

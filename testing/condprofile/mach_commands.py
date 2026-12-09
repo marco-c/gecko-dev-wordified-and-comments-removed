@@ -7,6 +7,10 @@ sys
 import
 tempfile
 from
+pathlib
+import
+Path
+from
 mach
 .
 decorators
@@ -21,11 +25,9 @@ import
 BinaryNotFoundException
 requirements
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -43,6 +45,7 @@ base
 .
 txt
 "
+)
 )
 def
 _init

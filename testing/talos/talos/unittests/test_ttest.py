@@ -7,6 +7,10 @@ sys
 import
 types
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -372,16 +376,10 @@ browser_config
 browser_path
 "
 :
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 firefox
 "
@@ -799,11 +797,9 @@ args
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 env
 .
@@ -813,6 +809,7 @@ profile_dir
 "
 minidumps
 "
+)
 )
     
 assert
@@ -912,13 +909,11 @@ MOZ_MAIN_THREAD_IO_LOG
 ]
 =
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 env
 .
 here
@@ -927,6 +922,7 @@ mainthread_io
 .
 log
 "
+)
     
 )
     
@@ -969,11 +965,9 @@ cycles
     
 rawlog
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 env
 .
@@ -983,6 +977,7 @@ mainthread_io
 .
 log
 "
+)
 )
     
 with

@@ -7,6 +7,10 @@ contextlib
 import
 ExitStack
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -300,11 +304,9 @@ args
     
 pageset_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -321,6 +323,7 @@ amazon
 .
 manifest
 "
+)
 )
     
 config
@@ -340,17 +343,16 @@ playback_files
 "
 :
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 files
 "
 pageset_name
+)
 )
 ]
         
@@ -637,11 +639,9 @@ args
     
 pageset_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -658,6 +658,7 @@ amazon
 .
 manifest
 "
+)
 )
     
 config
@@ -928,11 +929,9 @@ _s
     
 pageset_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -949,6 +948,7 @@ amazon
 .
 manifest
 "
+)
 )
     
 config
@@ -1226,11 +1226,9 @@ args
     
 pageset_name
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -1247,6 +1245,7 @@ amazon
 .
 manifest
 "
+)
 )
     
 config

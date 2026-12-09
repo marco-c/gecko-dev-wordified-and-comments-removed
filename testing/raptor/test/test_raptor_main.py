@@ -13,6 +13,10 @@ argparse
 import
 Namespace
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -105,11 +109,7 @@ spec_from_file_location
 "
 raptor_main_under_test
 "
-os
-.
-path
-.
-join
+Path
 (
 raptor_dir
 "

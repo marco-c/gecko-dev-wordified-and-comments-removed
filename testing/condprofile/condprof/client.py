@@ -13,6 +13,10 @@ tempfile
 import
 time
 from
+pathlib
+import
+Path
+from
 mozprofile
 .
 prefs
@@ -501,14 +505,13 @@ name
         
 js_file
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 profile_dir
 name
+)
 )
         
 prefs
@@ -1057,14 +1060,13 @@ download_dir
     
 downloaded_archive
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 download_dir
 filename
+)
 )
     
 logger
@@ -1535,11 +1537,9 @@ mkdtemp
     
 downloaded_changelog
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 download_dir
 "
@@ -1547,6 +1547,7 @@ changelog
 .
 json
 "
+)
 )
     
 def

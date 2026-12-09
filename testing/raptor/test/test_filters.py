@@ -4,6 +4,10 @@ import
 os
 import
 sys
+from
+pathlib
+import
+Path
 import
 mozunit
 import
@@ -27,11 +31,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -44,6 +46,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .

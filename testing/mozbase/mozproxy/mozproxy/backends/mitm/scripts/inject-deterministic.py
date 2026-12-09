@@ -11,6 +11,10 @@ os
 import
 path
 from
+pathlib
+import
+Path
+from
 mitmproxy
 import
 ctx
@@ -972,9 +976,7 @@ with
 open
 (
                     
-path
-.
-join
+Path
 (
 path
 .

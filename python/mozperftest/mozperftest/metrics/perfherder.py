@@ -3,8 +3,6 @@ hashlib
 import
 json
 import
-os
-import
 pathlib
 import
 statistics
@@ -1076,11 +1074,9 @@ perfherder
 results
 to
 {
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 output
 perfherder_file

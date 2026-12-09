@@ -9,6 +9,10 @@ sys
 import
 types
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -3863,19 +3867,14 @@ inst
 profile_data_dir
 =
 =
-os
-.
-path
-.
-join
-(
 str
 (
 tmp_path
-)
+/
 "
 testing
 "
+/
 "
 profiles
 "
@@ -3917,11 +3916,9 @@ inst
 profile_data_dir
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 /
@@ -3933,6 +3930,7 @@ testing
 "
 profiles
 "
+)
 )
     
 monkeypatch
@@ -3952,11 +3950,9 @@ inst
 profile_data_dir
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 perftest
 .
@@ -3964,6 +3960,7 @@ here
 "
 profile_data
 "
+)
 )
 def
 test_artifact_dir
@@ -4105,11 +4102,9 @@ inst
 artifact_dir
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 /
@@ -4124,6 +4119,7 @@ mozharness
 "
 build
 "
+)
 )
 def
 test_run_test_setup_starts_playback_and_skips_prefs_for_chrome
@@ -5056,11 +5052,9 @@ raptor_json_path
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 perftest
 .
@@ -5070,6 +5064,7 @@ raptor
 .
 json
 "
+)
 )
     
 assert
@@ -5241,11 +5236,9 @@ raptor_json_path
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -5257,6 +5250,7 @@ local
 .
 json
 "
+)
 )
     
 inst
@@ -5963,11 +5957,7 @@ true
     
 pb_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 perftest
 .
@@ -5995,13 +5985,10 @@ playback_files
 =
 [
         
-os
-.
-path
-.
-join
+str
 (
 pb_dir
+/
 "
 a
 .
@@ -6009,13 +5996,10 @@ manifest
 "
 )
         
-os
-.
-path
-.
-join
+str
 (
 pb_dir
+/
 "
 b
 .
@@ -6259,11 +6243,9 @@ playback_files
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 perftest
 .
@@ -6281,6 +6263,7 @@ c
 .
 manifest
 "
+)
 )
     
 ]

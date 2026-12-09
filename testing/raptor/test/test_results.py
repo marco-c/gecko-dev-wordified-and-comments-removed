@@ -7,6 +7,10 @@ sys
 import
 tarfile
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -616,11 +620,9 @@ True
     
 path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 test_dir
 "
@@ -628,6 +630,7 @@ browsertime
 .
 json
 "
+)
 )
     
 with
@@ -3442,11 +3445,9 @@ bt_handler
     
 bt_json
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 root
@@ -3464,6 +3465,7 @@ browsertime
 .
 json
 "
+)
 )
     
 assert
@@ -4674,14 +4676,13 @@ video
 "
 :
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 *
 parts
+)
 )
 ]
 }
@@ -4735,14 +4736,13 @@ video
 =
 =
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 *
 new_parts
+)
 )
 ]
     
@@ -4819,11 +4819,9 @@ video
 "
 :
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 p
@@ -4836,6 +4834,7 @@ data
 .
 mp4
 "
+)
 )
 ]
 }
@@ -4886,11 +4885,9 @@ video
 =
 =
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 p
@@ -4906,6 +4903,7 @@ data
 .
 mp4
 "
+)
 )
 ]
     
@@ -7169,11 +7167,7 @@ output
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 handler
 .
@@ -8557,11 +8551,9 @@ video
 "
 :
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 pages
@@ -8577,6 +8569,7 @@ video
 .
 mp4
 "
+)
 )
 ]
 }
@@ -8678,11 +8671,9 @@ video
 "
 :
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 pages
@@ -8698,6 +8689,7 @@ video
 .
 mp4
 "
+)
 )
 ]
 }
@@ -8951,11 +8943,7 @@ True
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 test_dir
 "
@@ -8983,11 +8971,7 @@ f
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 test_dir
 "
@@ -9031,11 +9015,9 @@ video
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 pages
@@ -9054,6 +9036,7 @@ video
 .
 mp4
 "
+)
 )
     
 ]
@@ -9077,11 +9060,9 @@ video
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 pages
@@ -9100,6 +9081,7 @@ video
 .
 mp4
 "
+)
 )
     
 ]
@@ -9192,11 +9174,7 @@ warm
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 handler
 .

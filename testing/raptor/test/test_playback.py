@@ -2,6 +2,10 @@ import
 os
 import
 time
+from
+pathlib
+import
+Path
 import
 mozinfo
 import
@@ -170,13 +174,12 @@ playback_files
 =
 [
         
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
+                
 os
 .
 path
@@ -199,21 +202,21 @@ __file__
 )
 )
 )
-            
+                
 "
 raptor
 "
-            
+                
 "
 tooltool
 -
 manifests
 "
-            
+                
 "
 playback
 "
-            
+                
 "
 mitm8
 -
@@ -225,6 +228,8 @@ amazon
 .
 manifest
 "
+            
+)
         
 )
     

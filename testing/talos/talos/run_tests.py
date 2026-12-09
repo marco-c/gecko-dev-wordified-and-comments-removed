@@ -2048,11 +2048,11 @@ else
                     
 utility_path
 =
-os
+str
+(
+pathlib
 .
-path
-.
-join
+Path
 (
 obj_dir
 "
@@ -2061,6 +2061,7 @@ dist
 "
 bin
 "
+)
 )
             
 if

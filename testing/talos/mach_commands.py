@@ -9,6 +9,10 @@ socket
 import
 sys
 from
+pathlib
+import
+Path
+from
 mach
 .
 decorators
@@ -360,11 +364,9 @@ self
 .
 talos_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -376,16 +378,15 @@ testing
 talos
 "
 )
+)
         
 self
 .
 mozharness_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -397,16 +398,15 @@ testing
 mozharness
 "
 )
+)
         
 self
 .
 talos_json
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -417,18 +417,17 @@ talos
 json
 "
 )
+)
         
 self
 .
 config_file_path
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 self
 .
 _topobjdir
@@ -442,6 +441,7 @@ in_tree_conf
 .
 json
 "
+)
         
 )
         
@@ -459,13 +459,11 @@ self
 .
 virtualenv_script
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 self
 .
 topsrcdir
@@ -483,6 +481,7 @@ virtualenv
 .
 py
 "
+)
         
 )
         
@@ -490,11 +489,9 @@ self
 .
 virtualenv_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -507,6 +504,7 @@ talos
 -
 venv
 "
+)
 )
         
 self
@@ -1142,11 +1140,7 @@ get_state_dir
     
 pdfs_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 state_dir
 "
@@ -1169,13 +1163,8 @@ pdfs_dir
         
 task_id_path
 =
-os
-.
-path
-.
-join
-(
 pdfs_dir
+/
 "
 task
 -
@@ -1183,7 +1172,6 @@ id
 .
 txt
 "
-)
         
 if
 os

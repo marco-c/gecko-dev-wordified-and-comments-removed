@@ -5051,11 +5051,9 @@ site_packages
 "
 win64
 "
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 Lib
@@ -5067,16 +5065,15 @@ packages
 "
 )
 )
+)
         
 (
 "
 linux64
 "
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 lib
@@ -5089,6 +5086,7 @@ site
 -
 packages
 "
+)
 )
 )
     
@@ -5190,16 +5188,10 @@ path
 ]
 =
 =
-os
-.
-path
-.
-join
-(
 str
 (
 venv
-)
+/
 site_packages
 )
     
@@ -7316,11 +7308,9 @@ XPCSHELL_PATH
 ]
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 /
@@ -7337,6 +7327,7 @@ xpcshell
 .
 exe
 "
+)
 )
     
 assert
@@ -7486,11 +7477,9 @@ bin
 python
 "
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 r
 .
@@ -7503,6 +7492,7 @@ raptor
 .
 py
 "
+)
 )
     
 ]

@@ -256,24 +256,22 @@ profile
 profile_arcname
 =
 =
-os
-.
-path
-.
-join
+str
 (
         
-str
+pathlib
+.
+Path
 (
 env
 .
 upload_dir
-)
 "
 profile_tsvg
 .
 zip
 "
+)
     
 )
     

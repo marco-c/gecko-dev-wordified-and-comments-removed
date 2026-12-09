@@ -7,6 +7,10 @@ threading
 import
 traceback
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -43,11 +47,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -60,6 +62,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -1014,11 +1017,7 @@ true
     
 prefs_file
 =
-os
-.
-path
-.
-join
+Path
 (
 perftest_instance
 .

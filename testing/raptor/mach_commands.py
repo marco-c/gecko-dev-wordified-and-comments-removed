@@ -11,6 +11,10 @@ subprocess
 import
 sys
 from
+pathlib
+import
+Path
+from
 mach
 .
 decorators
@@ -580,11 +584,9 @@ self
 .
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -596,16 +598,15 @@ testing
 raptor
 "
 )
+)
         
 self
 .
 mozharness_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -617,18 +618,17 @@ testing
 mozharness
 "
 )
+)
         
 self
 .
 config_file_path
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 self
 .
 _topobjdir
@@ -642,6 +642,7 @@ in_tree_conf
 .
 json
 "
+)
         
 )
         
@@ -649,13 +650,11 @@ self
 .
 virtualenv_script
 =
-os
-.
-path
-.
-join
+str
 (
             
+Path
+(
 self
 .
 topsrcdir
@@ -673,6 +672,7 @@ virtualenv
 .
 py
 "
+)
         
 )
         
@@ -680,11 +680,9 @@ self
 .
 virtualenv_path
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -697,6 +695,7 @@ raptor
 -
 venv
 "
+)
 )
     
 def
@@ -980,11 +979,9 @@ path
 insert
 (
 0
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -995,6 +992,7 @@ tools
 "
 browsertime
 "
+)
 )
 )
         
@@ -1050,11 +1048,7 @@ with
 open
 (
                     
-os
-.
-path
-.
-join
+Path
 (
                         
 self
@@ -1111,11 +1105,7 @@ with
 open
 (
                         
-os
-.
-path
-.
-join
+Path
 (
                             
 self
@@ -1199,11 +1189,7 @@ _should_install
                 
 btime_cache
 =
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -1301,11 +1287,7 @@ with
 open
 (
                     
-os
-.
-path
-.
-join
+Path
 (
 self
 .
@@ -1412,11 +1394,9 @@ check_output
                     
 [
                         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 self
 .
@@ -1424,6 +1404,7 @@ topsrcdir
 "
 mach
 "
+)
 )
                         
 "
@@ -1893,11 +1874,7 @@ get_state_dir
     
 cache_path
 =
-os
-.
-path
-.
-join
+Path
 (
 state_dir
 "
@@ -2004,49 +1981,32 @@ exe
             
 node_exe_path
 =
-os
-.
-path
-.
-join
-(
 cache_path
+/
 "
 node
 "
-)
         
 else
 :
             
 node_exe_path
 =
-os
-.
-path
-.
-join
-(
 cache_path
+/
 "
 node
 "
+/
 "
 bin
 "
-)
         
 node_exe
 =
-os
-.
-path
-.
-join
-(
 node_exe_path
+/
 node_name
-)
         
 if
 not
@@ -2064,7 +2024,10 @@ return
 None
         
 return
+str
+(
 node_exe
+)
     
 node_exe
 =
@@ -2163,7 +2126,10 @@ retry
             
 cache_dir
 =
+str
+(
 cache_path
+)
         
 )
         

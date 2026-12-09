@@ -5,6 +5,10 @@ re
 import
 sys
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -2569,11 +2573,9 @@ merge
 .
 assert_any_call
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 profile_data
@@ -2583,6 +2585,7 @@ raptor
 -
 android
 "
+)
 )
 )
     

@@ -5,6 +5,10 @@ sys
 import
 types
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -1743,11 +1747,9 @@ process
 browser_path
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 dir
@@ -1755,6 +1757,7 @@ dir
 "
 firefox
 "
+)
 )
                 
 "
@@ -3192,13 +3195,11 @@ utility_path
 ]
 =
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 "
 obj
 "
@@ -3208,6 +3209,7 @@ dist
 "
 bin
 "
+)
     
 )
 def

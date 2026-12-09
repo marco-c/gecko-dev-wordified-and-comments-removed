@@ -3,6 +3,10 @@ json
 import
 os
 from
+pathlib
+import
+Path
+from
 unittest
 import
 mock
@@ -27,16 +31,15 @@ MOZPROXY_DIR
 "
 ]
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 files
 "
+)
 )
 protocol
 =
@@ -116,13 +119,11 @@ options
 .
 save_stream_file
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 os
 .
 environ
@@ -136,6 +137,7 @@ http_protocol_recording_done
 .
 mp
 "
+)
     
 )
     
@@ -213,13 +215,8 @@ done
     
 json_path
 =
-os
-.
-path
-.
-join
+Path
 (
-        
 os
 .
 environ
@@ -233,7 +230,6 @@ http_protocol_recording_done
 .
 json
 "
-    
 )
     
 assert
@@ -352,13 +348,11 @@ options
 .
 save_stream_file
 =
-os
-.
-path
-.
-join
+str
 (
         
+Path
+(
 os
 .
 environ
@@ -372,6 +366,7 @@ http_protocol_recording_done
 .
 mp
 "
+)
     
 )
     

@@ -16,6 +16,10 @@ collections
 abc
 import
 Iterable
+from
+pathlib
+import
+Path
 import
 yaml
 from
@@ -79,11 +83,7 @@ None
     
 TOOLTOOL_PATH
 =
-os
-.
-path
-.
-join
+Path
 (
 external_tools_path
 "

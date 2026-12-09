@@ -14,6 +14,10 @@ from
 optparse
 import
 OptionParser
+from
+pathlib
+import
+Path
 def
 main
 (
@@ -301,7 +305,6 @@ url
             
 print
 (
-                
 f
 "
 INFO
@@ -317,11 +320,7 @@ url
 }
 as
 {
-os
-.
-path
-.
-join
+Path
 (
 entity
 [
@@ -333,7 +332,6 @@ key
 )
 }
 "
-            
 )
             
 download_file
@@ -955,11 +953,7 @@ local_file
 =
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 path
 filename

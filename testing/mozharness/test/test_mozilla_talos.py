@@ -7,6 +7,10 @@ os
 import
 sys
 from
+pathlib
+import
+Path
+from
 unittest
 .
 mock
@@ -2653,13 +2657,11 @@ t
         
 {
             
-os
-.
-path
-.
-join
+str
 (
                 
+Path
+(
 "
 example
 .
@@ -2677,6 +2679,7 @@ index
 .
 html
 "
+)
             
 )
 :
@@ -2845,11 +2848,7 @@ cache
     
 tests_page
 =
-os
-.
-path
-.
-join
+Path
 (
         
 tests_dest
@@ -2878,13 +2877,8 @@ html
     
 fis_page
 =
-os
-.
-path
-.
-join
+Path
 (
-        
 fis_dest
 "
 tp5n
@@ -2906,7 +2900,6 @@ index
 .
 html
 "
-    
 )
     
 with
@@ -4023,11 +4016,9 @@ site_packages
 "
 win64
 "
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 Lib
@@ -4039,16 +4030,15 @@ packages
 "
 )
 )
+)
         
 (
 "
 linux64
 "
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 lib
@@ -4061,6 +4051,7 @@ site
 -
 packages
 "
+)
 )
 )
     
@@ -4204,16 +4195,10 @@ path
 ]
 =
 =
-os
-.
-path
-.
-join
-(
 str
 (
 venv
-)
+/
 site_packages
 )
     
@@ -4477,16 +4462,15 @@ assert_called_once_with
 requirements
 =
 [
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 t
 .
 talos_path
 talos_req
+)
 )
 ]
     
@@ -5272,11 +5256,9 @@ errorsummary
 =
 "
 +
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 upload
 "
@@ -5284,6 +5266,7 @@ other_errorsummary
 .
 log
 "
+)
 )
     
 ]

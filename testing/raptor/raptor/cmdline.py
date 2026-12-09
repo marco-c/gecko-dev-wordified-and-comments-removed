@@ -7,6 +7,10 @@ shutil
 import
 sys
 from
+pathlib
+import
+Path
+from
 mozlog
 .
 commandline
@@ -641,33 +645,38 @@ candidates
 =
 [
                 
-os
-.
-path
-.
-join
+str
 (
                     
+Path
+(
+                        
 os
 .
 environ
 [
 var
 ]
+                        
 "
 Google
 "
+                        
 "
 Chrome
 "
+                        
 "
 Application
 "
+                        
 "
 chrome
 .
 exe
 "
+                    
+)
                 
 )
                 
@@ -5400,11 +5409,9 @@ __file__
         
 raptor_toml
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
@@ -5412,6 +5419,7 @@ raptor
 .
 toml
 "
+)
 )
         
 for

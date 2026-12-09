@@ -717,13 +717,14 @@ symbols_path
 "
 ]
 =
-os
-.
-path
-.
-join
+str
 (
             
+pathlib
+.
+Path
+(
+                
 os
 .
 environ
@@ -740,6 +741,8 @@ crashreporter
 -
 symbols
 "
+            
+)
         
 )
 def
@@ -2272,11 +2275,9 @@ json
 with
 open
 (
-os
+pathlib
 .
-path
-.
-join
+Path
 (
 os
 .

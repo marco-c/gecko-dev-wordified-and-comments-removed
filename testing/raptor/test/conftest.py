@@ -8,6 +8,10 @@ from
 argparse
 import
 Namespace
+from
+pathlib
+import
+Path
 import
 pytest
 from
@@ -42,11 +46,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -59,6 +61,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -351,11 +354,7 @@ raptor
         
 prefs_dir
 =
-os
-.
-path
-.
-join
+Path
 (
 raptor
 .
@@ -368,13 +367,8 @@ preferences
 with
 open
 (
-os
-.
-path
-.
-join
-(
 prefs_dir
+/
 f
 "
 {
@@ -383,7 +377,6 @@ browser
 .
 json
 "
-)
 )
 as
 fh
@@ -413,16 +406,15 @@ filedir
 :
     
 return
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 here
 "
 files
 "
+)
 )
 pytest
 .

@@ -11,6 +11,10 @@ tempfile
 import
 zipfile
 from
+pathlib
+import
+Path
+from
 unittest
 .
 mock
@@ -37,11 +41,9 @@ __file__
 )
 raptor_dir
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 os
 .
@@ -54,6 +56,7 @@ here
 "
 raptor
 "
+)
 )
 sys
 .
@@ -152,11 +155,9 @@ single_profile
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -178,6 +179,7 @@ json
 .
 gz
 "
+)
 )
     
 ]
@@ -277,11 +279,9 @@ profiles
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -307,12 +307,11 @@ json
 gz
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -338,12 +337,11 @@ json
 gz
 "
 )
+)
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -368,6 +366,7 @@ json
 .
 gz
 "
+)
 )
     
 ]
@@ -425,11 +424,9 @@ warm_profile
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -452,6 +449,7 @@ json
 gz
 "
 )
+)
     
 ]
     
@@ -471,11 +469,9 @@ json
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 nav
@@ -495,6 +491,7 @@ cycle
 .
 json
 "
+)
 )
     
 ]
@@ -543,11 +540,7 @@ tarfile
 .
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 here
 "
@@ -606,16 +599,15 @@ True
 browsertime_result_dir
 "
 :
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 result_dir
 "
 amazon
 "
+)
 )
     
 }
