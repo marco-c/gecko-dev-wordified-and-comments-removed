@@ -689,7 +689,7 @@ u64
 bool
 )
 {
-debug_assert
+debug_assert_eq
 !
 (
 self
@@ -697,8 +697,6 @@ self
 len
 (
 )
-=
-=
 1
 )
 ;
@@ -734,7 +732,7 @@ u64
 bool
 )
 {
-debug_assert
+debug_assert_eq
 !
 (
 self
@@ -742,8 +740,6 @@ self
 len
 (
 )
-=
-=
 2
 )
 ;
@@ -916,7 +912,7 @@ u64
 bool
 )
 {
-debug_assert
+debug_assert_eq
 !
 (
 self
@@ -924,8 +920,6 @@ self
 len
 (
 )
-=
-=
 1
 )
 ;
@@ -2060,12 +2054,12 @@ len
 )
 )
 .
-map_or_else
+map_or
 (
 usize
 :
 :
-max_value
+MAX
 |
 v
 |

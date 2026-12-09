@@ -26,12 +26,6 @@ use
 core
 :
 :
-f64
-;
-use
-core
-:
-:
 fmt
 :
 :
