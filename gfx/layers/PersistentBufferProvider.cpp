@@ -420,15 +420,10 @@ DrawTarget
 >
 dt
 =
-gfxPlatform
+Factory
 :
 :
-GetPlatform
-(
-)
--
->
-CreateDrawTargetForBackend
+CreateDrawTarget
 (
 aBackend
 aSize

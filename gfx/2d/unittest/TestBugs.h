@@ -21,7 +21,7 @@ TestBugs
 )
 ;
 void
-CairoClip918671
+Clip918671
 (
 )
 ;

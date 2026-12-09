@@ -599,8 +599,6 @@ hb_font_t
 aFont
 uint32_t
 aGlyphId
-BackendType
-aPathBackend
 ScaledFont
 *
 aScaledFont

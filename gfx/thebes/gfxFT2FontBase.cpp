@@ -2792,9 +2792,6 @@ gfxFT2FontBase
 :
 ShouldRoundXOffset
 (
-cairo_t
-*
-aCairo
 )
 const
 {
@@ -2808,12 +2805,6 @@ gfx_text_subpixel_position_force_disabled_AtStartup
 (
 )
 )
-|
-|
-aCairo
-!
-=
-nullptr
 |
 |
 !
@@ -3106,7 +3097,6 @@ roundX
 =
 ShouldRoundXOffset
 (
-nullptr
 )
 ;
 if
