@@ -6390,7 +6390,7 @@ ElementsAre
 TEST
 (
 RtpVideoSenderTest
-SendsKeyFrameOfReEnabledLayerBeforeModuleIsActivated
+SendsKeyFrameOfReEnabledLayer
 )
 {
 RtpVideoSenderTestFixture
@@ -12053,7 +12053,7 @@ first_frame_timestamp
 TEST
 (
 RtpVideoSenderTest
-PostTaskRaceDoesNotLeadToDanglingPointer
+AllocationUpdateWhenInactiveDoesNotReRegisterSender
 )
 {
 NiceMock
@@ -12274,6 +12274,14 @@ has_value
 )
 )
 ;
+router
+-
+>
+SetSending
+(
+false
+)
+;
 VideoLayersAllocation
 allocation
 ;
@@ -12297,14 +12305,6 @@ router
 OnVideoLayersAllocationUpdated
 (
 allocation
-)
-;
-router
--
->
-SetSending
-(
-false
 )
 ;
 time_controller
