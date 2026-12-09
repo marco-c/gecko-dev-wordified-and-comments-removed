@@ -203,6 +203,9 @@ h
 class
 gfxContext
 ;
+class
+nsIFrame
+;
 #
 undef
 None
@@ -5009,9 +5012,11 @@ layers
 RenderRootStateManager
 *
 aManager
-nsDisplayItem
+nsIFrame
 *
-aItem
+aFrame
+bool
+aBackfaceHidden
 nsRect
 &
 aBounds
