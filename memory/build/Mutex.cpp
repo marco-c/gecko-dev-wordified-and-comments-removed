@@ -40,6 +40,12 @@ defined
 (
 XP_WIN
 )
+|
+|
+defined
+(
+XP_LINUX
+)
 return
 mozilla
 :
