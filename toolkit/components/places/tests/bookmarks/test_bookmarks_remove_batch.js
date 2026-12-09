@@ -518,6 +518,10 @@ assertBookmarkRemovedEvents
 (
 eventsForBookmarks
 bookmarks
+.
+toReversed
+(
+)
 )
 ;
 info
