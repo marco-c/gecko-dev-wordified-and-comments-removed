@@ -9669,7 +9669,7 @@ counter
 profiler
 :
 :
-RENDER_REASON_FIRST
+RENDER_REASON_SCENE
 +
 i
 as
