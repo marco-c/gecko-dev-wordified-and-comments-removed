@@ -33,8 +33,14 @@ testFile
 append
 (
 "
-update_write_access_test
+update_write_access_test_
 "
++
+do_get_tempdir
+(
+)
+.
+leafName
 )
 ;
 testFile
