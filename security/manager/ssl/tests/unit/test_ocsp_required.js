@@ -168,11 +168,9 @@ gOCSPRequestCount
 }
 )
 ;
-ocspResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+ocspResponder
 )
 ;
 add_tests

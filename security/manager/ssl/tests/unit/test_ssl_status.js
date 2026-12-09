@@ -77,11 +77,9 @@ Error
 }
 )
 ;
-fakeOCSPResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+fakeOCSPResponder
 )
 ;
 add_connection_test

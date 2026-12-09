@@ -476,11 +476,9 @@ expected
 }
 )
 ;
-fakeOCSPResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+fakeOCSPResponder
 )
 ;
 add_tls_server_setup

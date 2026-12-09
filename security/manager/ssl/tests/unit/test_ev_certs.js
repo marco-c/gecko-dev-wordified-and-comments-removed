@@ -147,11 +147,6 @@ CTu
 "
 )
 ;
-const
-SERVER_PORT
-=
-8888
-;
 function
 failingOCSPResponder
 (
@@ -160,7 +155,6 @@ failingOCSPResponder
 return
 getFailingHttpServer
 (
-SERVER_PORT
 [
 "
 www
@@ -313,7 +307,6 @@ length
 ?
 startOCSPResponder
 (
-SERVER_PORT
 "
 www
 .

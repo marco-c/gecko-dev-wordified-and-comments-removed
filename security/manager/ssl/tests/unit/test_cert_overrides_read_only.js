@@ -292,11 +292,9 @@ Error
 }
 )
 ;
-fakeOCSPResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+fakeOCSPResponder
 )
 ;
 add_read_only_cert_override_test

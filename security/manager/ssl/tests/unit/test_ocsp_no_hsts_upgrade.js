@@ -139,11 +139,9 @@ goodOCSPResponse
 }
 )
 ;
-ocspResponder
-.
-start
+startHttpServerOnOCSPPort
 (
-8888
+ocspResponder
 )
 ;
 add_connection_test
