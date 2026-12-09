@@ -2572,12 +2572,6 @@ value
                     
 Apps
 .
-GECKOVIEW
-.
-value
-                    
-Apps
-.
 SAFARI
 .
 value
@@ -2643,11 +2637,6 @@ apps
 Apps
 .
 FIREFOX
-.
-value
-Apps
-.
-GECKOVIEW
 .
 value
 Apps
@@ -3381,12 +3370,6 @@ value
                         
 Apps
 .
-GECKOVIEW
-.
-value
-                        
-Apps
-.
 SAFARI
 .
 value
@@ -3795,12 +3778,6 @@ Apps
 FENIX
 .
 value
-                        
-Apps
-.
-GECKOVIEW
-.
-value
                     
 ]
                 
@@ -4086,12 +4063,6 @@ value
 Apps
 .
 FENIX
-.
-value
-                        
-Apps
-.
-GECKOVIEW
 .
 value
                         
@@ -4833,12 +4804,6 @@ value
 Apps
 .
 FENIX
-.
-value
-                        
-Apps
-.
-GECKOVIEW
 .
 value
                     

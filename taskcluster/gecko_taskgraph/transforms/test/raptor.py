@@ -870,10 +870,6 @@ firefox
 "
                 
 "
-geckoview
-"
-                
-"
 fenix
 "
                 
@@ -4005,18 +4001,6 @@ org
 mozilla
 .
 fenix
-"
-        
-"
-geckoview
-"
-:
-"
-org
-.
-mozilla
-.
-geckoview_example
 "
     
 }
