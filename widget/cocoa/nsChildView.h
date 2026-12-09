@@ -51,13 +51,6 @@ h
 #
 include
 "
-gfxQuartzSurface
-.
-h
-"
-#
-include
-"
 mozilla
 /
 DataMutex

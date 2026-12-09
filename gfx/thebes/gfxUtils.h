@@ -135,9 +135,6 @@ qcms
 h
 "
 class
-gfxASurface
-;
-class
 gfxDrawable
 ;
 class
@@ -615,15 +612,6 @@ aSnapRect
 Matrix
 *
 aResidualTransform
-)
-;
-static
-void
-ClearThebesSurface
-(
-gfxASurface
-*
-aSurface
 )
 ;
 static
