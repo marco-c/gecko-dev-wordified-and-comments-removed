@@ -483,7 +483,8 @@ val
 -
 >
 size
-<
+!
+=
 sizeof
 (
 spa_rectangle
