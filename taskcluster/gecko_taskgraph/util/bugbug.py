@@ -98,6 +98,11 @@ autoland
 "
 try
 "
+"
+firefox
+-
+dev
+"
 }
 )
 CT_VERY_LOW
