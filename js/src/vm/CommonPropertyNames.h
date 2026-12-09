@@ -1988,6 +1988,14 @@ iso8601
 \
 MACRO_
 (
+isPromise
+"
+isPromise
+"
+)
+\
+MACRO_
+(
 isRawJSON
 "
 isRawJSON
