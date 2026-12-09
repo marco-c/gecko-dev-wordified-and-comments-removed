@@ -110924,7 +110924,7 @@ false
 code
 -
 >
-setHasBytecodeMap
+setHasBytecodeMapUnlocked
 (
 )
 ;
@@ -111011,7 +111011,7 @@ false
 code
 -
 >
-setHasBytecodeMap
+setHasBytecodeMapUnlocked
 (
 )
 ;
