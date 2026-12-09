@@ -5507,6 +5507,7 @@ PublishDocument
 (
 FramePublishId
 DocumentId
+PipelineInfo
 RenderedDocument
 ResourceUpdateList
 )
