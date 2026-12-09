@@ -515,12 +515,6 @@ LogicalMargin
 >
 &
 aPadding
-const
-nsStyleDisplay
-*
-aDisplay
-=
-nullptr
 EnumSet
 <
 LogicalSide
