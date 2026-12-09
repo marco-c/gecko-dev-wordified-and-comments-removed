@@ -722,6 +722,7 @@ listener
 }
 )
 ;
+await
 addon
 .
 uninstall
