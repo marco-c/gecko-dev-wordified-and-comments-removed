@@ -13,9 +13,10 @@ new
 URL
 (
 "
+.
+.
+/
 head
--
-common
 .
 js
 "

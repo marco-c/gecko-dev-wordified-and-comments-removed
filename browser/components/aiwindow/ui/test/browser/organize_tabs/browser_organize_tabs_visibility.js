@@ -134,10 +134,7 @@ button
 {
 let
 win
-;
-useMockEngine
-(
-)
+mockEngineManager
 ;
 beforeEach
 (
@@ -146,15 +143,13 @@ beforeEach
 =
 >
 {
+mockEngineManager
+=
 setupAutoTabGroupingTest
 (
 )
 ;
 }
-)
-;
-useTelemetry
-(
 )
 ;
 afterEach
@@ -169,6 +164,7 @@ await
 cleanupAutoTabGroupingTest
 (
 win
+mockEngineManager
 )
 ;
 win
