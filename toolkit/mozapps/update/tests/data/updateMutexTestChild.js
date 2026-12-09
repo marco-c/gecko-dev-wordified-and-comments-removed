@@ -63,15 +63,9 @@ FAILED_TO_ACQUIRE_UPDATE_MUTEX
 }
 print
 (
+HOLDS_MUTEX_MESSAGE
++
 "
-child
-process
-should
-now
-have
-the
-update
-mutex
 ;
 will
 exit
