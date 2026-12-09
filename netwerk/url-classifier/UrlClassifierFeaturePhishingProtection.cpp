@@ -17,6 +17,15 @@ h
 #
 include
 "
+mozilla
+/
+StaticPtr
+.
+h
+"
+#
+include
+"
 nsCOMPtr
 .
 h
@@ -51,7 +60,7 @@ mPref
 (
 )
 ;
-RefPtr
+StaticRefPtr
 <
 UrlClassifierFeaturePhishingProtection
 >
@@ -61,7 +70,6 @@ mFeature
 ;
 namespace
 {
-MOZ_RUNINIT
 struct
 UrlClassifierFeaturePhishingProtection
 :
