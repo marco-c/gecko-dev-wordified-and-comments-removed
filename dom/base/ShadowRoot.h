@@ -424,6 +424,16 @@ nsIContent
 &
 )
 ;
+HTMLSlotElement
+*
+SlotFor
+(
+const
+nsIContent
+&
+)
+const
+;
 void
 MaybeUnslotHostChild
 (
