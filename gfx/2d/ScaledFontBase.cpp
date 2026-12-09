@@ -379,6 +379,11 @@ mSize
 )
 )
 ;
+SetupSkFontDrawOptions
+(
+font
+)
+;
 std
 :
 :
