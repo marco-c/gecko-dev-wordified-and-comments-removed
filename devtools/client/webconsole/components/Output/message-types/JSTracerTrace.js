@@ -237,6 +237,7 @@ timeStamp
 prefix
 depth
 source
+targetFront
 eventName
 frame
 implementation
@@ -279,6 +280,7 @@ type
 useQuotes
 :
 true
+targetFront
 customFormat
 :
 false

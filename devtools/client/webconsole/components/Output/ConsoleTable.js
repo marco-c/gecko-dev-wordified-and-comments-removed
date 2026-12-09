@@ -249,6 +249,13 @@ PropTypes
 func
 .
 isRequired
+targetFront
+:
+PropTypes
+.
+object
+.
+isRequired
 parameters
 :
 PropTypes
@@ -384,6 +391,7 @@ const
 dispatch
 serviceContainer
 setExpanded
+targetFront
 }
 =
 this
@@ -447,6 +455,7 @@ undefined
 GripMessageBody
 (
 {
+targetFront
 grip
 :
 cellValue

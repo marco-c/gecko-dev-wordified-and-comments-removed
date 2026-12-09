@@ -281,6 +281,7 @@ props
 ;
 const
 {
+targetFront
 id
 :
 messageId
@@ -308,6 +309,7 @@ messageBodyConfig
 {
 dispatch
 messageId
+targetFront
 parameters
 userProvidedStyles
 serviceContainer
@@ -549,6 +551,7 @@ GripMessageBody
 {
 dispatch
 messageId
+targetFront
 grip
 :
 messageText
@@ -593,6 +596,7 @@ message
 .
 id
 serviceContainer
+targetFront
 parameters
 :
 message
@@ -726,6 +730,7 @@ dispatch
 loadedObjectProperties
 loadedObjectEntries
 messageId
+targetFront
 parameters
 serviceContainer
 userProvidedStyles
@@ -775,6 +780,7 @@ GripMessageBody
 {
 dispatch
 messageId
+targetFront
 grip
 :
 parameters

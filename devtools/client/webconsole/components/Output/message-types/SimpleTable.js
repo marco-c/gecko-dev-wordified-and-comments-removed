@@ -277,6 +277,7 @@ props
 ;
 const
 {
+targetFront
 source
 type
 level
@@ -395,6 +396,7 @@ undefined
 GripMessageBody
 (
 {
+targetFront
 grip
 :
 cellValue

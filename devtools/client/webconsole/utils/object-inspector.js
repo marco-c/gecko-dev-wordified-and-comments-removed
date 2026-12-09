@@ -263,6 +263,7 @@ true
 function
 getObjectInspector
 (
+targetFront
 frontOrPrimitiveGrip
 serviceContainer
 override

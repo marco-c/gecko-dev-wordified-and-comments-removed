@@ -393,6 +393,9 @@ objectInspector
 getObjectInspector
 (
 front
+.
+targetFront
+front
 serviceContainer
 {
 autoExpandDepth
