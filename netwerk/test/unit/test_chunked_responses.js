@@ -510,6 +510,8 @@ test_flags
 3
 ]
 =
+CL_EXPECT_LATE_FAILURE
+|
 CL_ALLOW_UNKNOWN_CL
 ;
 function
@@ -529,6 +531,7 @@ junkafter
 r
 \
 ndata
+never
 reached
 \
 r
@@ -644,7 +647,9 @@ equal
 request
 .
 status
-0
+Cr
+.
+NS_ERROR_UNEXPECTED
 )
 ;
 run_test_number
