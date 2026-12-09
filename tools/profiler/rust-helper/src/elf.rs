@@ -1,4 +1,7 @@
 use
+crate
+:
+:
 compact_symbol_table
 :
 :
