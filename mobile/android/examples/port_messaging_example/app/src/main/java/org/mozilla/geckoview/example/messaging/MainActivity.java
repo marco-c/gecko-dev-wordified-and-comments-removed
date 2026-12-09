@@ -12,6 +12,13 @@ messaging
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 os
 .
 Bundle
@@ -235,6 +242,12 @@ PortDelegate
 (
 )
 {
+SuppressLint
+(
+"
+LogConditional
+"
+)
 Override
 public
 void

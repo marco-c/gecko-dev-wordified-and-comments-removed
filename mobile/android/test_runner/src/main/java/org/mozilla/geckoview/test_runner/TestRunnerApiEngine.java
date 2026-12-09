@@ -10,6 +10,13 @@ test_runner
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 util
 .
 Log
@@ -139,6 +146,12 @@ mImpl
 impl
 ;
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 SuppressWarnings
 (
 "

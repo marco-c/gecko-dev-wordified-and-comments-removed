@@ -10,6 +10,13 @@ test_runner
 import
 android
 .
+annotation
+.
+SuppressLint
+;
+import
+android
+.
 app
 .
 Service
@@ -257,6 +264,12 @@ getWebExtensionController
 )
 ;
 }
+SuppressLint
+(
+"
+LogConditional
+"
+)
 Override
 public
 synchronized
