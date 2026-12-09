@@ -13972,9 +13972,6 @@ clipAxes
 =
 ShouldApplyOverflowClipping
 (
-StyleDisplay
-(
-)
 )
 ;
 if

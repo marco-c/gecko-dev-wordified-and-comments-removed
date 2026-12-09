@@ -8623,10 +8623,6 @@ mozilla
 PhysicalAxes
 ShouldApplyOverflowClipping
 (
-const
-nsStyleDisplay
-*
-aDisp
 )
 const
 ;
