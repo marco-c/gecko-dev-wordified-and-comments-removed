@@ -71,6 +71,17 @@ h
 #
 include
 "
+common_audio
+/
+signal_processing
+/
+min_max_operations
+.
+h
+"
+#
+include
+"
 modules
 /
 audio_coding

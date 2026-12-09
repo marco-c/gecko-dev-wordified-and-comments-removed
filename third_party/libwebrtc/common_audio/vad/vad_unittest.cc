@@ -31,9 +31,7 @@ common_audio
 /
 signal_processing
 /
-include
-/
-signal_processing_library
+min_max_operations
 .
 h
 "
