@@ -109,10 +109,6 @@ NS_INTERFACE_MAP_BEGIN
 (
 Http2StreamTunnel
 )
-NS_INTERFACE_MAP_ENTRY
-(
-nsITransport
-)
 NS_INTERFACE_MAP_ENTRY_CONCRETE
 (
 Http2StreamTunnel
@@ -124,6 +120,11 @@ nsITransport
 NS_INTERFACE_MAP_ENTRY
 (
 nsISocketTransport
+)
+NS_INTERFACE_MAP_ENTRY_AMBIGUOUS
+(
+nsISupports
+Http2StreamBase
 )
 NS_INTERFACE_MAP_END
 Http2StreamTunnel
