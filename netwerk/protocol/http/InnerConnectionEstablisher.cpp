@@ -355,6 +355,14 @@ SetInTunnel
 (
 )
 ;
+innerConn
+-
+>
+SetIsRacing
+(
+true
+)
+;
 RefPtr
 <
 HttpConnectionUDP

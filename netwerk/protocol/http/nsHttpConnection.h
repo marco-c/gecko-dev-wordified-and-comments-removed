@@ -731,6 +731,14 @@ aInnerConnection
 override
 ;
 void
+DetachSetupTransaction
+(
+nsAHttpTransaction
+*
+aDriver
+)
+;
+void
 SwapTransaction
 (
 nsAHttpTransaction
