@@ -249,6 +249,11 @@ HasDeferredLoad
 )
 ;
 }
+void
+TruncateDeferredTitle
+(
+)
+;
 nsMenuX
 *
 ParentMenu
@@ -463,6 +468,11 @@ false
 ;
 bool
 mIsVisible
+=
+false
+;
+bool
+mHasDeferredTitleTruncation
 =
 false
 ;

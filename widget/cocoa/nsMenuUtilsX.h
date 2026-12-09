@@ -74,6 +74,9 @@ aLabel
 nsIContent
 *
 aContent
+bool
+*
+aIsTruncationDeferred
 )
 ;
 NSString

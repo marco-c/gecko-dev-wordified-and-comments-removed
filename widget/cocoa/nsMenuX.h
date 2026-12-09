@@ -809,7 +809,12 @@ RebuildMenu
 )
 ;
 void
-LoadDeferredIcons
+CompleteDeferredChildSetup
+(
+)
+;
+void
+TruncateDeferredTitle
 (
 )
 ;
@@ -1148,6 +1153,11 @@ bool
 mVisible
 =
 true
+;
+bool
+mHasDeferredTitleTruncation
+=
+false
 ;
 bool
 mIsAnchoredPopUp
