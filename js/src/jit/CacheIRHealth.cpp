@@ -247,13 +247,10 @@ char
 *
 opName
 =
-CacheIROpNames
-[
-size_t
+CacheIRCodeName
 (
 op
 )
-]
 ;
 spew
 -
