@@ -1910,11 +1910,6 @@ aOutDesc
 )
 ;
 void
-CancelWaitForNotifyNotUsed
-(
-)
-;
-void
 SetLastFwdTransactionId
 (
 uint64_t

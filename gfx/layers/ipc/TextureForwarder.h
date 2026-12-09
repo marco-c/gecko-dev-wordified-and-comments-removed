@@ -179,16 +179,6 @@ nullptr
 ;
 }
 virtual
-void
-CancelWaitForNotifyNotUsed
-(
-uint64_t
-aTextureId
-)
-=
-0
-;
-virtual
 wr
 :
 :
