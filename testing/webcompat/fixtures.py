@@ -1353,6 +1353,18 @@ android
         
 return
 False
+    
+return
+request
+.
+config
+.
+getoption
+(
+"
+headless
+"
+)
 pytest
 .
 fixture
