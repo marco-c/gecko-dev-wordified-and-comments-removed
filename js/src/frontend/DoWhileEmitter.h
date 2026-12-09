@@ -85,6 +85,9 @@ State
 :
 Start
 ;
+BytecodeOffset
+lastBreakBeforeCond_
+;
 #
 endif
 public
@@ -118,6 +121,12 @@ nodiscard
 ]
 bool
 emitCond
+(
+)
+;
+JumpList
+*
+condFalseJumps
 (
 )
 ;

@@ -93,6 +93,7 @@ ConditionKind
 {
 Positive
 Negative
+Emitted
 }
 ;
 LexicalKind
@@ -286,6 +287,12 @@ uint32_t
 ifPos
 )
 ;
+JumpList
+*
+condFalseJumps
+(
+)
+;
 [
 [
 nodiscard
@@ -442,6 +449,12 @@ emitCond
 (
 )
 ;
+JumpList
+*
+condFalseJumps
+(
+)
+;
 [
 [
 nodiscard
@@ -450,13 +463,6 @@ nodiscard
 bool
 emitThenElse
 (
-ConditionKind
-conditionKind
-=
-ConditionKind
-:
-:
-Positive
 )
 ;
 [
