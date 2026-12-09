@@ -1264,12 +1264,6 @@ case
 SurfaceDescriptor
 :
 :
-TSurfaceDescriptorSharedGLTexture
-:
-case
-SurfaceDescriptor
-:
-:
 TSurfaceDescriptorDMABuf
 :
 result

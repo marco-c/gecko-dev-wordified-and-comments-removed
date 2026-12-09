@@ -1216,7 +1216,6 @@ MacIOSurface
 AndroidSurfaceTexture
 AndroidHardwareBuffer
 EGLImage
-GLTexture
 Last
 }
 ;
