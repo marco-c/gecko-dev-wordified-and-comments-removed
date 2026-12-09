@@ -1,6 +1,11 @@
 #
 include
 <
+algorithm
+>
+#
+include
+<
 string
 >
 #
