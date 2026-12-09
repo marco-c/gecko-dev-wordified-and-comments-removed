@@ -6915,6 +6915,13 @@ are
 emplace
 (
 cx
+JS
+:
+:
+ErrorReportBuilder
+:
+:
+NoSideEffects
 )
 ;
 }
@@ -66162,6 +66169,7 @@ auto
 printError
 =
 [
+&
 ]
 (
 JSContext
@@ -66191,13 +66199,7 @@ init
 (
 cx
 exnStack
-JS
-:
-:
-ErrorReportBuilder
-:
-:
-WithSideEffects
+sniffingBehavior
 )
 )
 {
