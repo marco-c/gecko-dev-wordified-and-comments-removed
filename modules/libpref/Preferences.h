@@ -312,6 +312,11 @@ Preferences
 >
 GetInstanceForService
 (
+nsresult
+*
+aRv
+=
+nullptr
 )
 ;
 static
