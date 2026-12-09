@@ -134,8 +134,6 @@ private
 VideoPlaybackQuality
 (
 )
-=
-default
 ;
 RefPtr
 <
