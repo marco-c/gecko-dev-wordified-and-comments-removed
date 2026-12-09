@@ -146,6 +146,10 @@ SanitizerMode
 :
 :
 Unsafe
+bool
+aAllowTemplateForPatching
+=
+true
 )
 ;
 nsresult
