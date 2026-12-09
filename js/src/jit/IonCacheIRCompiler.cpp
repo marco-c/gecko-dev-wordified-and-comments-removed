@@ -3460,6 +3460,17 @@ TargetKind
 Jump
 )
 ;
+#
+ifdef
+JS_CODEGEN_X64
+masm
+.
+allowTagPool
+(
+)
+;
+#
+endif
 masm
 .
 setFramePushed
