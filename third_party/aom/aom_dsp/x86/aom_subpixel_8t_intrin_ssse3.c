@@ -10,15 +10,6 @@ include
 "
 config
 /
-aom_config
-.
-h
-"
-#
-include
-"
-config
-/
 aom_dsp_rtcd
 .
 h
@@ -114,9 +105,6 @@ emmintrin_compat
 .
 h
 "
-#
-if
-HAVE_X86_ASM
 DECLARE_ALIGNED
 (
 32
@@ -2516,8 +2504,6 @@ srcReg6
 ;
 }
 }
-#
-endif
 static
 inline
 __m128i
@@ -4548,9 +4534,6 @@ h
 ;
 }
 }
-#
-if
-HAVE_X86_ASM
 filter8_1dfunction
 aom_filter_block1d16_v8_ssse3
 ;
@@ -4609,5 +4592,3 @@ src_stride
 3
 ssse3
 )
-#
-endif

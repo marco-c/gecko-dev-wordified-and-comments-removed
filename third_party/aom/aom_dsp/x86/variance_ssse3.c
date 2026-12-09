@@ -40,9 +40,6 @@ aom_dsp_common
 h
 "
 #
-if
-HAVE_X86_ASM
-#
 define
 DECL
 (
@@ -2062,5 +2059,3 @@ FNS
 #
 undef
 FN
-#
-endif

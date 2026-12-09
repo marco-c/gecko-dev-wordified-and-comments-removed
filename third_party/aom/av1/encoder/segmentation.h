@@ -99,14 +99,6 @@ AV1_COMMON
 cm
 )
 ;
-void
-av1_reuse_ref_segment_features
-(
-AV1_COMMON
-*
-cm
-)
-;
 #
 ifdef
 __cplusplus

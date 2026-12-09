@@ -142,10 +142,6 @@ AOM_ARCH_X86
 |
 |
 AOM_ARCH_X86_64
-|
-|
-\
-HAVE_SSE4_1
 typedef
 int16_t
 WarpedFilterCoeff

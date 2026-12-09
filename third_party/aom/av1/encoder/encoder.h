@@ -5011,9 +5011,6 @@ CB_COEFF_BUFFER
 *
 coeff_buffer_base
 ;
-int
-coeff_buffer_stride
-;
 CoeffBufferPool
 coeff_buffer_pool
 ;
@@ -5327,9 +5324,6 @@ use_screen_content_tools
 ;
 int
 is_screen_content_type
-;
-int
-sc_high_var_blocks
 ;
 #
 if

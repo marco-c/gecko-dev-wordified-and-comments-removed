@@ -72,9 +72,6 @@ reconinter
 .
 h
 "
-#
-if
-HAVE_X86_ASM
 typedef
 uint32_t
 (
@@ -4966,8 +4963,6 @@ FNS
 #
 undef
 FN
-#
-endif
 static
 uint64_t
 mse_4xh_16bit_highbd_sse2

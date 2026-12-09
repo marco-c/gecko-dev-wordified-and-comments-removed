@@ -1791,9 +1791,6 @@ skip_interinter_wedge_search_based_on_mse
 int
 enable_comp_wedge_search_using_model_rd
 ;
-int
-skip_interintra_using_top_smooth_rd_lvl
-;
 }
 INTER_MODE_SPEED_FEATURES
 ;

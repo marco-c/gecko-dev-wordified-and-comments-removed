@@ -130,17 +130,6 @@ AV1_COMP
 cpi
 )
 ;
-void
-av1_build_intrabc_hash_tables_mt
-(
-struct
-AV1_COMP
-*
-cpi
-int
-num_workers
-)
-;
 #
 if
 !

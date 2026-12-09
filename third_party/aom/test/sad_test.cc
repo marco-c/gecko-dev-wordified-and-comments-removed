@@ -14308,9 +14308,6 @@ endif
 #
 if
 HAVE_SSE2
-#
-if
-HAVE_X86_ASM
 const
 SadMxNParam
 sse2_tests
@@ -15015,11 +15012,6 @@ sse2_tests
 )
 )
 ;
-#
-endif
-#
-if
-HAVE_X86_ASM
 const
 SadSkipMxNParam
 skip_sse2_tests
@@ -15496,11 +15488,6 @@ skip_sse2_tests
 )
 )
 ;
-#
-endif
-#
-if
-HAVE_X86_ASM
 const
 SadMxNAvgParam
 avg_sse2_tests
@@ -16035,11 +16022,6 @@ avg_sse2_tests
 )
 )
 ;
-#
-endif
-#
-if
-HAVE_X86_ASM
 const
 SadMxNx4Param
 x4d_sse2_tests
@@ -16744,11 +16726,6 @@ x4d_sse2_tests
 )
 )
 ;
-#
-endif
-#
-if
-HAVE_X86_ASM
 const
 SadSkipMxNx4Param
 skip_x4d_sse2_tests
@@ -17225,8 +17202,6 @@ skip_x4d_sse2_tests
 )
 )
 ;
-#
-endif
 #
 endif
 #
