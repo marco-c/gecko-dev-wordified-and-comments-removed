@@ -22,6 +22,10 @@ AOM_ARCH_RISCV
 0
 #
 define
+AOM_ARCH_WASM
+0
+#
+define
 AOM_ARCH_X86
 0
 #
@@ -314,6 +318,10 @@ HAVE_RVV
 0
 #
 define
+HAVE_SIMD128
+0
+#
+define
 HAVE_SSE
 0
 #
@@ -351,6 +359,10 @@ HAVE_VSX
 #
 define
 HAVE_WXWIDGETS
+0
+#
+define
+HAVE_X86_ASM
 0
 #
 define

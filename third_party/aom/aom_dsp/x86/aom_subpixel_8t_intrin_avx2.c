@@ -267,6 +267,9 @@ endif
 if
 !
 CONFIG_HIGHWAY
+&
+&
+HAVE_X86_ASM
 static
 inline
 void
@@ -6124,6 +6127,9 @@ HAVE_AVX2
 &
 &
 HAVE_SSSE3
+&
+&
+HAVE_X86_ASM
 #
 if
 !
