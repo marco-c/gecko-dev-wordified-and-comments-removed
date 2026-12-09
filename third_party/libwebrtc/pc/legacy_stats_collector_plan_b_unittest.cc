@@ -447,7 +447,7 @@ Create
 signaling_thread
 (
 )
-worker_thread
+network_thread
 (
 )
 receiver

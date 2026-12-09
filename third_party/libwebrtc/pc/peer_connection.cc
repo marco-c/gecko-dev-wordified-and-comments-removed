@@ -3495,7 +3495,7 @@ this
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -4467,7 +4467,7 @@ GetPooledIceCredentials
 ;
 if
 (
-call_ptr_
+call_
 &
 &
 context_
@@ -4478,13 +4478,6 @@ is_configured_for_media
 )
 )
 {
-RTC_DCHECK_RUN_ON
-(
-worker_thread
-(
-)
-)
-;
 media_engine_ref_
 =
 std
@@ -4606,10 +4599,10 @@ OK
 ;
 if
 (
-call_ptr_
+call_
 )
 {
-call_ptr_
+call_
 -
 >
 DisconnectFromNetworkThread
@@ -7657,7 +7650,7 @@ env_
 signaling_thread
 (
 )
-worker_thread
+network_thread
 (
 )
 CreateRandomUuid
@@ -7761,7 +7754,7 @@ env_
 signaling_thread
 (
 )
-worker_thread
+network_thread
 (
 )
 CreateRandomUuid
@@ -10533,7 +10526,7 @@ bitrate
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -10866,7 +10859,7 @@ settings
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -10914,7 +10907,7 @@ ConfiguredForMedia
 ;
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -10963,7 +10956,7 @@ ConfiguredForMedia
 ;
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -11008,7 +11001,7 @@ resource
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -11767,7 +11760,7 @@ this
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -15825,7 +15818,7 @@ GetCallStats
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -15881,7 +15874,7 @@ GetAudioDeviceStats
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -18601,7 +18594,7 @@ FeedbackAccordingToRfc8888CountForTesting
 const
 {
 return
-worker_thread
+network_thread
 (
 )
 -
@@ -18616,7 +18609,7 @@ this
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -18648,7 +18641,7 @@ FeedbackAccordingToTransportCcCountForTesting
 const
 {
 return
-worker_thread
+network_thread
 (
 )
 -
@@ -18663,7 +18656,7 @@ this
 {
 RTC_DCHECK_RUN_ON
 (
-worker_thread
+network_thread
 (
 )
 )
@@ -18727,7 +18720,7 @@ network_thread
 )
 )
 ;
-call_ptr_
+call_
 -
 >
 Receiver
@@ -18782,7 +18775,7 @@ network_thread
 )
 )
 ;
-call_ptr_
+call_
 -
 >
 Receiver

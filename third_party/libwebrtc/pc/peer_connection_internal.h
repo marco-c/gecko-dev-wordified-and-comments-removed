@@ -843,16 +843,6 @@ const
 0
 ;
 virtual
-Thread
-*
-worker_thread
-(
-)
-const
-=
-0
-;
-virtual
 bool
 initial_offerer
 (
