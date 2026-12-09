@@ -4378,10 +4378,12 @@ suffix_map
 =
 {
             
+(
 "
 .
 c
 "
+)
 :
 (
 "
@@ -4397,29 +4399,16 @@ cflags_c
 ]
 )
             
+(
 "
 .
 cpp
 "
-:
-(
-"
-CXXFLAGS
-"
-[
-"
-cflags
-"
-"
-cflags_cc
-"
-]
-)
-            
 "
 .
 cc
 "
+)
 :
 (
 "
@@ -4435,10 +4424,12 @@ cflags_cc
 ]
 )
             
+(
 "
 .
 m
 "
+)
 :
 (
 "
@@ -4454,10 +4445,12 @@ cflags_objc
 ]
 )
             
+(
 "
 .
 mm
 "
+)
 :
 (
 "
@@ -4475,29 +4468,30 @@ cflags_objcc
         
 }
         
-variables
-=
+for
+suffixes
 (
-suffix_map
-[
-e
-]
-for
-e
-in
-extensions
-if
-e
-in
-suffix_map
-)
-        
-for
 var
 flag_keys
+)
 in
-variables
+suffix_map
+.
+items
+(
+)
 :
+            
+if
+extensions
+.
+isdisjoint
+(
+suffixes
+)
+:
+                
+continue
             
 flags
 =
