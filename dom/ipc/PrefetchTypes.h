@@ -53,6 +53,7 @@ PrefetchState
 :
 uint8_t
 {
+Queued
 Ongoing
 Completed
 Canceled
