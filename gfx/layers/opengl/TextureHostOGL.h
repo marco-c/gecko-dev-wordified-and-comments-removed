@@ -2207,17 +2207,6 @@ AndroidHardwareBufferTextureHost
 "
 ;
 }
-AndroidHardwareBufferTextureHost
-*
-AsAndroidHardwareBufferTextureHost
-(
-)
-override
-{
-return
-this
-;
-}
 void
 CreateRenderTexture
 (
