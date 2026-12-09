@@ -867,6 +867,16 @@ return
 NS_OK
 ;
 }
+if
+(
+!
+mTransaction
+)
+{
+return
+NS_OK
+;
+}
 do
 {
 mSocketInCondition
