@@ -1708,14 +1708,13 @@ ERROR_PERMANENT
 nullptr
 )
 ;
+return
+;
 }
-else
-{
 dispatcher_queue_created_
 =
 true
 ;
-}
 }
 int64_t
 capture_start_time_nanos
