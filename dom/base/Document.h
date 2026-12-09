@@ -12432,6 +12432,16 @@ mClipboardCopyTriggered
 true
 ;
 }
+bool
+IsRunningExecCommandByContent
+(
+)
+const
+{
+return
+mIsRunningExecCommandByContent
+;
+}
 void
 NotifyUserGestureActivation
 (
