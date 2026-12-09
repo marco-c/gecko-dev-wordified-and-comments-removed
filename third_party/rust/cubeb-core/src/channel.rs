@@ -1,4 +1,7 @@
 use
+crate
+:
+:
 ffi
 ;
 bitflags
@@ -405,6 +408,9 @@ mod
 test
 {
 use
+crate
+:
+:
 ffi
 ;
 #
