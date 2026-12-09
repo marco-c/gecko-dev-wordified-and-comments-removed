@@ -491,6 +491,11 @@ mStoppedForSeek
 ;
 }
 void
+DiscardPreSeekSamples
+(
+)
+;
+void
 ReenqueueUnplayedAudioDataIfNeeded
 (
 )
