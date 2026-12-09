@@ -1315,6 +1315,8 @@ nodeCollapse
 recordTelemetryEvent
 setExpanded
 roots
+targetFront
+frame
 }
 =
 this
@@ -1343,6 +1345,8 @@ nodeExpand
 (
 item
 actor
+targetFront
+frame
 this
 .
 props

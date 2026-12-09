@@ -47,6 +47,7 @@ buildGeneratedBindingList
 scopes
 generatedAstScopes
 thisBinding
+frame
 )
 {
 const
@@ -453,6 +454,10 @@ clientCommands
 createObjectFront
 (
 globalGrip
+frame
+.
+targetFront
+frame
 )
 ;
 return

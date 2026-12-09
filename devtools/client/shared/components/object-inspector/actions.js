@@ -104,6 +104,8 @@ nodeExpand
 (
 node
 actor
+targetFront
+selectedFrame
 options
 )
 {
@@ -139,6 +141,8 @@ nodeLoadProperties
 (
 node
 actor
+targetFront
+selectedFrame
 options
 )
 )
@@ -172,6 +176,8 @@ nodeLoadProperties
 (
 node
 actor
+targetFront
+selectedFrame
 options
 )
 {
@@ -228,7 +234,8 @@ loadItemProperties
 node
 client
 loadedProperties
-null
+targetFront
+selectedFrame
 options
 )
 ;
@@ -757,6 +764,8 @@ releaseActor
 function
 invokeGetter
 (
+targetFront
+frame
 node
 receiverId
 )
@@ -792,6 +801,8 @@ getParentGripValue
 (
 node
 )
+targetFront
+frame
 )
 ;
 const
@@ -861,7 +872,6 @@ closeObjectInspector
 invokeGetter
 nodeExpand
 nodeCollapse
-nodeLoadProperties
 nodePropertiesLoaded
 rootsChanged
 addWatchpoint

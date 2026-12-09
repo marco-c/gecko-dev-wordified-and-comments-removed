@@ -99,6 +99,7 @@ async
 function
 findGeneratedImportReference
 (
+frame
 applicableBindings
 )
 {
@@ -232,6 +233,7 @@ result
 await
 mapImportReferenceToDescriptor
 (
+frame
 applicable
 )
 ;
@@ -256,6 +258,7 @@ findGeneratedImportDeclaration
 (
 applicableBindings
 importName
+frame
 )
 {
 if
@@ -363,6 +366,7 @@ desc
 await
 readDescriptorProperty
 (
+frame
 namespaceDesc
 importName
 )
@@ -511,6 +515,7 @@ async
 function
 mapImportReferenceToDescriptor
 (
+frame
 {
 binding
 range
@@ -723,6 +728,7 @@ desc
 await
 readDescriptorProperty
 (
+frame
 desc
 op
 .
@@ -831,6 +837,7 @@ async
 function
 readDescriptorProperty
 (
+frame
 desc
 property
 )
@@ -902,6 +909,10 @@ createObjectFront
 desc
 .
 value
+frame
+.
+targetFront
+frame
 )
 ;
 return
