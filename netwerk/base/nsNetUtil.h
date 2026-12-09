@@ -2873,6 +2873,14 @@ NS_IsOffline
 (
 )
 ;
+bool
+NS_IsProcFilePath
+(
+nsIFile
+*
+aFile
+)
+;
 nsresult
 NS_DoImplGetInnermostURI
 (
