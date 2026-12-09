@@ -1647,9 +1647,9 @@ AutoAllowScriptInInterrupt
 JS
 :
 :
-Realm
+Compartment
 *
-realm_
+compartment_
 ;
 bool
 wasHandling_

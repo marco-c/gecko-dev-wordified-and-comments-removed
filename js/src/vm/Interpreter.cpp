@@ -2937,7 +2937,7 @@ MOZ_RELEASE_ASSERT
 cx
 -
 >
-realm
+compartment
 (
 )
 -
@@ -3409,7 +3409,7 @@ MOZ_RELEASE_ASSERT
 cx
 -
 >
-realm
+compartment
 (
 )
 -
