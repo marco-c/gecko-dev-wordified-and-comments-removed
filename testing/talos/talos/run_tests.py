@@ -2903,7 +2903,8 @@ compare
 the
 subtests
 against
-eachother
+each
+other
 (
 base
 vs
@@ -3309,7 +3310,7 @@ to
 fake
 '
 three
-seprate
+separate
 test
 results
 .

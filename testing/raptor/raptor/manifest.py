@@ -2126,7 +2126,7 @@ want
 the
 ability
 to
-eiter
+either
 :
         
 -
@@ -2248,7 +2248,7 @@ the
 list
 of
 all
-availble
+available
 tests
     
 and

@@ -3081,7 +3081,7 @@ Unit
 unit
 }
 not
-suported
+supported
 "
 )
         
@@ -10169,7 +10169,7 @@ new
 combined
 result
 with
-intial
+initial
 cycle
 replicates
 "
