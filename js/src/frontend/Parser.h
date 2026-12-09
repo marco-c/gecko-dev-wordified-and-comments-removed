@@ -249,6 +249,7 @@ enum
 PropListType
 {
 ObjectLiteral
+ObjectLiteralClone
 ClassBody
 DerivedClassBody
 }

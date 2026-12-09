@@ -27365,6 +27365,7 @@ CloneObjectOperation
 (
 cx
 fromVal
+0
 )
 ;
 if
