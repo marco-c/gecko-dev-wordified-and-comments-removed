@@ -855,6 +855,11 @@ NewObject
 \
 _
 (
+CloneObject
+)
+\
+_
+(
 NewArray
 )
 \

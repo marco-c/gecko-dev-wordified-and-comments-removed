@@ -10963,7 +10963,7 @@ pop
 (
 )
 ;
-MCloneObject
+auto
 *
 ins
 =
@@ -24839,6 +24839,12 @@ case
 CacheKind
 :
 :
+CloneObject
+:
+case
+CacheKind
+:
+:
 GetImport
 :
 MOZ_CRASH
@@ -25020,6 +25026,12 @@ CacheKind
 :
 :
 NewObject
+:
+case
+CacheKind
+:
+:
+CloneObject
 :
 case
 CacheKind

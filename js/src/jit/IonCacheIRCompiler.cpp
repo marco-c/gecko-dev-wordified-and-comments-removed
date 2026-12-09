@@ -3380,6 +3380,12 @@ case
 CacheKind
 :
 :
+CloneObject
+:
+case
+CacheKind
+:
+:
 Lambda
 :
 case
@@ -4107,6 +4113,12 @@ CacheKind
 :
 :
 NewObject
+:
+case
+CacheKind
+:
+:
+CloneObject
 :
 case
 CacheKind

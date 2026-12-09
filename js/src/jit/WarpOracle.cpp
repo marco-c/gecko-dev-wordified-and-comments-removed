@@ -4776,6 +4776,12 @@ case
 JSOp
 :
 :
+CloneObject
+:
+case
+JSOp
+:
+:
 JumpIfFalse
 :
 case
@@ -5658,12 +5664,6 @@ JSOp
 :
 :
 CreateSuppressedError
-:
-case
-JSOp
-:
-:
-CloneObject
 :
 break
 ;
