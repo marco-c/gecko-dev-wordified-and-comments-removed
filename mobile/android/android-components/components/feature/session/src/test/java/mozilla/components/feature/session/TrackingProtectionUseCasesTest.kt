@@ -1602,7 +1602,9 @@ listOf
 (
 TrackingProtectionEvent
 (
-1
+TrackingProtectionEvent
+.
+TRACKERS
 5
 "
 2023
