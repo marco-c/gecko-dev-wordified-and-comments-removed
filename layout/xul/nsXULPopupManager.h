@@ -2333,6 +2333,11 @@ nsIDocShellTreeItem
 aExpected
 )
 ;
+void
+ClearNativeMenuState
+(
+)
+;
 nsMenuChainItem
 *
 FindPopup
