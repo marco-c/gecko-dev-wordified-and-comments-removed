@@ -3899,13 +3899,6 @@ graph
 impl
 RenderTaskGraph
 {
-#
-[
-allow
-(
-dead_code
-)
-]
 pub
 fn
 print

@@ -2823,9 +2823,6 @@ bool
 rendered_frame_is_valid
 :
 bool
-has_built_scene
-:
-bool
 data_stores
 :
 DataStores
@@ -2989,9 +2986,6 @@ hit_tester_is_valid
 :
 false
 rendered_frame_is_valid
-:
-false
-has_built_scene
 :
 false
 data_stores
@@ -3685,12 +3679,6 @@ self
 dirty_rects_are_valid
 =
 true
-;
-self
-.
-has_built_scene
-=
-false
 ;
 let
 frame_build_time_ms
@@ -6949,7 +6937,6 @@ txn
 .
 invalidate_rendered_frame
 frame_counter
-has_built_scene
 None
 )
 ;
@@ -7822,7 +7809,6 @@ empty
 None
 true
 frame_counter
-false
 None
 )
 ;
@@ -8024,7 +8010,6 @@ empty
 None
 true
 frame_counter
-false
 None
 )
 ;
@@ -10137,7 +10122,6 @@ txn
 .
 invalidate_rendered_frame
 frame_counter
-false
 txn
 .
 creation_time
@@ -10290,7 +10274,6 @@ empty
 None
 false
 frame_counter
-false
 None
 )
 ;
@@ -10384,9 +10367,6 @@ frame_counter
 &
 mut
 u32
-has_built_scene
-:
-bool
 start_time
 :
 Option
@@ -10553,13 +10533,6 @@ generated_frame_id
 ;
 }
 }
-doc
-.
-has_built_scene
-|
-=
-has_built_scene
-;
 let
 mut
 scroll
@@ -14207,12 +14180,6 @@ false
 ;
 doc
 .
-has_built_scene
-=
-false
-;
-doc
-.
 hit_tester_is_valid
 =
 false
@@ -14292,9 +14259,6 @@ hit_tester_is_valid
 :
 false
 rendered_frame_is_valid
-:
-false
-has_built_scene
 :
 false
 data_stores

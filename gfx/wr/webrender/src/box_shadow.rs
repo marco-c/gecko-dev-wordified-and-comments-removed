@@ -1061,7 +1061,6 @@ clamp_to_scale_factor
 content_scale
 .
 0
-false
 )
 ;
 let

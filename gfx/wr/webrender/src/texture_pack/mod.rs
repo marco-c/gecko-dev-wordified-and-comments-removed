@@ -863,13 +863,6 @@ texture_id
 ;
 }
 }
-#
-[
-allow
-(
-dead_code
-)
-]
 pub
 fn
 dump_as_svg

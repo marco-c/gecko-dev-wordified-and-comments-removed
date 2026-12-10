@@ -423,7 +423,6 @@ clamp_to_scale_factor
 local_to_device_scale
 .
 0
-false
 )
 ;
 let
@@ -434,7 +433,6 @@ clamp_to_scale_factor
 local_to_device_scale
 .
 1
-false
 )
 ;
 let

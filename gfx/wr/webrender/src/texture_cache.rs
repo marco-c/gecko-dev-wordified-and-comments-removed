@@ -2918,14 +2918,6 @@ self
 pending_updates
 )
 ;
-self
-.
-pending_updates
-.
-note_clear
-(
-)
-;
 }
 pub
 fn

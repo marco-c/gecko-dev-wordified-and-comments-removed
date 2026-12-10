@@ -690,14 +690,12 @@ clamp_to_scale_factor
 raster_scale
 .
 0
-false
 )
 clamp_to_scale_factor
 (
 raster_scale
 .
 1
-false
 )
 )
 }
