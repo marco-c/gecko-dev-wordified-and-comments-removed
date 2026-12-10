@@ -194,14 +194,14 @@ test
 (
 desc
 .
-value
+textContent
 )
 Label
 '
 {
 desc
 .
-value
+textContent
 }
 '
 should

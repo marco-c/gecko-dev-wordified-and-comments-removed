@@ -131,7 +131,7 @@ equal
 (
 statusEl
 .
-value
+textContent
 await
 document
 .
