@@ -105,6 +105,9 @@ AVD3D11FrameDescriptor
 *
 texture_infos
 ;
+int
+max_separate_textures
+;
 }
 AVD3D11VAFramesContext
 ;
