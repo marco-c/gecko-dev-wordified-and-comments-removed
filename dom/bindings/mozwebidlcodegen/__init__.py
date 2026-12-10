@@ -78,6 +78,9 @@ _is_gil_enabled
 MAX_SPAWNED_WORKERS
 =
 4
+MIN_INPUTS_FOR_SPAWNED_WORKERS
+=
+600
 class
 WebIDLPool
 :
@@ -165,6 +168,16 @@ processes
 cpu_count
 (
 )
+            
+elif
+input_count
+<
+MIN_INPUTS_FOR_SPAWNED_WORKERS
+:
+                
+processes
+=
+1
             
 else
 :
