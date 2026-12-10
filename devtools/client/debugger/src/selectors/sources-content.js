@@ -73,7 +73,7 @@ state
 .
 sourcesContent
 .
-mutableOriginalSourceTextContentMapBySourceId
+mutableSourceTextContentMapBySourceId
 .
 get
 (
@@ -105,7 +105,7 @@ state
 .
 sourcesContent
 .
-mutableGeneratedSourceTextContentMapBySourceActorId
+mutableSourceTextContentMapBySourceActorId
 .
 get
 (
