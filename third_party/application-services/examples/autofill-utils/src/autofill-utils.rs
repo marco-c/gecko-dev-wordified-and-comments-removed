@@ -67,6 +67,7 @@ fxa_creds
 {
 get_default_fxa_config
 CliFxa
+CREDENTIALS_FILENAME
 SYNC_SCOPE
 }
 ;
@@ -580,13 +581,7 @@ credentials
 long
 default_value
 =
-"
-.
-/
-credentials
-.
-json
-"
+CREDENTIALS_FILENAME
 )
 ]
 credential_file
@@ -1337,6 +1332,9 @@ unwrap_or_default
 cc_cvv
 :
 None
+cc_label
+:
+None
 cc_exp_month
 :
 prompt_usize
@@ -1638,6 +1636,9 @@ cc
 cc_number
 )
 cc_cvv
+:
+None
+cc_label
 :
 None
 cc_exp_month

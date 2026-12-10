@@ -280,6 +280,7 @@ AuthorizationStatus
 {
 Valid
 Invalid
+Deleted
 Unknown
 }
 #

@@ -134,6 +134,10 @@ uniffi_bridged_engine
 !
 (
 AddressesBridgedEngine
+crate
+:
+:
+AutofillApiError
 )
 ;
 sync15
@@ -143,6 +147,10 @@ uniffi_bridged_engine
 !
 (
 CreditCardsBridgedEngine
+crate
+:
+:
+AutofillApiError
 )
 ;
 #
@@ -1497,6 +1505,9 @@ to_string
 (
 )
 )
+cc_label
+:
+None
 cc_exp_month
 :
 1
