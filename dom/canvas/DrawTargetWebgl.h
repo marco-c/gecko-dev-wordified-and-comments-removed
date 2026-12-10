@@ -1787,6 +1787,10 @@ TextureHandle
 >
 &
 aHandle
+bool
+aZero
+=
+false
 )
 ;
 void
