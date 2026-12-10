@@ -784,11 +784,9 @@ t
 talos_json
 =
 =
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 t
 .
@@ -798,6 +796,7 @@ talos
 .
 json
 "
+)
 )
     
 assert
@@ -826,11 +825,9 @@ t
 .
 split_path
 (
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 "
 a
@@ -841,6 +838,7 @@ b
 "
 c
 "
+)
 )
 )
 =
@@ -863,17 +861,9 @@ t
 .
 split_path
 (
-os
-.
-path
-.
-abspath
+str
 (
-os
-.
-path
-.
-join
+Path
 (
 "
 x
@@ -881,6 +871,10 @@ x
 "
 y
 "
+)
+.
+absolute
+(
 )
 )
 )
@@ -904,16 +898,16 @@ y
 ]
     
 assert
-os
-.
-path
-.
-isabs
+Path
 (
 absolute
 [
 0
 ]
+)
+.
+is_absolute
+(
 )
     
 assert
@@ -2453,13 +2447,13 @@ cache
 :
         
 assert
-os
-.
-path
-.
-isabs
+Path
 (
 manifest
+)
+.
+is_absolute
+(
 )
     
 def
@@ -2472,32 +2466,15 @@ dest
         
 root
 =
-os
-.
-path
-.
-join
+Path
 (
 dest
-os
-.
-path
-.
-basename
+Path
 (
 archive
 )
-[
-:
--
-len
-(
-"
 .
-zip
-"
-)
-]
+stem
 )
         
 for
@@ -2513,28 +2490,19 @@ items
             
 path
 =
-os
-.
-path
-.
-join
-(
 root
+/
 name
-)
             
-os
-.
-makedirs
-(
-os
-.
 path
 .
-dirname
+parent
+.
+mkdir
 (
-path
-)
+parents
+=
+True
 exist_ok
 =
 True
@@ -5384,23 +5352,19 @@ in
 env
     
 assert
-os
-.
-path
-.
-isdir
+Path
 (
 upload
+)
+.
+is_dir
+(
 )
     
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 upload
 "
@@ -5628,11 +5592,6 @@ env
     
 assert
 not
-os
-.
-path
-.
-exists
 (
         
 tmp_path
@@ -5653,6 +5612,10 @@ data
 json
 "
     
+)
+.
+exists
+(
 )
     
 t

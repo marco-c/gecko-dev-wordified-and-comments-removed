@@ -1,7 +1,9 @@
 import
 json
+from
+pathlib
 import
-os
+Path
 import
 mozunit
 import
@@ -718,11 +720,9 @@ approot
 ]
 =
 =
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 browser_config
 [
@@ -730,6 +730,9 @@ browser_config
 browser_path
 "
 ]
+)
+.
+parent
 )
     
 assert

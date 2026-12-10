@@ -10,23 +10,17 @@ import
 tempfile
 import
 pytest
-here
-=
-os
-.
-path
-.
-realpath
-(
-__file__
-)
 __TESTS_DIR
 =
 pathlib
 .
 Path
 (
-here
+__file__
+)
+.
+resolve
+(
 )
 .
 parent
@@ -77,13 +71,10 @@ develop
 "
 )
 and
-os
-.
-path
-.
-isfile
-(
 file_path
+.
+is_file
+(
 )
 :
             
@@ -95,13 +86,10 @@ file_path
 )
         
 elif
-os
-.
-path
-.
-isdir
-(
 file_path
+.
+is_dir
+(
 )
 :
             

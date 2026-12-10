@@ -2088,13 +2088,14 @@ call_args
 ]
         
 assert
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 path
+)
+.
+parent
 )
 =
 =

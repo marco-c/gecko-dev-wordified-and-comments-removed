@@ -3,8 +3,6 @@ json
 import
 logging
 import
-os
-import
 socket
 import
 sys
@@ -37,14 +35,11 @@ str
 (
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -1150,13 +1145,10 @@ pdfs
 )
     
 if
-os
-.
-path
-.
-isdir
-(
 pdfs_dir
+.
+is_dir
+(
 )
 :
         
@@ -1173,30 +1165,18 @@ txt
 "
         
 if
-os
-.
-path
-.
-isfile
-(
 task_id_path
+.
+is_file
+(
 )
 :
             
-with
-open
-(
-task_id_path
-)
-as
-f
-:
-                
 local_task_id
 =
-f
+task_id_path
 .
-read
+read_text
 (
 )
 .

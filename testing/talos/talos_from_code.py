@@ -876,13 +876,13 @@ path
 "
 and
 not
-os
-.
-path
-.
-isdir
+Path
 (
 path
+)
+.
+is_dir
+(
 )
 :
         

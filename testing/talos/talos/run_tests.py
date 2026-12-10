@@ -68,14 +68,11 @@ pathlib
 .
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -1299,11 +1296,9 @@ process
 "
 ]
 =
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 browser_config
 [
@@ -1312,6 +1307,8 @@ browser_path
 "
 ]
 )
+.
+name
     
 browser_config
 [

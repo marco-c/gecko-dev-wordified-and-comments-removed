@@ -5,8 +5,6 @@ hashlib
 import
 json
 import
-os
-import
 urllib
 from
 pathlib
@@ -478,12 +476,16 @@ options
 .
 save_stream_file
         
-json_file_name
+recording_path
 =
 Path
 (
 recording_file_name
 )
+        
+json_file_name
+=
+recording_path
 .
 parent
 /
@@ -492,14 +494,9 @@ parent
 f
 "
 {
-os
+recording_path
 .
-path
-.
-basename
-(
-recording_file_name
-)
+name
 .
 split
 (

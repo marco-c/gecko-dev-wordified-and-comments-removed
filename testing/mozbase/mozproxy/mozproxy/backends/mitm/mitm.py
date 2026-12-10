@@ -77,14 +77,11 @@ mitm_folder
 =
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -461,12 +458,7 @@ invalid
 )
             
 if
-not
-os
-.
-path
-.
-splitext
+Path
 (
 self
 .
@@ -479,10 +471,9 @@ recording_file
 "
 )
 )
-[
-1
-]
-=
+.
+suffix
+!
 =
 "
 .
@@ -2036,14 +2027,12 @@ Path
 self
 .
 mozproxy_dir
-os
-.
-path
-.
-basename
+Path
 (
 playback_file
 )
+.
+name
 )
 )
                 
@@ -2147,17 +2136,12 @@ exist
 )
             
 if
-os
-.
-path
-.
-splitext
+Path
 (
 playback_file
 )
-[
-1
-]
+.
+suffix
 =
 =
 "
@@ -2195,17 +2179,12 @@ playback_file
 )
             
 elif
-os
-.
-path
-.
-splitext
+Path
 (
 playback_file
 )
-[
-1
-]
+.
+suffix
 =
 =
 "
@@ -3251,11 +3230,7 @@ replay_paths
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
 mitm_folder
 /
@@ -3435,11 +3410,7 @@ replay_paths
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
 mitm_folder
 /
@@ -3602,13 +3573,8 @@ playback_files
 scripts
 "
                     
-os
-.
-path
-.
-normpath
+str
 (
-                        
 mitm_folder
 /
 "
@@ -3624,7 +3590,6 @@ replay
 .
 py
 "
-                    
 )
                 
 ]

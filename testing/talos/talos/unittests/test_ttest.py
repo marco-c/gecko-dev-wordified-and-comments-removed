@@ -1,8 +1,6 @@
 import
 json
 import
-os
-import
 sys
 import
 types
@@ -36,15 +34,18 @@ xdg_config_home
 =
 lambda
 :
-os
-.
-path
-.
-expanduser
+str
+(
+Path
 (
 "
 ~
 "
+)
+.
+expanduser
+(
+)
 )
 )
 )
@@ -315,19 +316,8 @@ Mock
             
 here
 =
-os
-.
-path
-.
-dirname
-(
-os
-.
-path
-.
-realpath
-(
 str
+(
 (
 tmp_path
 /
@@ -337,7 +327,12 @@ ttest
 py
 "
 )
+.
+resolve
+(
 )
+.
+parent
 )
             
 tmp_path
@@ -1084,11 +1079,9 @@ command
 =
 [
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 env
 .
@@ -1099,14 +1092,13 @@ mainthreadio
 py
 "
 )
+)
         
 rawlog
         
-os
-.
-path
-.
-join
+str
+(
+Path
 (
 env
 .
@@ -1117,12 +1109,11 @@ mainthread_io
 json
 "
 )
+)
         
-os
-.
-path
-.
-dirname
+str
+(
+Path
 (
 env
 .
@@ -1133,18 +1124,21 @@ browser_path
 "
 ]
 )
+.
+parent
+)
     
 ]
     
 assert
 not
-os
-.
-path
+Path
+(
+rawlog
+)
 .
 exists
 (
-rawlog
 )
     
 env
@@ -1178,11 +1172,7 @@ cycles
 with
 open
 (
-os
-.
-path
-.
-join
+Path
 (
 env
 .

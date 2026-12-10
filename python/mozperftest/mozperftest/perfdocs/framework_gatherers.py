@@ -1,8 +1,6 @@
 import
 json
 import
-os
-import
 pathlib
 import
 re
@@ -1770,11 +1768,9 @@ test_list
             
 s
 =
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 test
 [
@@ -1783,6 +1779,8 @@ here
 "
 ]
 )
+.
+name
             
 if
 s

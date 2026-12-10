@@ -1324,9 +1324,10 @@ txt
 )
         
 with
+failure_log
+.
 open
 (
-failure_log
 "
 w
 "

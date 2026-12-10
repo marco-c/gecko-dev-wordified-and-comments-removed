@@ -25,8 +25,6 @@ parent
     
 description
 =
-open
-(
 Path
 (
 here
@@ -34,9 +32,8 @@ here
 README
 "
 )
-)
 .
-read
+read_text
 (
 )
 except

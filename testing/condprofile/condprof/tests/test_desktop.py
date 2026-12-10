@@ -1,8 +1,6 @@
 import
 asyncio
 import
-os
-import
 mozunit
 import
 pytest
@@ -172,15 +170,12 @@ env
 firefox
 =
 =
-os
-.
-path
-.
-abspath
-(
 str
 (
 firefox
+.
+absolute
+(
 )
 )
 def

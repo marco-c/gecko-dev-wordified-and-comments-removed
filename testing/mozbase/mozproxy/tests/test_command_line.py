@@ -1051,11 +1051,10 @@ exists
 )
 :
             
-os
-.
-remove
-(
 record_file
+.
+unlink
+(
 )
 def
 test_run_playback

@@ -77,14 +77,9 @@ required
 "
 )
     
-base
-ext
+output_path
 =
-os
-.
-path
-.
-splitext
+Path
 (
 kwargs
 [
@@ -96,16 +91,32 @@ outputFile
     
 final_output_file
 =
+str
+(
+        
+output_path
+.
+with_name
+(
+            
 f
 "
 {
-base
+output_path
+.
+stem
 }
 _session_restore_stats
 {
-ext
+output_path
+.
+suffix
 }
 "
+        
+)
+    
+)
     
 output
 =

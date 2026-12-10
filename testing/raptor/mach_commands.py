@@ -47,14 +47,11 @@ str
 (
 Path
 (
-os
-.
-path
-.
-realpath
-(
 __file__
 )
+.
+resolve
+(
 )
 .
 parent
@@ -495,6 +492,17 @@ kwargs
 [
 "
 screenshot_on_failure
+"
+]
+        
+self
+.
+detect_mode
+=
+kwargs
+[
+"
+detect_mode
 "
 ]
         
@@ -968,6 +976,14 @@ screenshot_on_failure
 self
 .
 screenshot_on_failure
+            
+"
+detect_mode
+"
+:
+self
+.
+detect_mode
         
 }
         
@@ -1659,6 +1675,32 @@ self
 mozharness_dir
 )
         
+if
+self
+.
+detect_mode
+:
+            
+from
+mozharness
+.
+mozilla
+.
+testing
+.
+raptor_multi_build
+import
+(
+                
+RaptorMultiBuild
+as
+Raptor
+            
+)
+        
+else
+:
+            
 from
 mozharness
 .
@@ -2081,7 +2123,10 @@ os
 .
 chdir
 (
+str
+(
 cache_path
+)
 )
         
 artifact_toolchain
@@ -2313,13 +2358,13 @@ is_android
 and
 binary
 and
-os
-.
-path
+Path
+(
+binary
+)
 .
 exists
 (
-binary
 )
 :
         
@@ -2330,13 +2375,16 @@ binary
 "
 ]
 =
-os
-.
-path
-.
-abspath
+str
+(
+Path
 (
 binary
+)
+.
+absolute
+(
+)
 )
     
 if

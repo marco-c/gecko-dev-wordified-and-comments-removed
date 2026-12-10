@@ -653,14 +653,14 @@ test
         
 tb
 =
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 target_test_name
 )
+.
+name
         
 tb
 =
@@ -1080,14 +1080,14 @@ manifest
             
 tb
 =
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 manifest_path
 )
+.
+name
             
 tb
 =

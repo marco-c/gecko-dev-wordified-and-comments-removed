@@ -9383,13 +9383,15 @@ abs_blob_upload_dir
         
 if
 not
-os
+pathlib
 .
-path
-.
-isdir
+Path
 (
 upload_dir
+)
+.
+is_dir
+(
 )
 :
             
@@ -9777,14 +9779,14 @@ _virtualenv_path
 lib
 "
                         
-os
+pathlib
 .
-path
-.
-basename
+Path
 (
 _python_interp
 )
+.
+name
                         
 "
 site
@@ -10555,13 +10557,10 @@ parent
         
 if
 not
-os
-.
-path
-.
-isdir
-(
 dest_dir
+.
+is_dir
+(
 )
 :
             
@@ -10580,11 +10579,13 @@ dest_dir
 "
 )
             
-os
-.
-makedirs
-(
 dest_dir
+.
+mkdir
+(
+parents
+=
+True
 )
         
 self
@@ -10807,11 +10808,9 @@ full
         
 if
 not
-os
+pathlib
 .
-path
-.
-isdir
+Path
 (
 env
 [
@@ -10819,6 +10818,10 @@ env
 MOZ_UPLOAD_DIR
 "
 ]
+)
+.
+is_dir
+(
 )
 :
             
@@ -11865,17 +11868,16 @@ abs_work_dir
 )
 :
                 
-path
 filename
 =
-os
+pathlib
 .
-path
-.
-split
+Path
 (
 file
 )
+.
+name
                 
 if
 not

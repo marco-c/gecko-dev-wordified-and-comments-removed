@@ -904,15 +904,15 @@ False
 )
     
 assert
-os
-.
-path
-.
-isdir
+Path
 (
 profile_creator
 .
 tmp_dir
+)
+.
+is_dir
+(
 )
     
 os
@@ -971,15 +971,15 @@ condprof
 )
     
 assert
-os
-.
-path
-.
-isdir
+Path
 (
 profile_creator
 .
 tmp_dir
+)
+.
+is_dir
+(
 )
     
 assert
@@ -1784,17 +1784,7 @@ history
 ]
     
 assert
-os
-.
-path
-.
-exists
-(
-os
-.
-path
-.
-join
+Path
 (
 profile_creator
 .
@@ -1809,6 +1799,9 @@ default
 log
 "
 )
+.
+exists
+(
 )
     
 assert

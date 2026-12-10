@@ -422,13 +422,7 @@ run_local
 =
 True
     
-if
-not
-os
-.
-path
-.
-isdir
+Path
 (
 runtime_testvars
 [
@@ -437,18 +431,15 @@ resultsDir
 "
 ]
 )
-:
-        
-os
 .
-makedirs
+mkdir
 (
-runtime_testvars
-[
-"
-resultsDir
-"
-]
+parents
+=
+True
+exist_ok
+=
+True
 )
     
 runtime_testvars_path

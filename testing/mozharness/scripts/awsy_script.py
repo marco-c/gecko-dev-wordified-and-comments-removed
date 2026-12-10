@@ -1039,8 +1039,6 @@ Resources
         
 dmd_path
 =
-str
-(
 Path
 (
 dmd_py_lib_dir
@@ -1049,7 +1047,6 @@ dmd
 .
 py
 "
-)
 )
         
 if
@@ -1062,13 +1059,10 @@ dmd
 "
 ]
 and
-os
-.
-path
-.
-isfile
-(
 dmd_path
+.
+is_file
+(
 )
 :
             
@@ -1668,11 +1662,7 @@ abs_blob_upload_dir
         
 if
 not
-os
-.
-path
-.
-isdir
+Path
 (
 env
 [
@@ -1680,6 +1670,10 @@ env
 MOZ_UPLOAD_DIR
 "
 ]
+)
+.
+is_dir
+(
 )
 :
             
