@@ -25,10 +25,6 @@ release_type
 fluent_localization
     
 fluent_resource_loader
-    
-en_US_brand_fluent_filename
-=
-None
 )
 :
     
@@ -48,8 +44,6 @@ release_type
 fluent_localization
         
 fluent_resource_loader
-        
-en_US_brand_fluent_filename
     
 )
     
@@ -82,46 +76,8 @@ release_type
 fluent_localization
     
 fluent_resource_loader
-    
-en_US_brand_fluent_filename
-=
-None
 )
 :
-    
-"
-"
-"
-en_US_brand_fluent_filename
-is
-the
-path
-of
-an
-en
--
-US
-brand
-.
-ftl
-to
-use
-    
-instead
-of
-the
-one
-of
-the
-release
-'
-s
-branding
-directory
-.
-"
-"
-"
     
 localizations
 =
@@ -129,16 +85,10 @@ _create_fluent_localizations
 (
         
 fluent_resource_loader
-        
 fluent_localization
-        
 release_type
-        
 release_product
-        
 log
-        
-en_US_brand_fluent_filename
     
 )
     
@@ -153,16 +103,10 @@ _create_fluent_localizations
 (
     
 fluent_resource_loader
-    
 fluent_localization
-    
 release_type
-    
 release_product
-    
 log
-    
-en_US_brand_fluent_filename
 )
 :
     
@@ -274,20 +218,15 @@ keys
 )
 )
     
-if
-not
-en_US_brand_fluent_filename
-:
-        
 en_US_brand_fluent_filename
 =
 _get_en_US_brand_fluent_filename
 (
-            
+        
 brand_fluent_filename
 release_type
 release_product
-        
+    
 )
     
 all_revisions
