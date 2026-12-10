@@ -121,6 +121,9 @@ define
 DEPRECATED_OPERATION
 (
 op_
+.
+.
+.
 )
 eUseCounter_
 #
