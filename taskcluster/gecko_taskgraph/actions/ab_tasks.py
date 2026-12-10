@@ -1502,7 +1502,7 @@ task_id
 artifacts
 )
 def
-ab_profiles_modifier
+ab_task_modifier
 (
 task
 configs
@@ -1771,8 +1771,6 @@ action
 "
 ab
 -
-profiles
--
 task
 "
     
@@ -2023,7 +2021,7 @@ required
 return
 input
 def
-schedule_ab_profiles
+schedule_ab_tasks
 (
 parameters
 graph_config
@@ -2708,7 +2706,7 @@ modifier
 =
 partial
 (
-ab_profiles_modifier
+ab_task_modifier
 configs
 =
 configs
@@ -3029,7 +3027,7 @@ out
     
 }
 }
-AB_PROFILES_DESCRIPTION
+AB_TASKS_DESCRIPTION
 =
 (
     
@@ -3141,7 +3139,7 @@ title
 =
 "
 AB
-profiles
+tasks
 "
     
 name
@@ -3149,20 +3147,18 @@ name
 "
 ab
 -
-profiles
+tasks
 "
     
 symbol
 =
 "
 ab
--
-prof
 "
     
 description
 =
-AB_PROFILES_DESCRIPTION
+AB_TASKS_DESCRIPTION
     
 order
 =
@@ -3211,7 +3207,7 @@ False
 }
 )
 def
-ab_profiles_action
+ab_tasks_action
 (
 parameters
 graph_config
@@ -3245,7 +3241,7 @@ name
 "
 ]
     
-schedule_ab_profiles
+schedule_ab_tasks
 (
 parameters
 graph_config
@@ -3261,7 +3257,7 @@ title
 =
 "
 AB
-profiles
+tasks
 "
     
 name
@@ -3269,7 +3265,7 @@ name
 "
 ab
 -
-profiles
+tasks
 -
 push
 "
@@ -3278,15 +3274,13 @@ symbol
 =
 "
 ab
--
-prof
 "
     
 description
 =
 (
         
-AB_PROFILES_DESCRIPTION
+AB_TASKS_DESCRIPTION
         
 +
 "
@@ -3480,7 +3474,7 @@ False
 }
 )
 def
-ab_profiles_push_action
+ab_tasks_push_action
 (
 parameters
 graph_config
@@ -3523,7 +3517,7 @@ task
 "
 )
     
-schedule_ab_profiles
+schedule_ab_tasks
 (
 parameters
 graph_config
