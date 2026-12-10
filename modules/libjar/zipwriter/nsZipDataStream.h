@@ -21,7 +21,7 @@ h
 #
 include
 "
-nsIStreamListener
+nsIThreadRetargetableStreamListener
 .
 h
 "
@@ -30,13 +30,14 @@ nsZipDataStream
 final
 :
 public
-nsIStreamListener
+nsIThreadRetargetableStreamListener
 {
 public
 :
 NS_DECL_THREADSAFE_ISUPPORTS
 NS_DECL_NSIREQUESTOBSERVER
 NS_DECL_NSISTREAMLISTENER
+NS_DECL_NSITHREADRETARGETABLESTREAMLISTENER
 nsZipDataStream
 (
 )
@@ -80,7 +81,7 @@ nsCOMPtr
 <
 nsIStreamListener
 >
-mOutput
+mOutputStreamListener
 ;
 nsCOMPtr
 <
