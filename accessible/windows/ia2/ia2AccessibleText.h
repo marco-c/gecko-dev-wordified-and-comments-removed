@@ -414,17 +414,17 @@ FORWARD_IACCESSIBLETEXT
 Class
 )
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 addSelection
 (
 long
 startOffset
-\
 long
 endOffset
 )
+\
+override
 {
 \
 return
@@ -441,7 +441,6 @@ endOffset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_attributes
@@ -459,6 +458,8 @@ BSTR
 *
 textAttributes
 )
+\
+override
 {
 \
 return
@@ -478,7 +479,6 @@ textAttributes
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_caretOffset
@@ -487,6 +487,7 @@ long
 *
 offset
 )
+override
 {
 \
 return
@@ -502,7 +503,6 @@ offset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_characterExtents
@@ -527,6 +527,7 @@ long
 *
 height
 )
+override
 {
 \
 return
@@ -548,7 +549,6 @@ height
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_nSelections
@@ -557,6 +557,7 @@ long
 *
 nSelections
 )
+override
 {
 \
 return
@@ -572,7 +573,6 @@ nSelections
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_offsetAtPoint
@@ -589,6 +589,8 @@ long
 *
 offset
 )
+\
+override
 {
 \
 return
@@ -607,7 +609,6 @@ offset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_selection
@@ -622,6 +623,7 @@ long
 *
 endOffset
 )
+override
 {
 \
 return
@@ -639,7 +641,6 @@ endOffset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_text
@@ -653,6 +654,7 @@ BSTR
 *
 text
 )
+override
 {
 \
 return
@@ -670,7 +672,6 @@ text
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_textBeforeOffset
@@ -692,6 +693,7 @@ BSTR
 *
 text
 )
+override
 {
 \
 return
@@ -712,7 +714,6 @@ text
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_textAfterOffset
@@ -734,6 +735,7 @@ BSTR
 *
 text
 )
+override
 {
 \
 return
@@ -754,7 +756,6 @@ text
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_textAtOffset
@@ -776,6 +777,7 @@ BSTR
 *
 text
 )
+override
 {
 \
 return
@@ -796,7 +798,6 @@ text
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 removeSelection
@@ -804,6 +805,7 @@ removeSelection
 long
 selectionIndex
 )
+override
 {
 \
 return
@@ -819,7 +821,6 @@ selectionIndex
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 setCaretOffset
@@ -827,6 +828,7 @@ setCaretOffset
 long
 offset
 )
+override
 {
 \
 return
@@ -842,7 +844,6 @@ offset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 setSelection
@@ -855,6 +856,7 @@ startOffset
 long
 endOffset
 )
+override
 {
 \
 return
@@ -872,7 +874,6 @@ endOffset
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_nCharacters
@@ -881,6 +882,7 @@ long
 *
 nCharacters
 )
+override
 {
 \
 return
@@ -896,20 +898,21 @@ nCharacters
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 scrollSubstringTo
 (
-\
 long
 startIndex
 long
 endIndex
+\
 enum
 IA2ScrollType
 scrollType
 )
+\
+override
 {
 \
 return
@@ -927,7 +930,6 @@ scrollType
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 scrollSubstringToPoint
@@ -946,6 +948,7 @@ x
 long
 y
 )
+override
 {
 \
 return
@@ -966,7 +969,6 @@ y
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_newText
@@ -975,6 +977,7 @@ IA2TextSegment
 *
 newText
 )
+override
 {
 \
 return
@@ -990,7 +993,6 @@ newText
 }
 \
 \
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_oldText
@@ -999,6 +1001,7 @@ IA2TextSegment
 *
 oldText
 )
+override
 {
 \
 return

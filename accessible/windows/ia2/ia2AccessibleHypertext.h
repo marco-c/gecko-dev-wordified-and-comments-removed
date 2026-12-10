@@ -93,7 +93,6 @@ FORWARD_IACCESSIBLETEXT
 (
 ia2AccessibleText
 )
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_nHyperlinks
@@ -102,8 +101,8 @@ long
 *
 hyperlinkCount
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_hyperlink
@@ -115,8 +114,8 @@ IAccessibleHyperlink
 *
 hyperlink
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_hyperlinkIndex
@@ -127,8 +126,8 @@ long
 *
 hyperlinkIndex
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_hyperlinks
@@ -142,6 +141,7 @@ long
 *
 nHyperlinks
 )
+override
 ;
 protected
 :

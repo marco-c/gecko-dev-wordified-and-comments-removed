@@ -477,7 +477,6 @@ aOutInterface
 )
 override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_ProviderOptions
@@ -488,8 +487,8 @@ ProviderOptions
 *
 aProviderOptions
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetPatternProvider
@@ -502,8 +501,8 @@ IUnknown
 *
 aPatternProvider
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetPropertyValue
@@ -515,8 +514,8 @@ VARIANT
 *
 aPropertyValue
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_HostRawElementProvider
@@ -527,6 +526,7 @@ IRawElementProviderSimple
 *
 aRawElmProvider
 )
+override
 ;
 static
 void

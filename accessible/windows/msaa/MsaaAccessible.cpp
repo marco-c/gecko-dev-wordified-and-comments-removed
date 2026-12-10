@@ -4365,6 +4365,7 @@ FAR
 *
 pceltFetched
 )
+override
 ;
 STDMETHODIMP
 Skip
@@ -4373,11 +4374,13 @@ unsigned
 long
 celt
 )
+override
 ;
 STDMETHODIMP
 Reset
 (
 )
+override
 {
 mCurIndex
 =
@@ -4397,6 +4400,7 @@ FAR
 *
 ppenum
 )
+override
 ;
 private
 :

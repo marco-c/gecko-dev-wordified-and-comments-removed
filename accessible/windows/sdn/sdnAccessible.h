@@ -72,7 +72,6 @@ sdnAccessible
 )
 ;
 DECL_IUNKNOWN
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_nodeInfo
@@ -105,8 +104,8 @@ __RPC_FAR
 *
 aNodeType
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_attributes
@@ -132,8 +131,8 @@ __RPC_FAR
 *
 aNumAttribs
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_attributesForNames
@@ -154,8 +153,8 @@ __RPC_FAR
 *
 aAttribValues
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_computedStyle
@@ -179,8 +178,8 @@ __RPC_FAR
 *
 aNumStyleProperties
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_computedStyleForProperties
@@ -199,8 +198,8 @@ __RPC_FAR
 *
 aStyleValues
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 scrollTo
@@ -208,8 +207,8 @@ scrollTo
 boolean
 aScrollTopLeft
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_parentNode
@@ -221,8 +220,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_firstChild
@@ -234,8 +233,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_lastChild
@@ -247,8 +246,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_previousSibling
@@ -260,8 +259,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_nextSibling
@@ -273,8 +272,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_childAt
@@ -288,8 +287,8 @@ __RPC_FAR
 *
 aNode
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_innerHTML
@@ -299,8 +298,8 @@ __RPC_FAR
 *
 aInnerHTML
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_localInterface
@@ -312,8 +311,8 @@ __RPC_FAR
 *
 aLocalInterface
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_language
@@ -323,6 +322,7 @@ __RPC_FAR
 *
 aLanguage
 )
+override
 ;
 private
 :

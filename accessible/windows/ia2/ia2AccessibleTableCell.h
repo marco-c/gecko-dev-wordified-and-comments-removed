@@ -58,7 +58,6 @@ IMPL_IUNKNOWN_REFCOUNTING_INHERITED
 (
 ia2AccessibleHypertext
 )
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_table
@@ -68,8 +67,8 @@ IUnknown
 *
 table
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_columnExtent
@@ -78,8 +77,8 @@ long
 *
 nColumnsSpanned
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_columnHeaderCells
@@ -93,8 +92,8 @@ long
 *
 nColumnHeaderCells
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_columnIndex
@@ -103,8 +102,8 @@ long
 *
 columnIndex
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_rowExtent
@@ -113,8 +112,8 @@ long
 *
 nRowsSpanned
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_rowHeaderCells
@@ -128,8 +127,8 @@ long
 *
 nRowHeaderCells
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_rowIndex
@@ -138,8 +137,8 @@ long
 *
 rowIndex
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_rowColumnExtents
@@ -160,8 +159,8 @@ boolean
 *
 isSelected
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_isSelected
@@ -170,6 +169,7 @@ boolean
 *
 isSelected
 )
+override
 ;
 protected
 :

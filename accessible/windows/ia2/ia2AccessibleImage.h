@@ -55,7 +55,6 @@ MsaaAccessible
 :
 get_description
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_description
@@ -64,8 +63,8 @@ BSTR
 *
 description
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_imagePosition
@@ -80,8 +79,8 @@ long
 *
 y
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_imageSize
@@ -93,6 +92,7 @@ long
 *
 width
 )
+override
 ;
 protected
 :

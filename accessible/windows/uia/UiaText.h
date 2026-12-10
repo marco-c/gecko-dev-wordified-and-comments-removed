@@ -63,7 +63,6 @@ aMsaa
 )
 ;
 DECL_IUNKNOWN
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetSelection
@@ -74,8 +73,8 @@ SAFEARRAY
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetVisibleRanges
@@ -86,8 +85,8 @@ SAFEARRAY
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromChild
@@ -102,8 +101,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromPoint
@@ -117,8 +116,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_DocumentRange
@@ -129,8 +128,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 get_SupportedTextSelection
@@ -141,8 +140,8 @@ SupportedTextSelection
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 RangeFromAnnotation
@@ -157,8 +156,8 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 GetCaretRange
@@ -173,6 +172,7 @@ ITextRangeProvider
 *
 aRetVal
 )
+override
 ;
 private
 :

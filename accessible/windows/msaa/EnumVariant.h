@@ -67,7 +67,6 @@ mCurIndex
 {
 }
 DECL_IUNKNOWN
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Next
@@ -81,8 +80,8 @@ ULONG
 *
 aCountFetched
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Skip
@@ -90,15 +89,15 @@ Skip
 ULONG
 aCount
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Reset
 (
 )
+override
 ;
-virtual
 HRESULT
 STDMETHODCALLTYPE
 Clone
@@ -108,6 +107,7 @@ IEnumVARIANT
 *
 aEnumVaraint
 )
+override
 ;
 private
 :
@@ -162,8 +162,9 @@ virtual
 ChildrenEnumVariant
 (
 )
-{
-}
+=
+default
+;
 protected
 :
 RefPtr
