@@ -58,6 +58,14 @@ virtualenv_config_options
 from
 mozharness
 .
+base
+.
+script
+import
+resource_marker
+from
+mozharness
+.
 lib
 .
 python
@@ -4523,12 +4531,22 @@ target_dir
 ]
 )
         
+with
+resource_marker
+(
+"
+install
+"
+installer_path
+)
+:
+            
 return
 self
 .
 get_output_from_command
 (
-            
+                
 cmd
 halt_on_failure
 =
@@ -4536,7 +4554,7 @@ True
 fatal_exit_code
 =
 3
-        
+            
 )
     
 def
