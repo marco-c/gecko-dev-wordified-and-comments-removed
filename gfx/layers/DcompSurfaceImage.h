@@ -142,6 +142,7 @@ Info
 aInfo
 )
 const
+override
 {
 aInfo
 .
@@ -307,6 +308,7 @@ GetSize
 (
 )
 const
+override
 {
 return
 mTextureClient
@@ -317,7 +319,6 @@ GetSize
 )
 ;
 }
-;
 TextureClient
 *
 GetTextureClient
