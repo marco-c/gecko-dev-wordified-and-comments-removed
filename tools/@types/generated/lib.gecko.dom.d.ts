@@ -281,6 +281,15 @@ string
 ;
 }
 interface
+AnonymousContentOptions
+{
+printable
+?
+:
+boolean
+;
+}
+interface
 AriaNotificationOptions
 {
 priority
@@ -30594,6 +30603,10 @@ webkitBoxAlign
 :
 string
 ;
+webkitBoxDecorationBreak
+:
+string
+;
 webkitBoxDirection
 :
 string
@@ -43353,6 +43366,10 @@ Node
 ;
 insertAnonymousContent
 (
+options
+?
+:
+AnonymousContentOptions
 )
 :
 AnonymousContent
