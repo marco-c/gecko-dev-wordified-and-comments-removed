@@ -28278,6 +28278,16 @@ Command
 InsertHTML
 )
 {
+RecordTrustedTypesHTMLSink
+(
+aValue
+-
+>
+IsTrustedHTML
+(
+)
+)
+;
 constexpr
 nsLiteralString
 sink
