@@ -58,6 +58,11 @@ nsMenuItemIconX
 :
 :
 Listener
+public
+nsMenuX
+:
+:
+Observer
 {
 public
 :
@@ -177,6 +182,7 @@ Element
 *
 aPopupElement
 )
+override
 ;
 void
 OnMenuDidOpen
@@ -188,6 +194,7 @@ Element
 *
 aPopupElement
 )
+override
 ;
 void
 OnMenuWillActivateItem
@@ -205,6 +212,7 @@ Element
 *
 aMenuItemElement
 )
+override
 ;
 void
 OnMenuClosed
@@ -216,6 +224,7 @@ Element
 *
 aPopupElement
 )
+override
 ;
 NSMenu
 *
