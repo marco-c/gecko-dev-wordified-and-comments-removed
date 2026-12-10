@@ -537,6 +537,8 @@ getElementById
 edit
 -
 wrapper
+-
+date
 "
 )
 .
@@ -865,6 +867,8 @@ getElementById
 edit
 -
 wrapper
+-
+date
 "
 )
 .
