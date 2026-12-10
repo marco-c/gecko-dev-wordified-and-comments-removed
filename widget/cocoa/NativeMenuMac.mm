@@ -1119,15 +1119,6 @@ Element
 aPopupElement
 )
 {
-RefPtr
-<
-NativeMenuMac
->
-kungFuDeathGrip
-(
-this
-)
-;
 if
 (
 aPopupElement
