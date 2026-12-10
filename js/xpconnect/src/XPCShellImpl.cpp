@@ -5420,9 +5420,8 @@ gInFile
 =
 stdin
 ;
-NS_LogInit
-(
-)
+ScopedLogging
+log
 ;
 mozilla
 :
@@ -7377,10 +7376,6 @@ OOPDeinit
 ;
 }
 profiler_shutdown
-(
-)
-;
-NS_LogTerm
 (
 )
 ;
