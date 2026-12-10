@@ -806,10 +806,12 @@ nsPoint
 contentRect
 .
 x
-(
 edgeOfPrev
 +
+(
 edgeOfNext
+-
+edgeOfPrev
 -
 ruleSize
 .
@@ -862,10 +864,12 @@ linePt
 =
 nsPoint
 (
-(
 edgeOfPrev
 +
+(
 edgeOfNext
+-
+edgeOfPrev
 -
 ruleSize
 .
