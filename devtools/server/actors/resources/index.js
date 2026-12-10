@@ -148,6 +148,11 @@ SOURCE
 "
 source
 "
+HTML
+:
+"
+html
+"
 STYLESHEET
 :
 "
