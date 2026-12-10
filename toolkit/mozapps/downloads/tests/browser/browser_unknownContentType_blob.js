@@ -546,13 +546,6 @@ true
 subtree
 :
 true
-attributeFilter
-:
-[
-"
-value
-"
-]
 }
 (
 )
@@ -572,12 +565,7 @@ downloadDetailsNormal
 )
 ?
 .
-getAttribute
-(
-"
-value
-"
-)
+textContent
 )
 ;
 let
@@ -600,7 +588,7 @@ downloadDetailsNormal
 "
 )
 .
-value
+textContent
 ;
 Assert
 .

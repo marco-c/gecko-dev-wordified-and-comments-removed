@@ -2464,6 +2464,8 @@ item
 querySelector
 (
 "
+moz
+-
 button
 "
 )
