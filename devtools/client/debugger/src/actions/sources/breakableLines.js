@@ -206,13 +206,6 @@ location
 source
 .
 isHTML
-|
-|
-location
-.
-source
-.
-isNonFrameTargetInlineSource
 )
 {
 const

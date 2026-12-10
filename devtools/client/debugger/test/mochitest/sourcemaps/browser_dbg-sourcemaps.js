@@ -226,13 +226,6 @@ bundle
 .
 js
 "
-"
-doc
--
-sourcemaps
-.
-html
-"
 ]
 {
 noExpand

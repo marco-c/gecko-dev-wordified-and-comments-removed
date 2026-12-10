@@ -66,11 +66,6 @@ if
 source
 .
 isOriginal
-|
-|
-source
-.
-isHTML
 )
 {
 return
@@ -78,7 +73,7 @@ state
 .
 sourcesContent
 .
-mutableSourceTextContentMapBySourceId
+mutableOriginalSourceTextContentMapBySourceId
 .
 get
 (
@@ -110,7 +105,7 @@ state
 .
 sourcesContent
 .
-mutableSourceTextContentMapBySourceActorId
+mutableGeneratedSourceTextContentMapBySourceActorId
 .
 get
 (

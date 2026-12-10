@@ -4137,11 +4137,6 @@ SOURCE
 "
 source
 "
-HTML
-:
-"
-html
-"
 THREAD_STATE
 :
 "
