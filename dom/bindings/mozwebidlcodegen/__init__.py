@@ -1,6 +1,8 @@
 import
 errno
 import
+gc
+import
 hashlib
 import
 logging
@@ -408,6 +410,12 @@ _init_pickled
 state
 )
 :
+        
+gc
+.
+disable
+(
+)
         
 WebIDLPool
 .
