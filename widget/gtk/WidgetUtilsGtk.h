@@ -239,6 +239,11 @@ IsKdeDesktopEnvironment
 (
 )
 ;
+bool
+IsGamescopeSession
+(
+)
+;
 nsTArray
 <
 nsCString
@@ -267,6 +272,10 @@ FocusRequestPromise
 >
 RequestWaylandFocusPromise
 (
+bool
+aUseFocusSource
+=
+true
 )
 ;
 bool
