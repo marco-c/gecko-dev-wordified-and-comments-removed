@@ -912,6 +912,27 @@ slow
 "
 "
     
+repo_root
+=
+os
+.
+path
+.
+join
+(
+root
+config
+.
+get
+(
+"
+repository
+"
+"
+"
+)
+)
+    
 try
 :
         
@@ -919,7 +940,7 @@ repo
 =
 get_repository_object
 (
-root
+repo_root
 )
     
 except
@@ -942,7 +963,7 @@ samefile
 repo
 .
 path
-root
+repo_root
 )
 :
         
@@ -956,7 +977,7 @@ path
 .
 join
 (
-root
+repo_root
 p
 )
             
@@ -990,7 +1011,7 @@ else
 files
 =
 [
-root
+repo_root
 ]
     
 config
