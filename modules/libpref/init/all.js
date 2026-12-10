@@ -36867,7 +36867,7 @@ formautofill
 .
 creditCards
 .
-nickname
+label
 .
 enabled
 "
