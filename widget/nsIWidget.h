@@ -4020,6 +4020,15 @@ AsyncPanZoomEnabled
 )
 const
 ;
+bool
+TouchDownStartsDragAt
+(
+const
+LayoutDeviceIntPoint
+&
+aPoint
+)
+;
 virtual
 void
 SwipeFinished
