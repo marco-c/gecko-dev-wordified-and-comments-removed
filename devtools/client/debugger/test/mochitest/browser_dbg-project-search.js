@@ -608,13 +608,13 @@ waitForSelectedSource
 (
 dbg
 "
+doc
+-
 script
 -
 switching
--
-01
 .
-js
+html
 "
 )
 ;
