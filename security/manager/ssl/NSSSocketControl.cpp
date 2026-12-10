@@ -3739,7 +3739,7 @@ mSignatureSchemeName
 .
 emplace
 (
-getSignatureName
+SignatureSchemeToName
 (
 channelInfo
 .
