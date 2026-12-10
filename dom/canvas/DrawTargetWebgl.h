@@ -1766,7 +1766,7 @@ aTex
 nullptr
 )
 ;
-void
+bool
 UploadSurfaceToHandle
 (
 const
@@ -2946,6 +2946,10 @@ IntSize
 aSize
 SurfaceFormat
 aFormat
+bool
+aPreferAcceleration
+=
+false
 )
 ;
 static
@@ -2975,6 +2979,10 @@ dom
 ContentParentId
 &
 aContentId
+bool
+aPreferAcceleration
+=
+false
 )
 ;
 bool
