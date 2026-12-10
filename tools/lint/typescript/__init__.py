@@ -141,7 +141,7 @@ r
 "
 (
 .
-*
++
 )
 \
 (
@@ -161,8 +161,15 @@ d
 (
 \
 w
-*
++
 )
+(
+TS
+\
+d
++
+)
+:
 (
 .
 *
@@ -372,6 +379,16 @@ bin
 tsc
 "
 )
+        
+"
+-
+-
+pretty
+"
+        
+"
+false
+"
     
 ]
 +
@@ -648,22 +665,22 @@ errors
 return
 1
     
-results
+issues
 =
 [
 ]
+    
+current
+=
+None
     
 for
 line
 in
 output
 .
-split
+splitlines
 (
-"
-\
-n
-"
 )
 :
         
@@ -683,9 +700,37 @@ strip
             
 continue
         
-try
+if
+current
+and
+line
+.
+startswith
+(
+"
+"
+)
 :
             
+current
+[
+"
+message
+"
+]
++
+=
+"
+"
++
+line
+.
+strip
+(
+)
+            
+continue
+        
 match
 =
 TYPESCRIPT_FORMAT_REGEX
@@ -694,22 +739,15 @@ match
 (
 line
 )
-            
-abspath
-lineno
-_
-type
-msg
-=
-match
-.
-groups
-(
-)
         
-except
-AttributeError
+if
+not
+match
 :
+            
+current
+=
+None
             
 print
 (
@@ -730,7 +768,20 @@ line
             
 continue
         
-res
+path
+lineno
+column
+level
+rule
+msg
+=
+match
+.
+groups
+(
+)
+        
+current
 =
 {
             
@@ -738,7 +789,7 @@ res
 path
 "
 :
-abspath
+path
             
 "
 message
@@ -750,20 +801,37 @@ msg
 level
 "
 :
-type
+level
             
 "
 lineno
 "
 :
 lineno
+            
+"
+column
+"
+:
+column
+            
+"
+rule
+"
+:
+rule
         
 }
         
-results
+issues
 .
 append
 (
+current
+)
+    
+return
+[
 result
 .
 from_config
@@ -771,9 +839,10 @@ from_config
 config
 *
 *
-res
+issue
 )
-)
-    
-return
-results
+for
+issue
+in
+issues
+]
