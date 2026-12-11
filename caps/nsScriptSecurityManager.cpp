@@ -4853,17 +4853,6 @@ IsTrustedUISource
 aSourceURI
 aSourceBaseURI
 )
-|
-|
-aSourceBaseURI
--
->
-SchemeIs
-(
-"
-ai
-"
-)
 )
 {
 return

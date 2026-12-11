@@ -9802,7 +9802,7 @@ PERSISTENCE_TYPE_TEMPORARY
 originInfo
 -
 >
-IsNonEvictableOrigin
+IsExtensionOrigin
 (
 )
 )
