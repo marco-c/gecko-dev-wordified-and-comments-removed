@@ -2012,7 +2012,10 @@ append
 GlobalDesc
 (
 globalType
-imports
+codeMeta
+-
+>
+globals
 .
 length
 (
