@@ -4197,7 +4197,7 @@ id
 "
 smartwindow
 -
-monitor
+tasks
 -
 panel
 -

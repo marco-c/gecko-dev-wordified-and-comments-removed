@@ -1787,9 +1787,9 @@ addAssistantWithL10nMessage
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 limit
 -
@@ -1891,9 +1891,9 @@ l10nId
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 limit
 -

@@ -109,9 +109,9 @@ l10nId
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 watching
 -
@@ -290,9 +290,9 @@ l10nId
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 watching
 -

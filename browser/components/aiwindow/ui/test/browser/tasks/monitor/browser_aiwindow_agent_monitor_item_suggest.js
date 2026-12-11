@@ -61,11 +61,11 @@ const
 GENERATING_L10N_ID
 =
 "
-ai
+smartwindow
 -
 tasks
 -
-alert
+form
 -
 suggest
 -
@@ -78,11 +78,11 @@ const
 FAILED_L10N_ID
 =
 "
-ai
+smartwindow
 -
 tasks
 -
-alert
+form
 -
 error
 -

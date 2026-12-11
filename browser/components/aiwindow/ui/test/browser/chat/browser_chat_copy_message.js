@@ -35,7 +35,7 @@ Localization
 (
 [
 "
-preview
+browser
 /
 aiWindow
 .
@@ -571,9 +571,9 @@ formatValue
 "
 smartwindow
 -
-agent
+tasks
 -
-monitor
+chat
 -
 canceled
 "
