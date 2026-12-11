@@ -11438,7 +11438,6 @@ mPerFrameKey
 aItem
 .
 mBackfaceHidden
-false
 provider
 result
 aBuilder
@@ -13585,7 +13584,6 @@ mPerFrameKey
 aItem
 .
 mBackfaceHidden
-false
 provider
 drawResult
 aBuilder
