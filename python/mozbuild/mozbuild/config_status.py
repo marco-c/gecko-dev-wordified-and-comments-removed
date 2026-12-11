@@ -30,6 +30,12 @@ logging
 import
 LoggingManager
 from
+mach
+.
+util
+import
+resource_marker
+from
 mozbuild
 .
 backend
@@ -197,13 +203,6 @@ processes
 None
 )
 :
-        
-definitions
-=
-list
-(
-definitions
-)
         
 BackendPool
 .
@@ -1023,6 +1022,35 @@ sys
 stderr
 )
     
+with
+resource_marker
+(
+        
+"
+configure
+"
+"
+read
+moz
+.
+build
+files
+and
+emit
+build
+definitions
+"
+    
+)
+:
+        
+definitions
+=
+list
+(
+definitions
+)
+    
 if
 len
 (
@@ -1073,22 +1101,6 @@ selected_backends
     
 else
 :
-        
-if
-len
-(
-selected_backends
-)
->
-1
-:
-            
-definitions
-=
-list
-(
-definitions
-)
         
 for
 backend
