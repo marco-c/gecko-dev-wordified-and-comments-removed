@@ -1,15 +1,3 @@
-if
-(
-typeof
-oomAtAllocation
-=
-=
-=
-'
-object
-'
-)
-{
 var
 a
 =
@@ -36,6 +24,10 @@ e
 )
 {
 }
+resetOOMFailure
+(
+)
+;
 a
 .
 forEach
@@ -47,4 +39,3 @@ forEach
 1
 )
 ;
-}
