@@ -20,10 +20,6 @@ import
 Pool
 get_start_method
 from
-time
-import
-process_time
-from
 mach
 .
 logging
@@ -311,6 +307,36 @@ BackendPool
 .
 per_process_definitions
 )
+def
+_cpu_time
+(
+)
+:
+    
+t
+=
+os
+.
+times
+(
+)
+    
+return
+t
+.
+user
++
+t
+.
+system
++
+t
+.
+children_user
++
+t
+.
+children_system
 def
 config_status
 (
@@ -902,7 +928,7 @@ environ
     
 cpu_start
 =
-process_time
+_cpu_time
 (
 )
     
@@ -974,6 +1000,9 @@ reader
 .
 read_topsrcdir
 (
+parallel
+=
+True
 )
 )
     
@@ -1189,7 +1218,7 @@ stderr
     
 cpu_time
 =
-process_time
+_cpu_time
 (
 )
 -
