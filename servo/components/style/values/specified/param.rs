@@ -353,7 +353,7 @@ input
 ;
 input
 .
-expect_comma
+expect_colon
 (
 )
 ?
@@ -482,6 +482,7 @@ dest
 write_str
 (
 "
+:
 "
 )
 ?
