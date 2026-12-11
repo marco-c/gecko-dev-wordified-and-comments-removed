@@ -866,10 +866,6 @@ tpmanifest
 "
         
 "
-profile
-"
-        
-"
 firstpaint
 "
         
