@@ -659,6 +659,10 @@ nsGkAtoms
 :
 :
 moz_icon
+nsGkAtoms
+:
+:
+ai
 }
 ;
 static
