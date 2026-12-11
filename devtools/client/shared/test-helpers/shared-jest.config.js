@@ -22,6 +22,17 @@ exports
 verbose
 :
 true
+modulePaths
+:
+[
+"
+<
+rootDir
+>
+/
+node_modules
+"
+]
 moduleNameMapper
 :
 {
