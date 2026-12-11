@@ -2771,8 +2771,10 @@ aIndex
 '
 .
 '
-&
-&
+)
+{
+if
+(
 mDOMWordText
 [
 aIndex
@@ -2805,6 +2807,8 @@ return
 CHAR_CLASS_WORD
 ;
 }
+}
+else
 if
 (
 mDOMWordText
@@ -2816,8 +2820,10 @@ aIndex
 '
 -
 '
-&
-&
+)
+{
+if
+(
 mDOMWordText
 [
 aIndex
@@ -2878,6 +2884,7 @@ CHAR_CLASS_WORD
 return
 CHAR_CLASS_WORD
 ;
+}
 }
 return
 CHAR_CLASS_SEPARATOR
