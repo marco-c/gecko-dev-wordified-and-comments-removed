@@ -10,9 +10,6 @@ define
 INTERNAL_H
 1
 #
-ifndef
-XML_MIN_SIZE
-#
 if
 !
 defined
@@ -26,8 +23,6 @@ __GNUC__
 define
 inline
 __inline
-#
-endif
 #
 endif
 #
