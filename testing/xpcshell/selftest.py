@@ -2887,6 +2887,12 @@ exe
         
 self
 .
+app_binary
+=
+None
+        
+self
+.
 utility_path
 =
 os
