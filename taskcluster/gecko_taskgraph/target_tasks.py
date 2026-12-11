@@ -125,6 +125,14 @@ gecko_taskgraph
 .
 util
 .
+perftest
+import
+is_detect_task
+from
+gecko_taskgraph
+.
+util
+.
 platforms
 import
 platform_family
@@ -1871,33 +1879,16 @@ p6
 "
 in
 platform
-and
-"
-aarch64
-"
-in
-platform
-:
-        
-return
-True
-    
-if
+or
 "
 s24
 "
 in
 platform
-and
-"
-aarch64
-"
-in
-platform
 :
         
 return
-True
+False
     
 if
 "
@@ -5769,6 +5760,16 @@ get
 raptor_try_name
 "
 )
+        
+if
+is_detect_task
+(
+try_name
+)
+:
+            
+return
+False
         
 if
 "
@@ -9941,6 +9942,16 @@ return
 False
         
 if
+is_detect_task
+(
+try_name
+)
+:
+            
+return
+False
+        
+if
 "
 speedometer2
 "
@@ -10384,6 +10395,16 @@ False
 if
 not
 platform
+:
+            
+return
+False
+        
+if
+is_detect_task
+(
+try_name
+)
 :
             
 return
@@ -12039,6 +12060,17 @@ items
 (
 )
 :
+        
+if
+is_detect_task
+(
+task
+.
+label
+)
+:
+            
+continue
         
 if
 (
