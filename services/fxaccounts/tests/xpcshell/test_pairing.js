@@ -1875,7 +1875,7 @@ P
 true
 [
 "
-deriveKey
+deriveBits
 "
 ]
 )

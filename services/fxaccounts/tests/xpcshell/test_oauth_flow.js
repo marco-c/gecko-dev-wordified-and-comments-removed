@@ -1813,7 +1813,7 @@ P
 true
 [
 "
-deriveKey
+deriveBits
 "
 ]
 )
