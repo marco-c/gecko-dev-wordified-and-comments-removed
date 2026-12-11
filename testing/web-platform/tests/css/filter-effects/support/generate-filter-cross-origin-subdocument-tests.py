@@ -2577,8 +2577,6 @@ iframe
 .
 tentative
 .
-sub
-.
 html
 "
      
