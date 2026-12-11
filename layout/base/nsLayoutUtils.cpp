@@ -39667,7 +39667,7 @@ nsIFrame
 aSubtreeRoot
 )
 {
-NS_ASSERTION
+MOZ_ASSERT
 (
 aSubtreeRoot
 -
@@ -39701,7 +39701,7 @@ GetOffsets
 (
 )
 ;
-NS_ASSERTION
+MOZ_ASSERT
 (
 start
 =
