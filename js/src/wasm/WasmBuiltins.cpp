@@ -228,6 +228,15 @@ include
 "
 wasm
 /
+WasmComponentBuiltins
+.
+h
+"
+#
+include
+"
+wasm
+/
 WasmDebug
 .
 h
