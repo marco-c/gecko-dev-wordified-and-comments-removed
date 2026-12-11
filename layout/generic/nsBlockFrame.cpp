@@ -42624,6 +42624,7 @@ aTextOverflow
 >
 ProcessLine
 (
+aBuilder
 collection
 aLine
 .
