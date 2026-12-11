@@ -70,6 +70,7 @@ frontend
 .
 emitter
 import
+ContextEmitter
 TreeMetadataEmitter
 from
 mozbuild
@@ -1172,6 +1173,7 @@ emitter
 .
 emit
 (
+        
 reader
 .
 read_topsrcdir
@@ -1179,7 +1181,14 @@ read_topsrcdir
 parallel
 =
 True
+process
+=
+ContextEmitter
+(
+env
 )
+)
+    
 )
     
 log_level
