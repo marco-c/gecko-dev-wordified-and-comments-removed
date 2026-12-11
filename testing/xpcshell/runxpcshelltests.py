@@ -7906,6 +7906,11 @@ return
             
 if
 process_output
+and
+not
+self
+.
+timedout
 :
                 
 self
