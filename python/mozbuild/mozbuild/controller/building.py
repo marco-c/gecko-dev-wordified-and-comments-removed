@@ -102,6 +102,7 @@ mozsystemmonitor
 .
 resourcemonitor
 import
+FORWARD_ENV
 SystemResourceMonitor
 from
 mozversioncontrol
@@ -2159,6 +2160,12 @@ False
         
 self
 .
+_children_forward_path
+=
+None
+        
+self
+.
 tiers
 =
 TierStatus
@@ -2410,6 +2417,59 @@ forwarding
             
 return
         
+self
+.
+_ensure_build_log_dir_exists
+(
+)
+        
+self
+.
+_children_forward_path
+=
+self
+.
+_get_build_log_filename
+(
+            
+construct_log_filename
+(
+"
+resource_forward
+"
+"
+.
+jsonl
+"
+)
+        
+)
+        
+open
+(
+self
+.
+_children_forward_path
+"
+w
+"
+)
+.
+close
+(
+)
+        
+self
+.
+resources
+.
+accept_forwarded
+(
+self
+.
+_children_forward_path
+)
+        
 if
 "
 MOZ_AUTOMATION
@@ -2455,12 +2515,6 @@ json
         
 else
 :
-            
-self
-.
-_ensure_build_log_dir_exists
-(
-)
             
 self
 .
@@ -3176,6 +3230,27 @@ self
 _resources_started
 =
 False
+        
+if
+self
+.
+_children_forward_path
+:
+            
+mozfile
+.
+remove
+(
+self
+.
+_children_forward_path
+)
+            
+self
+.
+_children_forward_path
+=
+None
     
 def
 finish
@@ -10226,6 +10301,33 @@ begin_setup
 (
 )
             
+if
+forward_path
+:
+=
+monitor
+.
+resources
+.
+children_forward_path
+:
+                
+append_env
+=
+{
+*
+*
+(
+append_env
+or
+{
+}
+)
+FORWARD_ENV
+:
+forward_path
+}
+            
 try
 :
                 
@@ -10941,6 +11043,9 @@ self
 .
 ensure_backend_current
 (
+append_env
+=
+append_env
 )
                 
 write_buildid

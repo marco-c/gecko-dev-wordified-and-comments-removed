@@ -1785,6 +1785,9 @@ def
 ensure_backend_current
 (
 self
+append_env
+=
+None
 )
 :
         
@@ -1909,6 +1912,10 @@ topobjdir
 pass_thru
 =
 True
+            
+append_env
+=
+append_env
         
 )
     
