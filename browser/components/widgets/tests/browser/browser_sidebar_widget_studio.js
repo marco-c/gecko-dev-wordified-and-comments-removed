@@ -7730,12 +7730,10 @@ composer
 .
 value
 "
-Widget
-A
 "
 "
-Stored
-prompt
+Composer
+empty
 "
 )
 ;
