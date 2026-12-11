@@ -130,6 +130,8 @@ StrictOrderingOnAppendListWithFlagsFactory
 TypedList
     
 TypedNamedTuple
+    
+class_factory
 )
 from
 .
@@ -5736,6 +5738,7 @@ __new__
 cls
 value
 )
+class_factory
 def
 Enum
 (
@@ -7079,9 +7082,7 @@ value
         
 return
 self
-functools
-.
-cache
+class_factory
 def
 ContextDerivedTypedList
 (
@@ -7191,9 +7192,7 @@ e
     
 return
 _TypedList
-functools
-.
-cache
+class_factory
 def
 ContextDerivedTypedListWithItems
 (
@@ -7259,9 +7258,7 @@ name
     
 return
 _TypedListWithItems
-functools
-.
-cache
+class_factory
 def
 ContextDerivedTypedRecord
 (
@@ -7964,9 +7961,7 @@ exclusive
 =
 exclusive
 )
-functools
-.
-cache
+class_factory
 def
 ContextDerivedTypedHierarchicalStringList
 (
@@ -8224,6 +8219,23 @@ __class__
 return
 _TypedListWithItems
 def
+_path_action
+(
+action
+context
+item
+)
+:
+    
+return
+item
+action
+(
+context
+item
+)
+class_factory
+def
 OrderedPathListWithAction
 (
 action
@@ -8318,33 +8330,27 @@ args
 )
 :
             
-def
-_action
-(
-item
-)
-:
-                
-return
-item
-action
-(
-context
-item
-)
-            
 super
 (
 )
 .
 __init__
 (
+                
 context
 action
 =
-_action
+functools
+.
+partial
+(
+_path_action
+action
+context
+)
 *
 args
+            
 )
     
 return
