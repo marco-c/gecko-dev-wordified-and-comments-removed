@@ -836,6 +836,13 @@ aMessage
 ;
 }
 void
+QueueServiceNotAllowedError
+(
+nsLiteralCString
+aMessage
+)
+;
+void
 DispatchErrorAndEnd
 (
 SpeechRecognitionErrorCode
