@@ -1039,6 +1039,14 @@ eScrollend
 )
 NS_EVENT_MESSAGE
 (
+eScrollSnapChange
+)
+NS_EVENT_MESSAGE
+(
+eScrollSnapChanging
+)
+NS_EVENT_MESSAGE
+(
 eMozOrientationChange
 )
 #
