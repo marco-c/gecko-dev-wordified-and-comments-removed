@@ -909,6 +909,15 @@ override
 ;
 static
 bool
+IsWanted
+(
+Element
+*
+aPopup
+)
+;
+static
+bool
 DispatchIfNeeded
 (
 Element
