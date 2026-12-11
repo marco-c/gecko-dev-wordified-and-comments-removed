@@ -38620,6 +38620,17 @@ HasActiveDocument
 )
 )
 {
+doc
+-
+>
+FlushPendingNotifications
+(
+FlushType
+:
+:
+Layout
+)
+;
 SetCurScrollPosEx
 (
 bx
