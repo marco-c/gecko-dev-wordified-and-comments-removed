@@ -551,7 +551,7 @@ connectivityManager
 ;
 }
 }
-private
+public
 static
 ConnectionType
 getConnectionTypeFromCapabilities
@@ -655,7 +655,7 @@ ConnectionType
 OTHER
 ;
 }
-private
+public
 static
 NetworkStatus
 getNetworkStatusFromCapabilities
