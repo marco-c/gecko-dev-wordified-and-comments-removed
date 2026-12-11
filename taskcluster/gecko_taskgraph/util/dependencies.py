@@ -550,6 +550,21 @@ dependencies
 continue
         
 if
+task
+.
+kind
+=
+=
+"
+startup
+-
+test
+"
+:
+            
+continue
+        
+if
 skip_only_or_not
 (
 config
