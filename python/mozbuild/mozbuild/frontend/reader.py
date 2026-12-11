@@ -967,70 +967,6 @@ _shared
 pid
 ]
 class
-ProcessedContext
-:
-    
-"
-"
-"
-A
-context
-read
-in
-a
-worker
-process
-with
-what
-the
-function
-given
-to
-    
-BuildReader
-.
-read_topsrcdir
-returned
-for
-it
-there
-.
-"
-"
-"
-    
-__slots__
-=
-(
-"
-context
-"
-"
-result
-"
-)
-    
-def
-__init__
-(
-self
-context
-result
-)
-:
-        
-self
-.
-context
-=
-context
-        
-self
-.
-result
-=
-result
-class
 _SubtreeError
 (
 Exception
@@ -7148,12 +7084,6 @@ self
 _shared
 =
 None
-        
-self
-.
-_process
-=
-None
     
 def
 summary
@@ -7262,9 +7192,6 @@ self
 parallel
 =
 False
-process
-=
-None
 )
 :
         
@@ -7407,39 +7334,6 @@ the
 workers
 .
         
-The
-worker
-processes
-call
-process
-a
-picklable
-function
-with
-each
-        
-of
-the
-contexts
-they
-read
-other
-than
-SubContexts
-and
-these
-contexts
-        
-are
-emitted
-as
-ProcessedContext
-instances
-holding
-its
-result
-.
-        
 "
 "
 "
@@ -7460,7 +7354,6 @@ self
 .
 _read_topsrcdir_parallel
 (
-process
 )
         
 else
@@ -8767,7 +8660,6 @@ _init_worker
 config
 finder
 gyp_env
-process
 )
 :
         
@@ -8791,12 +8683,6 @@ or
 default_finder
         
 )
-        
-reader
-.
-_process
-=
-process
         
 reader
 .
@@ -9188,42 +9074,6 @@ str
 e
 )
         
-results
-=
-None
-        
-if
-self
-.
-_process
-:
-            
-results
-=
-[
-                
-None
-if
-isinstance
-(
-c
-SubContext
-)
-else
-self
-.
-_process
-(
-c
-)
-                
-for
-c
-in
-contexts
-            
-]
-        
 data
 =
 BytesIO
@@ -9243,8 +9093,6 @@ dump
 (
             
 contexts
-            
-results
             
 self
 .
@@ -9268,7 +9116,6 @@ def
 _read_topsrcdir_parallel
 (
 self
-process
 )
 :
         
@@ -9363,8 +9210,6 @@ finder
 self
 .
 _gyp_env
-                
-process
             
 )
         
@@ -9475,31 +9320,13 @@ item
 )
                     
 for
-out
+context
 in
 contexts
 :
                         
 yield
-out
-                        
 context
-=
-(
-                            
-out
-.
-context
-if
-isinstance
-(
-out
-ProcessedContext
-)
-else
-out
-                        
-)
                         
 if
 not
@@ -9631,7 +9458,6 @@ try
 :
             
 contexts
-results
 read_files
 file_count
 =
@@ -9724,43 +9550,8 @@ monotonic
 -
 start
         
-if
-results
-is
-None
-:
-            
 return
 contexts
-        
-return
-[
-            
-c
-if
-isinstance
-(
-c
-SubContext
-)
-else
-ProcessedContext
-(
-c
-r
-)
-            
-for
-c
-r
-in
-zip
-(
-contexts
-results
-)
-        
-]
     
 def
 _raise_serial_error
