@@ -3505,13 +3505,6 @@ self
 shared_textures
 .
 alpha8_glyphs
-&
-mut
-self
-.
-shared_textures
-.
-alpha16_linear
 ]
 ;
 let
