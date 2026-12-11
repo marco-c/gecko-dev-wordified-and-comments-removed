@@ -524,7 +524,7 @@ CountAllowedInvalidation
 )
 ;
 void
-MaybeKickOffInitialWrite
+MaybeWriteOnAppBackground
 (
 )
 ;
@@ -652,7 +652,7 @@ WriteType
 :
 uint8_t
 {
-InitialWrite
+InterimWrite
 RegularWrite
 }
 ;
@@ -900,10 +900,6 @@ gIgnoreDiskCache
 static
 bool
 gFoundDiskCacheOnInit
-;
-static
-bool
-gWantInitialWrite
 ;
 UniquePtr
 <
