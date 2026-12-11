@@ -601,7 +601,10 @@ mMMPolicy
 mOffset
 +
 =
-kDelta
+sizeof
+(
+uint32_t
+)
 ;
 return
 ;
