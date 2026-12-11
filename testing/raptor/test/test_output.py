@@ -2862,25 +2862,6 @@ expected
         
 (
 "
-raptor
--
-v8_7
--
-firefox
-"
-named
-(
-[
-1
-4
-]
-)
-None
-200
-)
-        
-(
-"
 speedometer3
 "
 [
