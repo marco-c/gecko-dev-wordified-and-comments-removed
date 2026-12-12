@@ -6237,7 +6237,7 @@ zone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

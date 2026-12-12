@@ -2297,7 +2297,7 @@ zone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 ;
@@ -2781,7 +2781,7 @@ if
 shadowZone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -2983,7 +2983,7 @@ if
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -3162,7 +3162,7 @@ if
 shadowZone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

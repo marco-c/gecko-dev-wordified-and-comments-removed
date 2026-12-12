@@ -9729,7 +9729,7 @@ if
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

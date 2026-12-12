@@ -6573,7 +6573,7 @@ shadowZoneFromAnyThread
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -6625,7 +6625,7 @@ shadowZone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
@@ -9626,7 +9626,7 @@ if
 shadowZone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 &

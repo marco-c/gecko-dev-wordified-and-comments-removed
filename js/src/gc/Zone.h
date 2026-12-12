@@ -3223,7 +3223,7 @@ isCollectingFromAnyThread
 const
 {
 return
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 |
@@ -4342,7 +4342,7 @@ delegate
 {
 if
 (
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

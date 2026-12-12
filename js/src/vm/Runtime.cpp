@@ -3687,7 +3687,7 @@ return
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 &

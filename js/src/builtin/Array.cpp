@@ -8268,7 +8268,7 @@ zone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

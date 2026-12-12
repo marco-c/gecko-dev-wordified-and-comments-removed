@@ -1161,7 +1161,7 @@ if
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

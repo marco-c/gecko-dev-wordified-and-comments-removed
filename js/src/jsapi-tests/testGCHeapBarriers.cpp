@@ -3752,7 +3752,7 @@ zone
 )
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )

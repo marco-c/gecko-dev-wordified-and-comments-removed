@@ -1814,7 +1814,7 @@ MOZ_ASSERT
 zone
 -
 >
-needsMarkingBarrier
+needsIncrementalBarrier
 (
 )
 )
