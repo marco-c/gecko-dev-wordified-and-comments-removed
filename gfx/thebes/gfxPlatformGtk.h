@@ -312,7 +312,6 @@ aOut
 )
 override
 ;
-static
 bool
 CheckWaylandAndDmabuf
 (

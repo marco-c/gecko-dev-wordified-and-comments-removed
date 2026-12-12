@@ -1371,7 +1371,7 @@ aFeature
 if
 (
 !
-GdkIsWaylandDisplay
+IsWaylandDisplay
 (
 )
 )
@@ -1827,7 +1827,7 @@ GPU_PROCESS
 ;
 if
 (
-GdkIsWaylandDisplay
+IsWaylandDisplay
 (
 )
 &
