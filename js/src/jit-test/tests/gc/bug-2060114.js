@@ -14,14 +14,6 @@ getBuildConfiguration
 x86
 "
 )
-|
-|
-getBuildConfiguration
-(
-"
-asan
-"
-)
 )
 {
 quit
