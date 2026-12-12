@@ -24061,6 +24061,15 @@ volatileLiveRegs
 )
 ;
 void
+maybeSleepForConcurrentMarkingMutatorDelays
+(
+LiveRegisterSet
+save
+Register
+temp
+)
+;
+void
 toHashableNonGCThing
 (
 ValueOperand
