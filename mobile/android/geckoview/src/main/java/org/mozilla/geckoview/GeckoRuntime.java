@@ -1194,12 +1194,6 @@ return
 sRuntime
 ;
 }
-SuppressLint
-(
-"
-WrongThread
-"
-)
 UiThread
 private
 static
@@ -4152,7 +4146,7 @@ attached
 SuppressLint
 (
 "
-WrongThread
+ThreadConstraint
 "
 )
 GeckoResult
