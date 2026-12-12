@@ -300,6 +300,10 @@ ASCII_GT
 0x3E
 #
 define
+ASCII_QUEST
+0x3F
+#
+define
 ASCII_LSQB
 0x5B
 #

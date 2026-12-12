@@ -1884,6 +1884,12 @@ XML_PROP_INVALID
 endif
 #
 if
+defined
+(
+XML_GE
+)
+&
+&
 XML_GE
 =
 =
@@ -2099,7 +2105,7 @@ XML_MAJOR_VERSION
 #
 define
 XML_MINOR_VERSION
-9
+10
 #
 define
 XML_MICRO_VERSION

@@ -606,7 +606,7 @@ char
 *
 )
 ;
-int
+size_t
 (
 *
 getAtts
@@ -620,7 +620,7 @@ const
 char
 *
 ptr
-int
+size_t
 attsMax
 ATTRIBUTE
 *
