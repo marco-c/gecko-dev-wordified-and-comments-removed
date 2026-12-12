@@ -5116,16 +5116,6 @@ run_local
 "
 )
 and
-(
-            
-"
-stylebench
-"
-in
-self
-.
-suite
-or
 "
 motionmark
 "
@@ -5133,8 +5123,6 @@ in
 self
 .
 suite
-        
-)
 :
             
 self
