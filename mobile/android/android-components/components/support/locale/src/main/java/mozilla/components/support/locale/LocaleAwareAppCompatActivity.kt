@@ -67,12 +67,6 @@ locale
 import
 android
 .
-annotation
-.
-SuppressLint
-import
-android
-.
 content
 .
 Context
@@ -139,12 +133,6 @@ AppCompatActivity
 (
 )
 {
-SuppressLint
-(
-"
-AppBundleLocaleChanges
-"
-)
 override
 fun
 attachBaseContext

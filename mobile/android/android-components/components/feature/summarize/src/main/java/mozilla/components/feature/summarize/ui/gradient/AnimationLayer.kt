@@ -699,12 +699,6 @@ VERSION_CODES
 .
 Q
 )
-Suppress
-(
-"
-ComposeModifierComposed
-"
-)
 fun
 Modifier
 .
