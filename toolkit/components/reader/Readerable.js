@@ -132,6 +132,14 @@ node
 )
 {
 return
+(
+node
+.
+checkVisibility
+(
+)
+&
+&
 node
 .
 clientHeight
@@ -144,6 +152,7 @@ node
 clientWidth
 >
 0
+)
 ;
 }
 _blockedHosts
