@@ -1010,7 +1010,7 @@ waitForCondition
 !
 browser
 .
-_sharingState
+sharingState
 .
 serial
 "

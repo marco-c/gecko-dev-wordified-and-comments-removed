@@ -1185,7 +1185,7 @@ _sharingState
 =
 browser
 .
-_sharingState
+sharingState
 ;
 this
 .
@@ -2108,7 +2108,7 @@ this
 .
 browser
 .
-_sharingState
+sharingState
 ;
 if
 (

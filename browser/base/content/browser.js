@@ -14163,7 +14163,7 @@ if
 (
 aBrowser
 .
-_sharingState
+sharingState
 )
 {
 gBrowser
