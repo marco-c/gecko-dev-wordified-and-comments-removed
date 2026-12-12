@@ -1044,6 +1044,36 @@ Type
 "
 ]
 )
+      
+u
+"
+referer
+"
+:
+isomorphic_decode
+(
+request
+.
+headers
+[
+b
+"
+Referer
+"
+]
+)
+                  
+if
+b
+"
+Referer
+"
+in
+request
+.
+headers
+else
+None
     
 }
   
