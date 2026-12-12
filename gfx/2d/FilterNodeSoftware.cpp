@@ -9647,7 +9647,7 @@ BottomRight
 ;
 for
 (
-int32_t
+int64_t
 ix
 =
 startIndex
@@ -9668,7 +9668,7 @@ ix
 {
 for
 (
-int32_t
+int64_t
 iy
 =
 startIndex
