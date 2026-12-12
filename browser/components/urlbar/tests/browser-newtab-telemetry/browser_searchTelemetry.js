@@ -151,6 +151,8 @@ tests
 browser
 -
 newtab
+-
+telemetry
 /
 richSuggestionEngine
 .
@@ -182,6 +184,8 @@ tests
 browser
 -
 newtab
+-
+telemetry
 /
 searchTelemetryAd
 .
