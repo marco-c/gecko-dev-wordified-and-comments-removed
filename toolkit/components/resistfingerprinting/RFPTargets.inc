@@ -370,11 +370,6 @@ NavigatorHWConcurrencyTiered
 )
 ITEM_VALUE
 (
-WebGLRandomization
-75
-)
-ITEM_VALUE
-(
 EfficientCanvasRandomization
 76
 )
