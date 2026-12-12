@@ -928,6 +928,10 @@ Details
 aDetails
 =
 nullptr
+bool
+aPiAttributesAlreadyUpdated
+=
+false
 )
 ;
 virtual
