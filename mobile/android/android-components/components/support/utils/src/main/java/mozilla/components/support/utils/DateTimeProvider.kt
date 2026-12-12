@@ -65,6 +65,12 @@ support
 .
 utils
 import
+android
+.
+annotation
+.
+SuppressLint
+import
 java
 .
 time
@@ -260,7 +266,7 @@ call
 is
 intentional
 .
-Suppress
+SuppressLint
 (
 "
 NoSystemCurrentTimeMillis

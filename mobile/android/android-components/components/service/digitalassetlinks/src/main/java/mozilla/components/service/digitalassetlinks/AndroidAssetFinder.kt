@@ -67,6 +67,12 @@ digitalassetlinks
 import
 android
 .
+annotation
+.
+SuppressLint
+import
+android
+.
 content
 .
 pm
@@ -482,7 +488,7 @@ e
 )
 }
 }
-Suppress
+SuppressLint
 (
 "
 PackageManagerGetSignatures
