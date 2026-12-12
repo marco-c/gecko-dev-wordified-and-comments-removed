@@ -24043,7 +24043,7 @@ temp
 )
 ;
 void
-prepareOOBStoreElement
+storeOOBElement
 (
 Register
 object
@@ -24051,8 +24051,12 @@ Register
 index
 Register
 elements
+const
+ConstantOrRegister
+&
+value
 Register
-spectreTemp
+maybeTemp
 Label
 *
 failure
