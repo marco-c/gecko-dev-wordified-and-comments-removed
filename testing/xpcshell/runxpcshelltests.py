@@ -9220,12 +9220,18 @@ test_tags
             
 filters
 .
-append
+extend
 (
+[
 tags
 (
-test_tags
+x
 )
+for
+x
+in
+test_tags
+]
 )
         
 path_filter
