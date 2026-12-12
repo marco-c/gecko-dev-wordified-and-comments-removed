@@ -232,7 +232,6 @@ none
 )
 ;
 }
-SKIP_PRIVATE_NEWTAB
 )
 ;
 add_telemetry_task
@@ -305,7 +304,6 @@ search_engine
 )
 ;
 }
-SKIP_PRIVATE_NEWTAB
 )
 ;
 async
