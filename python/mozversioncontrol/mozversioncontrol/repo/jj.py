@@ -3021,27 +3021,6 @@ template
 strip
 (
 )
-            
-self
-.
-_run
-(
-"
-bookmark
-"
-"
-create
-"
-dest_branch
-"
--
--
-revision
-"
-self
-.
-HEAD_REVSET
-)
         
 return
 dest_branch
