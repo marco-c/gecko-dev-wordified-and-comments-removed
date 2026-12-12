@@ -952,6 +952,13 @@ compress
 -
 stdout
 "
+"
+-
+-
+threads
+=
+0
+"
 ]
         
 if
